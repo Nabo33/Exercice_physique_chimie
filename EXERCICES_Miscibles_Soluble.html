@@ -868,6 +868,60 @@ header p,
  #q-card.classify-mode .classify-dock #next-btn{width:100%;}
 }
 
+
+/* Nouvel exercice : raisonnement scientifique */
+#q-card.reason-mode{padding:18px 22px;scroll-margin-top:100px}
+.reason-mode .r-scene{display:flex;align-items:center;justify-content:center;gap:12px;margin:8px auto 14px;max-width:780px}
+.reason-mode .r-figure{flex:1;min-width:0;text-align:center;font-weight:900;margin:0}
+.reason-mode .r-figure img{width:100%;height:clamp(100px,19vh,180px);object-fit:contain;background:transparent;border:0;border-radius:0;display:block;margin-bottom:5px}
+.reason-mode .r-symbol{font-size:1.6rem;color:var(--bleu);font-weight:900;flex:none}
+.reason-mode .r-steps{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 12px}
+.reason-mode .r-step{padding:5px 10px;border-radius:12px;background:#f0f4ff;font-size:.86rem;font-weight:800;color:var(--text-muted)}
+.reason-mode .r-step.done{background:var(--vert-clair);color:var(--vert)}
+.reason-mode .r-step.active{background:var(--bleu);color:white}
+.reason-mode .r-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.reason-mode .r-options .choice-btn{justify-content:center;text-align:center;padding:11px}
+.reason-mode .r-options .selected,.reason-mode .r-chip.selected{background:var(--bleu-clair);border-color:var(--bleu);color:var(--bleu)}
+.reason-mode .r-sentence{padding:12px;border:2px dashed var(--border);border-radius:14px;background:#f8f9ff;margin:8px 0;font-weight:900;min-height:44px}
+.reason-mode .r-part{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:7px 0}
+.reason-mode .r-part strong{min-width:100px;font-size:.88rem;color:var(--text-muted)}
+.reason-mode .r-chip{border:2px solid var(--border);background:white;border-radius:12px;padding:7px 11px;font:inherit;font-weight:800;cursor:pointer;color:var(--text)}
+.reason-mode .r-feedback{margin-top:9px;font-weight:800;min-height:24px;color:var(--rouge)}
+.reason-mode .r-feedback.good{color:var(--vert)}
+.reason-mode .r-actions{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.reason-mode .r-actions .btn{margin-top:5px}
+.reason-mode .btn:disabled{opacity:.45;cursor:default;transform:none}
+@media(max-width:700px){#q-card.reason-mode{padding:12px}.reason-mode .r-scene{gap:5px}.reason-mode .r-figure img{height:clamp(85px,15vh,130px)}.reason-mode .r-figure{font-size:.77rem}.reason-mode .r-symbol{font-size:1rem}.reason-mode .r-part strong{width:100%}.reason-mode .r-options .choice-btn{font-size:.9rem}.reason-mode .r-steps{gap:4px}.reason-mode .r-step{font-size:.75rem;padding:4px 7px}}
+
+
+/* Présentation et lecture du raisonnement uniquement */
+.reason-mode #q-text:empty{display:none}
+.reason-mode .r-intro{max-width:760px;margin:0 auto;padding:10px 8px 16px;line-height:1.55;font-weight:700}
+.reason-mode .r-intro h2{font-family:'Fredoka One',cursive;color:var(--bleu);font-size:clamp(1.35rem,3vw,1.9rem);margin-bottom:14px;text-align:center}
+.reason-mode .r-intro ol{padding-left:28px;margin:18px 0;display:grid;gap:9px}
+.reason-mode .r-intro li::marker{font-weight:900;color:var(--bleu)}
+.reason-mode .r-intro-note{color:var(--text-muted);font-size:.92rem;margin:14px 0}
+.reason-mode .r-prompt{margin:12px 0;text-align:center}
+.reason-mode .r-recap{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 16px;margin:8px 0;color:var(--vert);font-weight:800;font-size:.86rem}
+.reason-mode .r-recap span{display:inline-block}
+.reason-mode .r-figure img{border:none!important;border-radius:0!important;box-shadow:none!important;background:transparent!important}
+.reason-mode .r-scene{margin-top:4px;margin-bottom:12px;align-items:flex-start}
+.reason-mode .r-symbol{display:flex;align-items:center;justify-content:center;height:clamp(100px,19vh,180px);line-height:1}
+@media(max-width:700px){.reason-mode .r-symbol{height:clamp(85px,15vh,130px)}}
+
+
+.reason-mode .r-arrow{width:1em;position:relative;}
+.reason-mode .r-arrow svg{position:absolute;width:135%;height:1.15em;overflow:visible;}
+
+/* Agrandissement du mélange obtenu uniquement */
+.reason-mode .r-zoom-trigger{display:block;position:relative;width:100%;padding:0;border:0;background:transparent;cursor:zoom-in;color:var(--bleu)}
+.reason-mode .r-zoom-trigger:focus-visible{outline:2px solid var(--bleu);outline-offset:3px;border-radius:6px}
+.reason-mode .r-zoom-icon{position:absolute;right:4px;bottom:5px;width:30px;height:30px;display:grid;place-items:center;background:#fff;border-radius:50%;box-shadow:0 2px 8px #0002;color:var(--bleu);pointer-events:none}
+#r-zoom-dialog{position:fixed;inset:0;margin:auto;padding:12px;border:0;border-radius:16px;background:#fff;max-width:92vw;max-height:92dvh;overflow:auto;color:var(--text);box-shadow:0 12px 50px #0005}
+#r-zoom-dialog::backdrop{background:rgba(15,23,42,.78)}
+#r-zoom-dialog img{cursor:zoom-out;display:block;width:min(760px,85vw);height:min(72dvh,760px);object-fit:contain;background:white}
+#r-zoom-dialog .r-zoom-close{display:block;margin:0 0 6px auto;border:0;background:var(--bleu-clair);color:var(--bleu);border-radius:999px;padding:8px 14px;font:inherit;font-weight:900;cursor:pointer}
+.a-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;text-align:left}.a-choice{display:flex;align-items:center;gap:10px;border:2px solid var(--border);border-radius:14px;padding:10px 12px;font-weight:800;cursor:pointer}.a-choice:has(input:checked){background:var(--bleu-clair);border-color:var(--bleu)}.a-choice input{width:20px;height:20px;flex:none;accent-color:var(--bleu)}@media(max-width:700px){.a-choices{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -884,11 +938,10 @@ header p,
 <nav class="nav" aria-label="Navigation">
   <button class="nav-btn active" type="button" data-section="cours" onclick="showCourse(this)">📚 Cours</button>
   <button class="nav-btn" type="button" data-game="classify" onclick="startGame('classify', this)">🔬 Homogène / hétérogène</button>
-  <button class="nav-btn" type="button" data-game="vocab" onclick="startGame('vocab', this)">📝 Vocabulaire</button>
-  <button class="nav-btn" type="button" data-game="fillin" onclick="startGame('fillin', this)">✏️ Phrases</button>
-  <button class="nav-btn" type="button" data-game="beaker" onclick="startGame('beaker', this)">⚗️ QCM</button>
-  <button class="nav-btn" type="button" data-game="sentence" onclick="startGame('sentence', this)">🧩 Construire</button>
-  <button class="nav-btn" type="button" data-game="truefalse" onclick="startGame('truefalse', this)">💡 Vrai / Faux</button>
+  <button class="nav-btn" type="button" data-game="reason" onclick="startGame('reason', this)">🧠 Raisonner</button>
+  <button class="nav-btn" type="button" data-game="vocab" onclick="startGame('vocab', this)">⚡ Vocabulaire</button>
+  <button class="nav-btn" type="button" data-game="write" onclick="startGame('write', this)">✍️ Rédiger</button>
+  <button class="nav-btn" type="button" data-game="analyse" onclick="startGame('analyse', this)">🔎 Analyser</button>
 </nav>
 
 <section id="cours-section" class="section active">
@@ -1480,7 +1533,74 @@ const BEAKER_QUESTIONS = [
 // ========================
 //  STATE
 // ========================
-const GAME_ORDER = ['classify', 'vocab', 'fillin', 'beaker', 'sentence', 'truefalse'];
+const R_SUBS = {"eau": {"article": "l’eau", "label": "Eau", "image": "https://raw.githubusercontent.com/Nabo33/Images/72d48c26da4f714c6caa8158fe36b44c56e49ecf/Verre%20d%E2%80%99eau%20et%20bouteille%20%C3%A9clabouss%C3%A9e.png"}, "alcool": {"article": "l’alcool à brûler", "label": "Alcool à brûler", "image": "https://raw.githubusercontent.com/Nabo33/Images/2bf74eaaf7a52d10ecc184ace5465a0ea05a9638/Alcoola%20bruler.png"}, "bicarbonate": {"article": "le bicarbonate de sodium", "label": "Bicarbonate de sodium", "image": "https://raw.githubusercontent.com/Nabo33/Images/2bf74eaaf7a52d10ecc184ace5465a0ea05a9638/Bicarbonate%20de%20sodium%20et%20poudre%20blanche-5.png"}, "terre": {"article": "la terre", "label": "Terre", "image": "https://raw.githubusercontent.com/Nabo33/Images/2bf74eaaf7a52d10ecc184ace5465a0ea05a9638/Bocal%20de%20terre%20sur%20fond%20clair-4.png"}, "glycerine": {"article": "la glycérine", "label": "Glycérine", "image": "https://raw.githubusercontent.com/Nabo33/Images/2bf74eaaf7a52d10ecc184ace5465a0ea05a9638/Bouteille%20de%20glyc%C3%A9rine%20%C3%A9clair%C3%A9e%20en%20studio-3.png"}, "framboise": {"article": "le sirop de framboise", "label": "Sirop de framboise", "image": "https://raw.githubusercontent.com/Nabo33/Images/2bf74eaaf7a52d10ecc184ace5465a0ea05a9638/Bouteille%20de%20sirop%20de%20framboise-1.png"}, "menthe": {"article": "le sirop de menthe", "label": "Sirop de menthe", "image": "https://raw.githubusercontent.com/Nabo33/Images/2bf74eaaf7a52d10ecc184ace5465a0ea05a9638/Bouteille%20de%20sirop%20de%20menthe%20frais-4.png"}, "vinaigre": {"article": "le vinaigre", "label": "Vinaigre", "image": "https://raw.githubusercontent.com/Nabo33/Images/2bf74eaaf7a52d10ecc184ace5465a0ea05a9638/Bouteille%20de%20vinaigre%20au%20label%20v%C3%A9g%C3%A9tal-2.png"}, "huile": {"article": "l’huile d’olive", "label": "Huile d’olive", "image": "https://raw.githubusercontent.com/Nabo33/Images/2bf74eaaf7a52d10ecc184ace5465a0ea05a9638/Bouteille%20d%E2%80%99huile%20d%E2%80%99olive%20dor%C3%A9e-1.png"}, "encre": {"article": "l’encre bleue", "label": "Encre bleue", "image": "https://raw.githubusercontent.com/Nabo33/Images/2bf74eaaf7a52d10ecc184ace5465a0ea05a9638/Cartouche%20et%20bol%20d%E2%80%99encre%20bleue-1.png"}, "craie": {"article": "la craie", "label": "Craie", "image": "https://raw.githubusercontent.com/Nabo33/Images/2bf74eaaf7a52d10ecc184ace5465a0ea05a9638/Craie%20blanche%20et%20poussi%C3%A8re%20de%20craie-7.png"}, "poivre": {"article": "le poivre", "label": "Poivre", "image": "https://raw.githubusercontent.com/Nabo33/Images/2bf74eaaf7a52d10ecc184ace5465a0ea05a9638/Pot%20de%20poivre%20en%20verre-3.png"}, "sable": {"article": "le sable", "label": "Sable", "image": "https://raw.githubusercontent.com/Nabo33/Images/2bf74eaaf7a52d10ecc184ace5465a0ea05a9638/Pot%20de%20sable%20%C3%A9tiquet%C3%A9%20Sable-5.png"}, "farine": {"article": "la farine", "label": "Farine", "image": "https://raw.githubusercontent.com/Nabo33/Images/2bf74eaaf7a52d10ecc184ace5465a0ea05a9638/Sac%20de%20farine%20et%20bol%20de%20farine-6.png"}, "sel": {"article": "le sel", "label": "Sel", "image": "https://raw.githubusercontent.com/Nabo33/Images/2bf74eaaf7a52d10ecc184ace5465a0ea05a9638/Sel%20de%20table%20en%20cristaux-3.png"}, "sucre": {"article": "le sucre", "label": "Sucre", "image": "https://raw.githubusercontent.com/Nabo33/Images/2bf74eaaf7a52d10ecc184ace5465a0ea05a9638/Sucre%20en%20grains%20et%20en%20cubes.png"}, "balsamique": {"article": "le vinaigre balsamique", "label": "Vinaigre balsamique", "image": "https://raw.githubusercontent.com/Nabo33/Images/2bf74eaaf7a52d10ecc184ace5465a0ea05a9638/Vinaigre%20balsamique%20et%20raisins.png"}, "citron": {"article": "le jus de citron filtré", "label": "Jus de citron filtré", "image": "https://raw.githubusercontent.com/Nabo33/Images/2bf74eaaf7a52d10ecc184ace5465a0ea05a9638/Nature%20morte%20au%20jus%20de%20citron-4.png"}};
+const R_CASES = [{"a": "eau", "b": "menthe", "t": 0, "image": "https://raw.githubusercontent.com/Nabo33/Images/d23b16988c106f539b280cf408bea0d05da9e962/H03_menthe_a_leau.png"}, {"a": "eau", "b": "framboise", "t": 0, "image": "https://raw.githubusercontent.com/Nabo33/Images/08265891f7407b4473ba95c9382993419afb2409/Melange%20rougeatre.png"}, {"a": "eau", "b": "alcool", "t": 0, "image": "https://raw.githubusercontent.com/Nabo33/Images/08265891f7407b4473ba95c9382993419afb2409/Melangetranslucide.png"}, {"a": "eau", "b": "glycerine", "t": 0, "image": "https://raw.githubusercontent.com/Nabo33/Images/08265891f7407b4473ba95c9382993419afb2409/Melangetranslucide.png"}, {"a": "eau", "b": "encre", "t": 0, "image": "https://raw.githubusercontent.com/Nabo33/Images/08265891f7407b4473ba95c9382993419afb2409/Melangebleu.png"}, {"a": "eau", "b": "citron", "t": 0, "image": "https://raw.githubusercontent.com/Nabo33/Images/08265891f7407b4473ba95c9382993419afb2409/Melangejauneatre.png"}, {"a": "eau", "b": "huile", "t": 1, "image": "https://raw.githubusercontent.com/Nabo33/Images/08265891f7407b4473ba95c9382993419afb2409/Melangeeauhuile.png"}, {"a": "vinaigre", "b": "huile", "t": 1, "image": "https://raw.githubusercontent.com/Nabo33/Images/d23b16988c106f539b280cf408bea0d05da9e962/HE08_Vinaigrette.png"}, {"a": "citron", "b": "huile", "t": 1, "image": "https://raw.githubusercontent.com/Nabo33/Images/08265891f7407b4473ba95c9382993419afb2409/Melangecitronhuile.png"}, {"a": "glycerine", "b": "huile", "t": 1, "image": "https://raw.githubusercontent.com/Nabo33/Images/08265891f7407b4473ba95c9382993419afb2409/Melangeeauhuile.png"}, {"a": "balsamique", "b": "huile", "t": 1, "image": "https://raw.githubusercontent.com/Nabo33/Images/08265891f7407b4473ba95c9382993419afb2409/Melnagehuilevinaigre.png"}, {"a": "eau", "b": "sucre", "t": 2, "image": "https://raw.githubusercontent.com/Nabo33/Images/d23b16988c106f539b280cf408bea0d05da9e962/H01_eau_sucree.png"}, {"a": "eau", "b": "sel", "t": 2, "image": "https://raw.githubusercontent.com/Nabo33/Images/d23b16988c106f539b280cf408bea0d05da9e962/H02_eau_salee.png"}, {"a": "eau", "b": "bicarbonate", "t": 2, "image": "https://raw.githubusercontent.com/Nabo33/Images/08265891f7407b4473ba95c9382993419afb2409/Melangetranslucide.png"}, {"a": "citron", "b": "sucre", "t": 2, "image": "https://raw.githubusercontent.com/Nabo33/Images/08265891f7407b4473ba95c9382993419afb2409/Melangejauneatre.png"}, {"a": "eau", "b": "sable", "t": 3, "image": "https://raw.githubusercontent.com/Nabo33/Images/d23b16988c106f539b280cf408bea0d05da9e962/HE06_sable_dans_eau.png"}, {"a": "eau", "b": "farine", "t": 3, "image": "https://raw.githubusercontent.com/Nabo33/Images/d23b16988c106f539b280cf408bea0d05da9e962/HE07_eau_et_farine.png"}, {"a": "eau", "b": "poivre", "t": 3, "image": "https://raw.githubusercontent.com/Nabo33/Images/d23b16988c106f539b280cf408bea0d05da9e962/HE09_Eau_et_poivre.png"}, {"a": "eau", "b": "craie", "t": 3, "image": "https://raw.githubusercontent.com/Nabo33/Images/e760797099ce51b69092cd861e2c1e62a2fdc6a0/Melangecraie.png"}, {"a": "eau", "b": "terre", "t": 3, "image": "https://raw.githubusercontent.com/Nabo33/Images/e760797099ce51b69092cd861e2c1e62a2fdc6a0/Melangeterre.png"}, {"a": "huile", "b": "sel", "t": 3, "image": "https://raw.githubusercontent.com/Nabo33/Images/e760797099ce51b69092cd861e2c1e62a2fdc6a0/Melange%20selhuile.png"}];
+
+const R_TERMS=['miscibles','non-miscibles','soluble','insoluble'];
+let rOrder=[],rStep=0,rSelected=[],rParts=[],rMistake=false,rDone=false,rMessage='';
+function rStart(){rOrder=shuffle([0,1,2,3].flatMap(t=>shuffle(R_CASES.filter(c=>c.t===t)).slice(0,3)));rReset();}
+function rReset(){rStep=0;rSelected=[];rParts=['','','',''];rMistake=false;rDone=false;rMessage='';}
+function rCap(s){return s.charAt(0).toUpperCase()+s.slice(1);}
+function rInfo(){const c=rOrder[questionIndex],a=R_SUBS[c.a],b=R_SUBS[c.b],solid=c.t>=2,homo=c.t%2===0;return {c,a,b,solid,homo,term:R_TERMS[c.t]};}
+function rExpected(){const {a,b,solid,term}=rInfo();return solid?[rCap(b.article),'est',term,'dans '+a.article]:[rCap(a.article)+' et '+b.article,'sont',term,'entre eux'];}
+function rPhrase(p){return p.filter(x=>x&&x!=='—').join(' ')+'.';}
+function rFigure(sub,zoom=false){const img=`<img src="${sub.image}" alt="${escapeForHtml(sub.label)}">`;return `<figure class="r-figure">${zoom?`<button type="button" class="r-zoom-trigger" aria-label="Agrandir le mélange obtenu" title="Agrandir le mélange obtenu" onclick="rOpenZoom(this)">${img}<span class="r-zoom-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10" cy="10" r="6.5"/><path d="M15 15L21 21M7 10h6M10 7v6"/></svg></span></button>`:img}</figure>`;}
+function rOpenZoom(button){const dialog=document.getElementById('r-zoom-dialog');dialog.querySelector('img').src=button.querySelector('img').src;dialog.showModal();}
+
+function rOption(label,i){return `<button type="button" class="choice-btn ${rSelected.includes(i)?'selected':''}" aria-pressed="${rSelected.includes(i)}" onclick="rChoose(${i})">${rStep===1?(rSelected.includes(i)?'☑ ':'☐ '):''}${escapeForHtml(label)}</button>`;}
+function rChoose(i){if(rDone)return;rMessage='';if(rStep===1){if(rSelected.includes(i))rSelected=rSelected.filter(x=>x!==i);else if(rSelected.length<2)rSelected.push(i);}else rSelected=[i];renderReason();}
+function rPart(i,j){rParts[i]=rPartOptions()[i][j];rMessage='';renderReason();}
+function rPartOptions(){const {a,b}=rInfo();return [[rCap(a.article),rCap(b.article),rCap(a.article)+' et '+b.article,rCap(b.article)+' et '+a.article],['est','sont'],R_TERMS,['dans '+a.article,'dans '+b.article,'avec '+a.article,'avec '+b.article,'entre eux']];}
+function rValidate(){if(rDone)return;const {a,b,solid,homo,c,term}=rInfo();let ok=false,expected='',given='',hint='';
+if(rStep===0){const labels=['Deux liquides','Un liquide et un solide'];ok=rSelected[0]===Number(solid);expected=labels[Number(solid)];given=labels[rSelected[0]];hint='Observe l’état physique de chacune des deux substances.';}
+if(rStep===1){const ids=solid?[2,3]:[0,1];ok=rSelected.length===2&&ids.every(i=>rSelected.includes(i));expected=ids.map(i=>R_TERMS[i]).join(' / ');given=rSelected.map(i=>R_TERMS[i]).join(' / ');hint=solid?'Pour un solide et un liquide, on utilise les termes relatifs à la solubilité.':'Pour deux liquides, on utilise les termes relatifs à la miscibilité.';}
+if(rStep===2){const labels=['Mélange homogène','Mélange hétérogène'];ok=rSelected[0]===Number(!homo);expected=labels[Number(!homo)];given=labels[rSelected[0]];hint='Distingues-tu au moins deux constituants à l’œil nu ?';}
+if(rStep===3){ok=rSelected[0]===c.t;expected=term;given=R_TERMS[rSelected[0]];hint='Utilise le type de mélange obtenu pour départager les deux termes.';}
+if(rStep===4){
+  const p=rExpected(),reverse=rCap(b.article)+' et '+a.article;
+  const subjectOK=rParts[0]===p[0]||(!solid&&rParts[0]===reverse);
+  ok=subjectOK&&rParts.slice(1).every((x,i)=>x===p[i+1]);
+  expected=rPhrase(p);given=rPhrase(rParts);
+  if(rParts[2]!==term)hint='Attention ! Tu as déjà déterminé le terme scientifique à utiliser lors de ton raisonnement. Reprends tes réponses précédentes.';
+  else if(!subjectOK)hint='Interroge-toi sur le sujet de ta phrase : '+(solid?'qu’est-ce qui est '+term+' ?':'quelles substances sont '+term+' entre elles ?');
+  else if(!ok)hint='Le terme scientifique est bien choisi, mais ta phrase n’est pas correctement construite. Consulte ton cours pour savoir comment employer ce terme.';
+}
+if(!ok){rMistake=true;recordMistake(a.label+' + '+b.label+' — '+['États physiques','Deux termes possibles','Type de mélange','Terme scientifique','Phrase scientifique'][rStep],given,expected,hint);rMessage='❌ '+hint;renderReason();return;}
+rMessage='';rSelected=[];if(rStep<4){rStep++;renderReason();}else{rDone=true;answered=true;totalAnswered++;if(!rMistake)correctCount++;updateScoreBar();renderReason();}}
+function renderReason(){const {a,b,c,solid,homo,term}=rInfo();const prompts=['Que souhaite-t-on mélanger ?','Quels sont les deux termes scientifiques que l’on pourrait utiliser ?','Quel type de mélange obtient-on après agitation et repos ?','Quel terme scientifique faut-il finalement utiliser ?','Construis une phrase scientifique en utilisant les deux substances et le terme identifié.'];
+document.getElementById('q-type-badge').textContent='Raisonner';document.getElementById('q-text').textContent='';
+let html=`<div class="r-scene">${rFigure(a)}<span class="r-symbol">+</span>${rFigure(b)}${rStep>=2?`<span class="r-symbol r-arrow" aria-label="donne"><svg viewBox="0 0 32 24" width="100%" height="100%" aria-hidden="true"><path d="M3 12 H27 M19 4 L27 12 L19 20" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>${rFigure({label:'Mélange obtenu',image:c.image},true)}`:''}</div>`;
+const recap=[];if(rStep>0)recap.push(solid?'Un liquide et un solide':'Deux liquides');if(rStep>1)recap.push(solid?'soluble ou insoluble':'miscibles ou non-miscibles');if(rStep>2)recap.push(homo?'Mélange homogène':'Mélange hétérogène');if(rStep>3)recap.push(term);
+if(recap.length)html+=`<div class="r-recap">${recap.map(x=>`<span>✓ ${escapeForHtml(x)}</span>`).join('')}</div>`;
+html+=`<div class="question-text r-prompt">${escapeForHtml(prompts[rStep])}</div>`;
+if(rDone){html+=`<div class="feedback show ok">✅ ${escapeForHtml(rPhrase(rParts))}<br>${rMistake?'Tu as corrigé tes erreurs.':'Toutes les étapes sont réussies du premier coup !'}</div><div class="r-actions"><button class="btn" onclick="nextQuestion()">${questionIndex+1===sessionTotal?'Voir le bilan':'Situation suivante →'}</button></div>`;}
+else{if(rStep<4){let ids,opts;if(rStep===0){opts=['Deux liquides','Un liquide et un solide'];ids=[0,1];}if(rStep===1){opts=R_TERMS;ids=[0,1,2,3];}if(rStep===2){opts=['Mélange homogène','Mélange hétérogène'];ids=[0,1];}if(rStep===3){opts=R_TERMS;ids=solid?[2,3]:[0,1];}html+=`<div class="r-options">${ids.map(i=>rOption(opts[i],i)).join('')}</div>`;}else{const opts=rPartOptions();html+=`<div class="r-sentence" aria-live="polite">${rParts.map((x,i)=>x==='—'?'':escapeForHtml(x||'…')).join(' ').trim()}.</div>${opts.map((group,i)=>`<div class="r-part"><strong>${['Sujet','Verbe','Terme scientifique','Complément'][i]}</strong>${group.map((x,j)=>`<button class="r-chip ${rParts[i]===x?'selected':''}" aria-pressed="${rParts[i]===x}" onclick="rPart(${i},${j})">${escapeForHtml(x==='—'?'Fin de phrase':x)}</button>`).join('')}</div>`).join('')}`;}
+const ready=rStep===4?rParts.every(Boolean):rSelected.length===(rStep===1?2:1);html+=`<div class="r-feedback" role="status">${escapeForHtml(rMessage)}</div><div class="r-actions"><button class="btn" ${ready?'':'disabled'} onclick="rValidate()">${rStep===4?'Valider ma phrase':rStep===1?'Valider mes deux choix':'Valider'}</button></div>`;}
+document.getElementById('q-content').innerHTML=html;}
+
+
+function autoScene(c){const a=R_SUBS[c.a],b=R_SUBS[c.b];return `<div class="r-scene">${rFigure(a)}<span class="r-symbol">+</span>${rFigure(b)}${`<span class="r-symbol r-arrow" aria-label="donne"><svg viewBox="0 0 32 24" width="100%" height="100%" aria-hidden="true"><path d="M3 12 H27 M19 4 L27 12 L19 20" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>${rFigure({label:'Mélange obtenu',image:c.image},true)}`}</div>`;}
+function autoFinish(){rDone=true;answered=true;totalAnswered++;if(!rMistake)correctCount++;updateScoreBar();}
+function autoNext(){return `<div class="r-actions"><button class="btn" onclick="nextQuestion()">${questionIndex+1===sessionTotal?'Voir le bilan':'Situation suivante →'}</button></div>`;}
+function autoError(q,given,expected,hint){rMistake=true;recordMistake(q,given,expected,hint);rMessage='❌ '+hint;}
+function autoPick(i){if(rDone)return;const {a,b,c,term}=rInfo();if(i===c.t){autoFinish();rMessage='';}else autoError(a.label+' + '+b.label,R_TERMS[i],term,'Reprends mentalement les étapes de ton raisonnement.');renderAutonomous();}
+function autoPart(i,j){rParts[i]=rPartOptions()[i][j];rMessage='';renderAutonomous();}
+function autoValidate(){if(rDone||!rParts.every(Boolean))return;const {a,b,solid,term}=rInfo(),p=rExpected();const subjectOK=rParts[0]===p[0]||(!solid&&rParts[0]===rCap(b.article)+' et '+a.article);let hint='';if(rParts[2]!==term)hint='Le terme scientifique choisi ne convient pas à cette situation. Reprends ton raisonnement.';else if(!subjectOK)hint='Interroge-toi sur le sujet de ta phrase : '+(solid?'qu’est-ce qui est '+term+' ?':'quelles substances sont '+term+' entre elles ?');else if(rParts[1]!==p[1]||rParts[3]!==p[3])hint='Ta phrase n’est pas correctement construite. Consulte ton cours pour savoir comment employer ce terme.';if(hint)autoError(a.label+' + '+b.label,rPhrase(rParts),rPhrase(p),hint);else{autoFinish();rMessage='';}renderAutonomous();}
+function renderAutonomous(){const {a,b,c}=rInfo(),write=currentGame==='write';document.getElementById('q-type-badge').textContent=write?'Rédiger':'Vocabulaire';document.getElementById('q-text').textContent='';let html=autoScene(c)+`<div class="question-text r-prompt">${write?'Construis une phrase scientifique permettant d’exploiter le résultat de cette expérience.':'Quel terme scientifique faut-il employer ?'}</div>`;if(rDone){html+=`<div class="feedback show ok">✅ ${escapeForHtml(rPhrase(write?rParts:rExpected()))}</div>`+autoNext();}else if(write){html+=`<div class="r-sentence" aria-live="polite">${rParts.map(x=>escapeForHtml(x||'…')).join(' ')}.</div>`+rPartOptions().map((g,i)=>`<div class="r-part"><strong>${['Sujet','Verbe','Terme scientifique','Complément'][i]}</strong>${g.map((x,j)=>`<button class="r-chip ${rParts[i]===x?'selected':''}" aria-pressed="${rParts[i]===x}" onclick="autoPart(${i},${j})">${escapeForHtml(x)}</button>`).join('')}</div>`).join('')+`<div class="r-feedback" role="status">${escapeForHtml(rMessage)}</div><div class="r-actions"><button class="btn" ${rParts.every(Boolean)?'':'disabled'} onclick="autoValidate()">Valider ma phrase</button></div>`;}else{html+=`<div class="r-options">${R_TERMS.map((x,i)=>`<button class="choice-btn" onclick="autoPick(${i})">${rCap(x)}</button>`).join('')}</div><div class="r-feedback" role="status">${escapeForHtml(rMessage)}</div>`;}document.getElementById('q-content').innerHTML=html;}
+const A_CONCEPTS=[
+{q:'Mélanges et corps purs',items:[['Un mélange homogène contient une seule substance.',false],['Un mélange homogène peut être coloré.',true],['Un mélange contient plusieurs substances.',true],['Un liquide transparent est nécessairement un corps pur.',false],['Dans un mélange hétérogène, on distingue au moins deux constituants à l’œil nu.',true]]},
+{q:'Dissolution',items:[['Un solide dissous a disparu du mélange.',false],['Le solide dissous est toujours présent dans le mélange.',true],['Une petite quantité de sel totalement dissoute dans l’eau forme un mélange homogène.',true],['Le terme miscibles convient pour décrire la dissolution du sel dans l’eau.',false],['Un solide soluble peut rester visible si on en ajoute trop.',true]]},
+{q:'Miscibilité',items:[['Deux liquides miscibles forment un mélange homogène.',true],['Deux liquides non-miscibles forment toujours un mélange homogène après repos.',false],['La miscibilité concerne deux liquides.',true],['Deux liquides de couleurs différentes sont nécessairement non-miscibles.',false],['Deux liquides incolores peuvent être non-miscibles.',true]]},
+{q:'Vocabulaire scientifique',items:[['On peut dire que le sucre est soluble dans l’eau.',true],['On peut dire que le sucre et l’eau sont miscibles entre eux.',false],['Le mot homogène caractérise un mélange.',true],['Le mot soluble caractérise directement le mélange obtenu.',false],['On utilise le terme non-miscibles pour deux liquides qui restent séparés.',true]]}
+];
+let aOrder=[];
+function aExperiment(c){const a=R_SUBS[c.a],b=R_SUBS[c.b],solid=c.t>=2,homo=c.t%2===0,term=R_TERMS[c.t];let items=[[`Le mélange obtenu est ${homo?'homogène':'hétérogène'}.`,true],[`Le mélange obtenu est ${homo?'hétérogène':'homogène'}.`,false],[solid?`${rCap(b.article)} est ${term} dans ${a.article}.`:`${rCap(a.article)} et ${b.article} sont ${term} entre eux.`,true],[solid?`${rCap(a.article)} est ${term} dans ${b.article}.`:`${rCap(a.article)} et ${b.article} sont ${homo?'non-miscibles':'miscibles'} entre eux.`,false],[homo?'On ne distingue pas les constituants à l’œil nu.':'On distingue au moins deux constituants à l’œil nu.',true],[solid?`${rCap(a.article)} et ${b.article} sont ${homo?'miscibles':'non-miscibles'} entre eux.`:`${rCap(b.article)} est ${homo?'soluble':'insoluble'} dans ${a.article}.`,false]];if(solid&&homo)items.push(['Le solide n’est plus présent dans le mélange.',false]);return {q:a.label+' + '+b.label,c,items};}
+function aStart(){aOrder=shuffle([...shuffle(A_CONCEPTS).slice(0,2),...[0,1,2,3].map(t=>aExperiment(shuffle(R_CASES.filter(c=>c.t===t))[0]))]).map(q=>({...q,items:shuffle(q.items)}));rReset();}
+function aToggle(i){if(rDone)return;rSelected=rSelected.includes(i)?rSelected.filter(x=>x!==i):[...rSelected,i];rMessage='';renderAnalysis();}
+function aValidate(){if(rDone)return;const q=aOrder[questionIndex],ids=q.items.flatMap((x,i)=>x[1]?[i]:[]);if(ids.length===rSelected.length&&ids.every(i=>rSelected.includes(i))){autoFinish();rMessage='';}else{rMistake=true;if(!rMessage)recordMistake(q.q,rSelected.map(i=>q.items[i][0]).join(' / ')||'Aucune affirmation',ids.map(i=>q.items[i][0]).join(' / '),'Relis les affirmations.');rMessage='❌ Certaines affirmations ont été mal analysées. Relis attentivement chaque proposition et reprends les définitions de ton cours.';}renderAnalysis();}
+function renderAnalysis(){const q=aOrder[questionIndex];document.getElementById('q-type-badge').textContent='Analyser';document.getElementById('q-text').textContent='';let html=(q.c?autoScene(q.c):`<div class="question-text r-prompt">${escapeForHtml(q.q)}</div>`)+`<div class="question-text r-prompt">Sélectionne toutes les affirmations scientifiquement correctes.</div><div class="a-choices">${q.items.map((x,i)=>`<label class="a-choice"><input type="checkbox" ${rSelected.includes(i)?'checked':''} ${rDone?'disabled':''} onchange="aToggle(${i})"><span>${escapeForHtml(x[0])}</span></label>`).join('')}</div>`;html+=rDone?`<div class="feedback show ok">✅ Toutes les affirmations correctes ont été sélectionnées.</div>`+autoNext():`<div class="r-feedback" role="status">${escapeForHtml(rMessage)}</div><div class="r-actions"><button class="btn" onclick="aValidate()">Valider mes réponses</button></div>`;document.getElementById('q-content').innerHTML=html;}
+
+const GAME_ORDER = ['classify', 'reason', 'vocab', 'write', 'analyse'];
 
 let currentGame = null;
 let questionIndex = 0;
@@ -1643,7 +1763,23 @@ function positionClassifyExercise() {
 // ========================
 //  GAME START
 // ========================
+function showReasonIntro(){
+  document.getElementById('q-card').classList.remove('classify-mode');
+  document.getElementById('q-card').classList.add('reason-mode');
+  document.getElementById('scorebar').style.display='none';
+  document.getElementById('q-type-badge').textContent='Raisonner';
+  document.getElementById('q-counter').textContent='';
+  document.getElementById('q-text').textContent='';
+  hideFeedback();
+  document.getElementById('q-content').innerHTML=`<div class="r-intro"><h2>Utiliser le bon vocabulaire scientifique</h2><p>Pour chaque situation, tu vas apprendre à choisir le terme scientifique adapté au mélange réalisé, puis à l’utiliser dans une phrase.</p><ol><li>Identifie les états physiques des deux substances à mélanger.</li><li>Sélectionne les deux termes scientifiques envisageables.</li><li>Observe le mélange obtenu et détermine s’il est homogène ou hétérogène.</li><li>Choisis le terme scientifique adapté.</li><li>Construis une phrase scientifique avec ce terme.</li></ol><p class="r-intro-note">Tu rencontreras 12 situations. En cas d’erreur, une aide te permettra de corriger ta réponse avant de poursuivre.</p><div class="r-actions"><button class="btn" onclick="beginReason()">Commencer l’exercice →</button></div></div>`;
+  requestAnimationFrame(()=>{if(currentGame==='reason'&&document.querySelector('.r-intro')){const card=document.getElementById('q-card'),nav=document.querySelector('.nav');window.scrollTo({top:Math.max(0,card.getBoundingClientRect().top+window.scrollY-(getComputedStyle(nav).position==='sticky'?nav.getBoundingClientRect().height:0)-12),behavior:'instant'});}});
+}
+function beginReason(){if(currentGame!=='reason')return;document.getElementById('scorebar').style.display='flex';renderQuestion();}
 function startGame(type, btn) {
+  sessionTotal = ["reason","vocab"].includes(type) ? 12 : type === "write" ? 8 : type === "analyse" ? 6 : 10;
+  if(type === "vocab" || type === "write") {rOrder=shuffle([0,1,2,3].flatMap(t=>shuffle(R_CASES.filter(c=>c.t===t)).slice(0,type=== "write" ? 2 : 3)));rReset();}
+  if(type === "analyse") aStart();
+  if(type === "reason") rStart();
   currentGame = type;
   questionIndex = 0;
   answered = false;
@@ -1674,13 +1810,15 @@ function startGame(type, btn) {
 
   updateScoreBar();
   showGame(btn || type);
-  renderQuestion();
+  if(type === "reason") showReasonIntro();
+  else renderQuestion();
 }
 function restartGame() {
   startGame(currentGame);
 }
 
 function nextQuestion() {
+  if(["reason","vocab","write","analyse"].includes(currentGame)) rReset();
   questionIndex++;
   answered = false;
 
@@ -1712,11 +1850,14 @@ function nextQuestion() {
 //  RENDER DISPATCHER
 // ========================
 function renderQuestion() {
-  document.getElementById('q-counter').textContent = `Question ${questionIndex + 1} / ${sessionTotal}`;
+  document.getElementById('q-counter').textContent = `${currentGame === 'reason' ? 'Situation' : 'Question'} ${questionIndex + 1} / ${sessionTotal}`;
   document.getElementById('q-card').classList.toggle('classify-mode', currentGame === 'classify');
+  document.getElementById('q-card').classList.toggle('reason-mode', ['reason','vocab','write','analyse'].includes(currentGame));
   switch(currentGame) {
+    case 'reason': renderReason(); break;
     case 'classify': renderClassify(); break;
-    case 'vocab':    renderVocab(); break;
+    case 'vocab': case 'write': renderAutonomous(); break;
+    case 'analyse': renderAnalysis(); break;
     case 'fillin':   renderFillIn(); break;
     case 'sentence': renderSentence(); break;
     case 'beaker':   renderBeaker(); break;
@@ -1725,7 +1866,7 @@ function renderQuestion() {
   hideFeedback();
   // Placer la barre de progression juste sous la navigation fixe.
   // Le rendu étant dynamique, attendre la stabilisation de la mise en page.
-  if (currentGame === 'classify') {
+  if (['classify','reason','vocab','write','analyse'].includes(currentGame)) {
     requestAnimationFrame(() => requestAnimationFrame(positionClassifyExercise));
   } else {
     document.getElementById('q-card').scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -2021,6 +2162,9 @@ function answerTF(btn, chosen, correct, expl) {
 function getGameLabel(type) {
   const labels = {
     classify: 'homogène / hétérogène',
+    reason: 'raisonnement scientifique',
+    write: 'rédaction scientifique',
+    analyse: 'analyse des affirmations',
     vocab: 'vocabulaire scientifique',
     fillin: 'phrases à compléter',
     sentence: 'construction de phrases',
@@ -2067,7 +2211,7 @@ function showResults() {
   document.getElementById('res-stars').textContent = stars;
   document.getElementById('res-score').textContent = `${correctCount} / ${total}`;
   document.getElementById('res-msg').textContent = msg;
-  document.getElementById('res-detail').textContent = '';
+  document.getElementById('res-detail').textContent = ['reason','vocab','write','analyse'].includes(currentGame) ? 'Le score compte les situations réussies intégralement du premier coup.' : '';
   document.getElementById('res-review').innerHTML = buildMistakesReview();
 
   if (pct >= 80) launchConfetti();
@@ -2141,5 +2285,9 @@ document.addEventListener('DOMContentLoaded', () => {
   if (score) score.style.display = 'none';
 });
 </script>
+<dialog id="r-zoom-dialog" aria-label="Mélange obtenu agrandi" onclick="if(event.target===this)this.close()">
+  <button type="button" class="r-zoom-close" onclick="this.closest('dialog').close()" autofocus>✕ Fermer</button>
+  <img onclick="this.closest('dialog').close()" alt="Mélange obtenu agrandi">
+</dialog>
 </body>
 </html>
