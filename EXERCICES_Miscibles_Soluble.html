@@ -1567,6 +1567,7 @@ if(rStep===4){
 }
 if(!ok){rMistake=true;recordMistake(a.label+' + '+b.label+' — '+['États physiques','Deux termes possibles','Type de mélange','Terme scientifique','Phrase scientifique'][rStep],given,expected,hint);rMessage='❌ '+hint;renderReason();return;}
 rMessage='';rSelected=[];if(rStep<4){rStep++;renderReason();}else{rDone=true;answered=true;totalAnswered++;if(!rMistake)correctCount++;updateScoreBar();renderReason();}}
+function rSkip(){if(currentGame!=='reason'||rDone)return;totalAnswered++;updateScoreBar();nextQuestion();}
 function renderReason(){const {a,b,c,solid,homo,term}=rInfo();const prompts=['Que souhaite-t-on mélanger ?','Quels sont les deux termes scientifiques que l’on pourrait utiliser ?','Quel type de mélange obtient-on après agitation et repos ?','Quel terme scientifique faut-il finalement utiliser ?','Construis une phrase scientifique en utilisant les deux substances et le terme identifié.'];
 document.getElementById('q-type-badge').textContent='Raisonner';document.getElementById('q-text').textContent='';
 let html=`<div class="r-scene">${rFigure(a)}<span class="r-symbol">+</span>${rFigure(b)}${rStep>=2?`<span class="r-symbol r-arrow" aria-label="donne"><svg viewBox="0 0 32 24" width="100%" height="100%" aria-hidden="true"><path d="M3 12 H27 M19 4 L27 12 L19 20" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>${rFigure({label:'Mélange obtenu',image:c.image},true)}`:''}</div>`;
@@ -1575,7 +1576,7 @@ if(recap.length)html+=`<div class="r-recap">${recap.map(x=>`<span>✓ ${escapeFo
 html+=`<div class="question-text r-prompt">${escapeForHtml(prompts[rStep])}</div>`;
 if(rDone){html+=`<div class="feedback show ok">✅ ${escapeForHtml(rPhrase(rParts))}<br>${rMistake?'Tu as corrigé tes erreurs.':'Toutes les étapes sont réussies du premier coup !'}</div><div class="r-actions"><button class="btn" onclick="nextQuestion()">${questionIndex+1===sessionTotal?'Voir le bilan':'Situation suivante →'}</button></div>`;}
 else{if(rStep<4){let ids,opts;if(rStep===0){opts=['Deux liquides','Un liquide et un solide'];ids=[0,1];}if(rStep===1){opts=R_TERMS;ids=[0,1,2,3];}if(rStep===2){opts=['Mélange homogène','Mélange hétérogène'];ids=[0,1];}if(rStep===3){opts=R_TERMS;ids=solid?[2,3]:[0,1];}html+=`<div class="r-options">${ids.map(i=>rOption(opts[i],i)).join('')}</div>`;}else{const opts=rPartOptions();html+=`<div class="r-sentence" aria-live="polite">${rParts.map((x,i)=>x==='—'?'':escapeForHtml(x||'…')).join(' ').trim()}.</div>${opts.map((group,i)=>`<div class="r-part"><strong>${['Sujet','Verbe','Terme scientifique','Complément'][i]}</strong>${group.map((x,j)=>`<button class="r-chip ${rParts[i]===x?'selected':''}" aria-pressed="${rParts[i]===x}" onclick="rPart(${i},${j})">${escapeForHtml(x==='—'?'Fin de phrase':x)}</button>`).join('')}</div>`).join('')}`;}
-const ready=rStep===4?rParts.every(Boolean):rSelected.length===(rStep===1?2:1);html+=`<div class="r-feedback" role="status">${escapeForHtml(rMessage)}</div><div class="r-actions"><button class="btn" ${ready?'':'disabled'} onclick="rValidate()">${rStep===4?'Valider ma phrase':rStep===1?'Valider mes deux choix':'Valider'}</button></div>`;}
+const ready=rStep===4?rParts.every(Boolean):rSelected.length===(rStep===1?2:1);html+=`<div class="r-feedback" role="status">${escapeForHtml(rMessage)}</div><div class="r-actions"><button class="btn" ${ready?'':'disabled'} onclick="rValidate()">${rStep===4?'Valider ma phrase':rStep===1?'Valider mes deux choix':'Valider'}</button><button type="button" class="btn secondary" onclick="rSkip()">Passer à une autre situation →</button></div>`;}
 document.getElementById('q-content').innerHTML=html;}
 
 
@@ -2211,7 +2212,7 @@ function showResults() {
   document.getElementById('res-stars').textContent = stars;
   document.getElementById('res-score').textContent = `${correctCount} / ${total}`;
   document.getElementById('res-msg').textContent = msg;
-  document.getElementById('res-detail').textContent = ['reason','vocab','write','analyse'].includes(currentGame) ? 'Le score compte les situations réussies intégralement du premier coup.' : '';
+  document.getElementById('res-detail').textContent = ['reason','vocab','write','analyse'].includes(currentGame) ? (currentGame==='reason'?'Le score compte les situations réussies intégralement du premier coup. Les situations passées ne rapportent aucun point.':'Le score compte les situations réussies intégralement du premier coup.') : '';
   document.getElementById('res-review').innerHTML = buildMistakesReview();
 
   if (pct >= 80) launchConfetti();
