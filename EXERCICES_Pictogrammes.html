@@ -1462,24 +1462,86 @@ header p,
   display:block !important;
 }
 
+.practice-feedback.near{background:#fff4d6;color:#805400;border:1px solid #e8b84d}
+</style>
+<style>
+.practice-feedback{min-height:44px;padding:8px 12px;}
+.practice-feedback:empty{background:transparent;}
+@media(max-width:700px){.practice-feedback{min-height:40px;padding:6px 10px;}}
+</style>
+<style>
+#instruction[hidden]{display:none!important}.photo-zoom{position:relative;display:block;width:100%;padding:0;border:0;background:transparent;cursor:zoom-in;border-radius:12px}.photo-zoom .product{display:block}.zoom-lens{position:absolute;right:7px;bottom:7px;display:grid;place-items:center;width:34px;height:34px;border:1px solid #dde1f0;border-radius:50%;background:#fff;color:#1a73e8;box-shadow:0 2px 6px #0002;pointer-events:none}.photo-zoom:focus-visible{outline:2px solid #1a73e8;outline-offset:3px}
+</style><style>
+@media(max-width:700px){#work.answered .practice-actions{position:static;}}
+.practice-mode .wrap{padding-bottom:36px!important;}
+</style>
+<style>#cwActiveClue{display:none!important} #cwFloatingClue{z-index:1000; font-size:1.04rem; box-shadow:0 5px 20px #1a3e7533;} @media(max-width:700px){#cwFloatingClue{font-size:.92rem}}</style><style>
+#cwFloatingClue{transform:none;pointer-events:auto;display:flex;align-items:flex-start;gap:8px;padding:10px 10px 10px 12px;max-width:calc(100vw - 16px);font-size:.95rem;line-height:1.4;background:#f5f9ff;box-shadow:0 6px 22px #1a3e7533;max-height:45dvh;overflow:auto}
+#cwFloatingText{flex:1;min-width:0}#cwCloseClue{flex:0 0 27px;height:27px;border:0;border-radius:50%;background:#e2ebf8;color:#375781;font:700 21px/1 Nunito,sans-serif;cursor:pointer}#cwCloseClue:hover,#cwCloseClue:focus-visible{background:#d3e2f5;outline:2px solid #1a73e8}
+#crosswordGrid input{scroll-margin-top:calc(var(--cw-nav-height,68px) + 60px)}
+@media(max-width:700px){#cwFloatingClue{font-size:.87rem;padding:8px;gap:5px}}
+</style><style>#feedback[hidden]{display:none!important}</style>
+
+<style>
+#result .test-summary{max-width:760px;margin:auto;text-align:left;display:grid;gap:14px}
+#result .test-head{text-align:center;padding:8px 0 12px}
+#result .test-head h2{margin:0 0 6px}
+#result .test-head .result-score{font-size:clamp(2.5rem,7vw,3.8rem);line-height:1.15}
+#result .test-head p{color:#657085;font-weight:800;margin-top:8px}
+#result .test-panel{border:1px solid #dde1f0;border-radius:16px;padding:16px;background:#fff}
+#result .test-panel h3{font-size:1.05rem;text-transform:none;letter-spacing:0;color:#1a73e8;margin:0 0 12px}
+#result .test-summary .result-row{max-width:none;margin:10px 0;display:grid;grid-template-columns: minmax(100px,135px) 1fr 40px;gap:10px}
+#result .test-summary .result-row span:first-child{width:auto}
+#result .test-summary .result-row strong{text-align:right;font-variant-numeric:tabular-nums}
+#result .review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:9px}
+#result .review-picto{display:grid;justify-items:center;align-content:start;gap:6px;border:1px solid #dde1f0;border-radius:12px;padding:10px 6px;text-align:center;font-size:.85rem;font-weight:800;line-height:1.25;background:#f8faff}
+#result .review-picto img{width:55px;height:55px;object-fit:contain}
+#result .test-corrections summary{cursor:pointer;color:#1a73e8;font-weight:900;list-style-position:inside}
+#result .test-corrections[open] summary{margin-bottom:12px}
+#result .correction-item{display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px;align-items:center;padding:10px 0;border-top:1px solid #e8ebf3;font-size:.94rem;line-height:1.4}
+#result .correction-item img{width:44px;height:44px;object-fit:contain}
+#result .correction-item small{display:block;color:#657085;font-weight:800;margin-bottom:3px}
+#result .correction-item p{margin:0;color:#075b34;font-weight:800;overflow-wrap:anywhere}
+#result .test-restart{text-align:center}
+#result .spelling-line{font-weight:800;line-height:1.5;color:#856000}
+@media(max-width:700px){#result{padding:4px}#result .test-panel{padding:12px}#result .test-summary .result-row{grid-template-columns:100px 1fr 32px;gap:7px;font-size:.9rem}#result .review-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
-<body>
-<div class="bubbles" id="bubbles"></div>
-<header class="hero"><div class="logo">⚠️</div><h1>Pictogrammes de danger</h1><p>Sciences · Classe de 6ème</p></header>
 
-<nav class="main-nav tabs" aria-label="Navigation">
-  <button class="main-btn active" data-view="cours">📚 Cours</button>
-  <button class="main-btn" data-page="page-qcm">🧩 Reconnaître</button>
-  <button class="main-btn" data-page="page-match">🎓 Associer</button>
-  <button class="main-btn" data-page="page-photo">🧴 Produits</button>
-  <button class="main-btn" data-page="page-sort">🗂️ Familles</button>
-  <button class="main-btn" data-page="page-crossword">🔤 Mots croisés</button>
-</nav>
+<style>
+body{overflow-x:hidden}.hero .logo{animation:none}.hero:after{display:none}.main-nav{position:sticky!important;top:0;gap:8px!important}.main-nav .main-btn{min-width:0;max-width:none;flex:0 1 auto;padding:9px 16px}.wrap{padding-top:12px!important}.practice-mode .wrap{padding-bottom:20px!important}.practice{max-width:980px;margin:auto;background:white;border-radius:20px;padding:20px;box-shadow:0 3px 14px #00000012}.practice-top{display:flex;align-items:center;gap:14px;font-weight:800;font-size:.95rem}.track{height:9px;flex:1;background:#e4e9f2;border-radius:20px;overflow:hidden}.track div{height:100%;background:linear-gradient(90deg,#1a73e8,#7c4dff);transition:width .2s}.score-tag{background:#fff1b8;border-radius:20px;padding:5px 12px}.practice h2{justify-content:center;text-align:center;font-size:1.4rem;margin:14px 0 8px;line-height:1.3}.subline{text-align:center;color:#657085;font-size:.92rem;margin:0 0 12px}.stage{display:grid;grid-template-columns:1fr;gap:14px;align-items:center;min-height:180px}.stage.visual{grid-template-columns:minmax(140px,30%) 1fr}.stimulus{text-align:center;display:grid;justify-items:center;gap:8px}.stimulus:empty{display:none}.stimulus img{width:128px;height:128px;object-fit:contain}.stimulus img.product{width:100%;height:230px;cursor:zoom-in}.stimulus .label{font-weight:800}.answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.answers.long{grid-template-columns:1fr}.answer{border:2px solid #dde1f0;background:white;color:#1a1a2e;border-radius:13px;font:800 1rem Nunito,sans-serif;padding:12px;min-height:52px;cursor:pointer;line-height:1.3}.answer img{width:88px;height:88px;object-fit:contain}.answer.chosen{border-color:#1a73e8;background:#e8f0fe}@media(hover:hover) and (pointer:fine){.answer:hover:not(:disabled){border-color:#1a73e8}}.answer.right{border-color:#0f9d58;background:#e6f4ea;color:#075b34}.answer.incorrect{border-color:#ea4335;background:#fce8e6;color:#9e2119}.answer:disabled{cursor:default}.typed{font:800 1.1rem Nunito,sans-serif;border:2px solid #dde1f0;border-radius:12px;padding:12px;width:100%;text-align:center}.practice-feedback{min-height:65px;margin-top:12px;padding:10px 14px;border-radius:12px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;font-size:.94rem;color:#657085;background:#f8f9ff}.practice-feedback.ok{background:#e6f4ea;color:#075b34}.practice-feedback.ko{background:#fce8e6;color:#9e2119}.practice-actions{display:flex;justify-content:center;gap:12px;align-items:center;margin-top:12px}.practice-actions .btn{margin:0;min-width:190px;justify-content:center}.minor{border:0;background:none;color:#657085;font:700 .88rem Nunito,sans-serif;cursor:pointer;padding:9px}.practice-bottom{text-align:center;margin-top:8px}.step-line{text-align:center;font-weight:800;color:#1a73e8;font-size:.9rem}.result{text-align:center;padding:18px}.result h2{font-size:1.6rem}.result-score{font-size:2.5rem;font-weight:900;color:#1a73e8}.result-row{display:flex;align-items:center;gap:12px;margin:12px auto;max-width:580px;text-align:left}.result-row span:first-child{width:130px;font-weight:800}.result-row .track{height:8px}.revision{margin:18px auto;max-width:650px;line-height:1.6}.crossword-grid{grid-template-columns:repeat(23,var(--cell))!important;gap:2px!important;--cell:clamp(12px,2.1vw,28px);width:max-content;max-width:100%;padding:5px!important}.crossword-grid .cw-cell,.crossword-grid .cw-cell input{width:var(--cell)!important;height:var(--cell)!important;border-radius:4px;font-size:clamp(9px,1.3vw,16px)}.crossword-wrap{grid-template-columns:auto minmax(200px,1fr)}.crossword-grid .num{font-size:7px;top:0;left:1px}.image-modal img{cursor:zoom-out}.practice .hidden{display:none!important}
+@media(max-width:700px){.main-nav{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));padding:7px!important;gap:5px!important}.main-nav .main-btn{width:100%;min-height:36px;font-size:.79rem!important;padding:5px}.practice{padding:12px}.practice h2{font-size:1.15rem}.stage.visual{grid-template-columns:1fr}.stimulus img{width:88px;height:88px}.stimulus img.product{height:160px}.answer{font-size:.92rem;padding:9px;min-height:44px}.answer img{width:64px;height:64px}.practice-top{gap:7px;font-size:.8rem}.score-tag{padding:4px 7px}.practice-feedback{min-height:48px;font-size:.86rem}.practice-actions{position:sticky;bottom:0;background:#fff;padding:6px;z-index:8}.crossword-wrap{grid-template-columns:1fr}.crossword-grid{--cell:clamp(10px,3.55vw,25px);gap:1px!important}.result-row span:first-child{width:100px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<style>
+#page-crossword .crossword-tools{position:sticky;top:var(--cw-nav-height,68px);z-index:19;gap:8px;margin-bottom:12px;padding:8px 12px;box-shadow:0 3px 14px #00000014}
+#cwActiveClue{flex:1 0 100%;background:#e8f0fe;border-left:4px solid #1a73e8;border-radius:10px;padding:10px 12px;color:#1a3e75;font-weight:800;line-height:1.35;text-align:left;overflow-wrap:anywhere}
+#cwActiveClue.is-complete{background:#f1f3f5;border-left-color:#94a3b8;color:#657085}
+#crosswordClues li.word-complete{color:#697586;background:#f1f3f5;border-radius:8px;padding:5px 7px;font-weight:700}
+#crosswordClues li.active-clue.word-complete{border-color:#94a3b8;box-shadow:none}
+#crosswordClues li{cursor:pointer}
+#crosswordGrid input{scroll-margin-top:calc(var(--cw-nav-height,68px) + 145px);scroll-margin-bottom:24px}
+#crosswordGrid .cw-cell.active-word input:not(:focus){background:#e8f0fe;border-color:#a9c8f4}
+#crosswordGrid .cw-cell.good.active-word input:not(:focus){background:var(--vert-clair);border-color:var(--vert)}
+#crosswordGrid .cw-cell.bad.active-word input:not(:focus){background:var(--rouge-clair);border-color:var(--rouge)}
+@media(max-width:700px){#page-crossword .crossword-tools{padding:6px;gap:5px}#cwActiveClue{font-size:.87rem;padding:7px 9px}#page-crossword .crossword-tools-label{font-size:.85rem}}
+</style>
 
-<div class="wrap">
-  <section class="panel" id="main-panel">
-    <div id="cours" class="view active">
+<style>
+/* Définition toujours accessible pendant la saisie des mots croisés. */
+body:has(#page-crossword.active){overflow-x:clip}
+#cwFloatingClue{position:fixed;z-index:100;left:50%;transform:translateX(-50%);width:min(720px,calc(100% - 24px));padding:10px 14px;border:1px solid #bdd5fa;border-left:4px solid #1a73e8;border-radius:12px;background:#e8f0fe;color:#1a3e75;font-weight:800;line-height:1.35;box-shadow:0 4px 16px #1a3e7526;pointer-events:none;overflow-wrap:anywhere}
+#cwFloatingClue.is-complete{background:#f1f3f5;border-color:#94a3b8;color:#657085}
+#cwFloatingClue[hidden]{display:none!important}
+@media(max-width:700px){#cwFloatingClue{font-size:.87rem;padding:8px 10px}}
+</style>
+<style>
+/* Priorité finale : la bulle reste dans la fenêtre et la croix demeure accessible. */
+#cwFloatingClue{transform:none;right:auto;bottom:auto;box-sizing:border-box;min-width:0;min-height:0;pointer-events:auto;z-index:1000;overflow:hidden;align-items:flex-start;display:flex;gap:8px;}
+#cwFloatingText{overflow:auto;max-height:var(--cw-text-height,none);overflow-wrap:anywhere;}
+#cwCloseClue{flex-shrink:0;}
+</style>
+<body><header class="hero"><div class="logo">⚠️</div><h1>Pictogrammes de danger</h1><p>Sciences · Classe de 6ème</p></header><nav class="main-nav tabs" aria-label="Navigation"><button class="main-btn active" data-mode="cours">📚 Cours</button><button class="main-btn" data-mode="memo">🧠 Mémoriser</button><button class="main-btn" data-mode="understand">💡 Comprendre</button><button class="main-btn" data-mode="classify">🗂️ Classer</button><button class="main-btn" data-mode="reason">🔍 Raisonner</button><button class="main-btn" data-mode="test">🏆 Se tester</button><button class="main-btn" data-mode="page-crossword">🔤 Bonus</button></nav><main class="wrap">    <div id="cours" class="view active">
 
       <p class="course-intro course-intro-main">
         Un pictogramme permet d'identifier rapidement quel est le danger et les précautions qu'il est nécessaire de prendre lors du stockage ou lors de l'utilisation de produits chimiques.
@@ -1572,95 +1634,23 @@ header p,
             <img src="https://raw.githubusercontent.com/Nabo33/Images/01de3ea0e519d9550c75f0a468f9f54e40ef2583/Pictogramme-chimique-environnement.jpg" alt="Polluant pour l&#x27;environnement" loading="lazy">
             <span>Polluant pour l&#x27;environnement</span>
           </span>
-            <span class="danger-mini-picto" title="Nocif / irritant">
-            <img src="https://raw.githubusercontent.com/Nabo33/Images/01de3ea0e519d9550c75f0a468f9f54e40ef2583/Pictogramme-chimique-point-dexclamation.jpg" alt="Nocif / irritant" loading="lazy">
-            <span>Nocif / irritant</span>
-          </span>
+            
           </div>
         </div>
       </div>
 
       <div class="callout tip danger-classes-note">
-        ⚠️ Certains pictogrammes peuvent appartenir à plusieurs familles : <strong>Corrosif</strong> peut être classé comme danger physique ou danger pour la santé ; <strong>Nocif / irritant</strong> peut être classé comme danger pour la santé ou danger pour l’environnement.
+        ⚠️ Certains pictogrammes peuvent appartenir à plusieurs familles : <strong>Corrosif</strong> peut être classé comme danger physique ou danger pour la santé.
       </div>
       </section>
 
     </div>
 
-    <div id="defis" class="view">
-      <h2 class="section-title">Défis interactifs</h2>
-      <div class="callout defis-intro">Tu peux changer de défi quand tu le souhaites. Les questions reviennent en boucle seulement après avoir parcouru toute la banque.</div>
-
-      <div class="challenge-nav">
-        <button class="challenge-btn active" data-page="page-qcm">Reconnaître</button>
-        <button class="challenge-btn" data-page="page-match">Défi 2<br>Faire les <br>bonnes associations</button>
-        <button class="challenge-btn" data-page="page-photo">Défi 3<br>Dangers de <br>produits chimiques</button>
-        <button class="challenge-btn" data-page="page-sort">Défi 4<br>Classes de <br>dangers</button>
-      </div>
-
-      <div id="page-qcm" class="challenge-page active">
-        <div class="exercise-box">
-          <div class="exercise-status"><div class="status-label">Question <span id="qcmProgressText">1 / 9</span></div><div class="status-progress"><div id="qcmProgressFill"></div></div><div class="status-score">⭐ <span id="qcmScore">0 / 0</span></div></div>
-          <div class="question" id="qcmQuestion"></div>
-          <div class="options" id="qcmOptions"></div>
-          <div class="action-row">
-            <button class="btn" id="qcmNext">Question suivante →</button>
-            <button class="btn secondary" id="qcmRestart" type="button">🔄 Recommencer</button>
-          </div>
-        </div>
-        <div class="feedback" id="qcmFeedback"></div>
-      </div>
-
-      <div id="page-match" class="challenge-page">
-        <div class="exercise-box">
-          <p class="question match-title">Associe chaque nom au bon pictogramme.</p>
-          <p class="match-hint">Clique sur un nom, puis clique dans la case située sous l’image correspondante.</p>
-          <div class="exercise-status"><div class="status-label">Associations <span id="matchProgressText">0 / 9</span></div><div class="status-progress"><div id="matchProgressFill"></div></div><div class="status-score">⭐ <span id="matchScore">0 / 0</span></div></div>
-          <div class="match-layout"><div class="bank" id="labelBank"></div><div class="dropgrid" id="matchGrid"></div></div>
-          <div class="action-row assoc-actions-center">
-            <button class="btn primary" id="checkMatch">Vérifier</button>
-            <button class="btn secondary" id="newMatchRound">🔄 Recommencer</button>
-            
-          </div>
-        </div>
-        <div class="feedback" id="matchFeedback"></div>
-      </div>
-
-      <div id="page-photo" class="challenge-page">
-        <div class="exercise-box">
-          <div class="exercise-status"><div class="status-label">Question <span id="photoProgressText">1 / 10</span></div><div class="status-progress"><div id="photoProgressFill"></div></div><div class="status-score">⭐ <span id="photoScore">0 / 0</span></div></div>
-          <div class="photo-wrap" id="photoWrap"></div>
-          <div class="question" id="photoQuestion"></div>
-          <div class="options" id="photoOptions"></div>
-          <div class="action-row">
-            <button class="btn primary" id="checkPhoto">Vérifier</button>
-            <button class="btn" id="photoNext">Question suivante →</button>
-            <button class="btn secondary" id="photoRestart" type="button">🔄 Recommencer</button>
-          </div>
-        </div>
-        <div class="feedback" id="photoFeedback"></div>
-      </div>
-
-      <div id="page-sort" class="challenge-page">
-        <div class="exercise-box">
-          <p class="question sort-question">Pour chaque pictogramme, choisis la bonne famille :<span class="sort-help-list">• Danger physique<br>• Danger pour la santé<br>• Danger pour l'environnement</span></p>
-          <div class="exercise-status"><div class="status-label">Classement <span id="sortProgressText">0 / 9</span></div><div class="status-progress"><div id="sortProgressFill"></div></div><div class="status-score">⭐ <span id="sortScore">0 / 0</span></div></div>
-          <div class="sort-grid" id="sortGrid"></div>
-          <div class="action-row">
-            <button class="btn primary" id="checkSort">Vérifier</button>
-            <button class="btn secondary" id="newSortRound">🔄 Recommencer</button>
-            
-          </div>
-        </div>
-        <div class="feedback" id="sortFeedback"></div>
-      </div>
-
-
-
-      <div id="page-crossword" class="challenge-page">
+<section id="practice" class="view"><div class="practice"><div id="work"><div class="practice-top"><span id="progressText"></span><div class="track" role="progressbar" aria-label="Progression"><div id="progressFill"></div></div><span class="score-tag" id="score"></span></div><div class="step-line" id="stepLine"></div><h2 id="prompt"></h2><p class="subline" id="instruction"></p><div class="stage" id="stage"><div class="stimulus" id="stimulus"></div><div id="answers" class="answers"></div></div><div class="practice-feedback" id="feedback" aria-live="polite"></div><div class="practice-actions"><button class="btn primary" id="advance" disabled>Vérifier</button></div><div class="practice-bottom"><button class="minor" id="restart">↻ Recommencer la série</button></div></div><div id="result" class="result hidden"></div></div></section>      <div id="page-crossword" class="view">
         <h2 class="section-title">🔤 Mots croisés</h2>
         <p class="exercise-instruction">Complète les mots croisés avec les noms des pictogrammes. Écris sans accent : les lettres se mettent automatiquement en majuscules.</p>
         <div class="crossword-tools">
+          <div id="cwActiveClue" aria-live="polite">Choisis une case pour afficher sa définition.</div>
           <span class="crossword-tools-label">Sens d’écriture :</span>
           <div class="crossword-switch" role="group" aria-label="Sens d’écriture">
             <label><input type="radio" name="crosswordDirection" value="H" checked><span>Horizontal →</span></label>
@@ -1682,77 +1672,26 @@ header p,
         </div>
         <div class="feedback" id="crosswordFeedback"></div>
       </div>
-
-    </div>
-  </section>
-</div>
-
-
-<div class="image-modal" id="imageModal" aria-hidden="true" onclick="closeProductImageModal(event)">
-  <button type="button" class="image-modal-close" onclick="closeProductImageModal()">✕</button>
-  <img id="imageModalImg" src="" alt="Image agrandie">
-</div>
-
-<script>
-const pictos = [{"id": "inflammable", "name": "Inflammable", "category": "physique", "categoryLabel": "Danger physique", "short": "Peut s'enflammer au contact d'une flamme, d'une étincelle ou sous l'effet de la chaleur.", "tip": "On éloigne ce produit des flammes et des sources de chaleur.", "img": "https://raw.githubusercontent.com/Nabo33/Images/01de3ea0e519d9550c75f0a468f9f54e40ef2583/Pictogramme-inflammable.jpg"}, {"id": "explosif", "name": "Explosif", "category": "physique", "categoryLabel": "Danger physique", "short": "Peut exploser sous l'effet d'une flamme, d'un choc, de frottements, d'une étincelle ou de la chaleur.", "tip": "On évite les chocs, les frottements et la chaleur.", "img": "https://raw.githubusercontent.com/Nabo33/Images/01de3ea0e519d9550c75f0a468f9f54e40ef2583/Pictogramme-chimique-explosion.jpg"}, {"id": "comburant", "name": "Comburant", "category": "physique", "categoryLabel": "Danger physique", "short": "Peut provoquer ou aggraver un incendie.", "tip": "Un produit comburant aide un feu à se développer.", "img": "https://raw.githubusercontent.com/Nabo33/Images/01de3ea0e519d9550c75f0a468f9f54e40ef2583/Pictogramme-chimique-comburant.jpg"}, {"id": "gaz", "name": "Gaz sous pression", "category": "physique", "categoryLabel": "Danger physique", "short": "Gaz comprimé, liquéfié ou dissous sous pression.", "tip": "On évite les chocs et la chaleur.", "img": "https://raw.githubusercontent.com/Nabo33/Images/01de3ea0e519d9550c75f0a468f9f54e40ef2583/Pictogramme-chimique-gaz-sous-pression.jpg"}, {"id": "corrosif", "name": "Corrosif", "category": "sante", "categoryLabel": "Danger pour la santé", "short": "Attaque et ronge les métaux ainsi que les matières organiques : la peau, les yeux...", "tip": "Gants, lunettes et même blouses sont indispensables.", "img": "https://raw.githubusercontent.com/Nabo33/Images/01de3ea0e519d9550c75f0a468f9f54e40ef2583/Pictogramme-chimique-corrosif.jpg"}, {"id": "toxique", "name": "Toxique / mortel", "category": "sante", "categoryLabel": "Danger pour la santé", "short": "Empoisonne rapidement, même à faible dose. Peut entraîner la mort.", "tip": "On ne sent pas, on ne goûte pas, on ne touche absolument pas !", "img": "https://raw.githubusercontent.com/Nabo33/Images/01de3ea0e519d9550c75f0a468f9f54e40ef2583/Pictogramme-chimique-toxique.jpg"}, {"id": "danger_sante", "name": "Fort danger pour la santé", "category": "sante", "categoryLabel": "Danger pour la santé", "short": "Peut être cancérigène, mutagène, toxique pour la reproduction ou provoquer de graves effets sur les poumons à long terme.", "tip": "Le danger peut être grave même s'il n'est pas immédiat.", "img": "https://raw.githubusercontent.com/Nabo33/Images/01de3ea0e519d9550c75f0a468f9f54e40ef2583/Pictogramme-chimique-CMR.jpg"}, {"id": "nocif", "name": "Nocif / irritant", "category": "sante", "categoryLabel": "Danger pour la santé", "short": "Peut être irritant, provoquer des allergies cutanées ou être nocif à forte dose.", "tip": "On lit l'étiquette avant d'utiliser le produit.", "img": "https://raw.githubusercontent.com/Nabo33/Images/01de3ea0e519d9550c75f0a468f9f54e40ef2583/Pictogramme-chimique-point-dexclamation.jpg"}, {"id": "polluant", "name": "Polluant pour l'environnement", "category": "environnement", "categoryLabel": "Danger pour l'environnement", "short": "Provoque des effets néfastes sur les organismes du milieu aquatique.", "tip": "On ne jette jamais ce produit dans l'évier ou dans la nature.", "img": "https://raw.githubusercontent.com/Nabo33/Images/01de3ea0e519d9550c75f0a468f9f54e40ef2583/Pictogramme-chimique-environnement.jpg"}];
-
-const productQuestions = [{"product": "Nettoyant déboucheur", "image": "https://raw.githubusercontent.com/Nabo33/Images/74778c762dcc49ae29e1a6c768099f2cf3a114c4/D%C3%A9boucheur%20%C3%A9vier.jpg", "hazard": ["corrosif","polluant"], "credit": "Perso"}, {"product": "Adoucissant pour lave-vaisselle", "image": "https://raw.githubusercontent.com/Nabo33/Images/74778c762dcc49ae29e1a6c768099f2cf3a114c4/Adoucissant%20-%20Lave%20vaisselle.png", "hazard": ["nocif"], "credit": "Perso"}, {"product": "Acide formique", "image": "https://raw.githubusercontent.com/Nabo33/Images/48999dc7448cc71d93649bd396ba7c18cd46ebaa/Acide%20formique.png", "hazard": ["corrosif", "inflammable", "toxique"], "credit": "Perso"}, {"product": "Bouteille de dioxygène", "image": "https://raw.githubusercontent.com/Nabo33/Images/74778c762dcc49ae29e1a6c768099f2cf3a114c4/Bouteille%20de%20dioxyg%C3%A8ne.jpg", "hazard": ["inflammable", "gaz"], "credit": "Perso"}, {"product": "Mélange de métaux", "image": "https://raw.githubusercontent.com/Nabo33/Images/74778c762dcc49ae29e1a6c768099f2cf3a114c4/Cobalt%2C%20Carbure%2C%20Tungstene.jpg", "hazard": ["toxique", "danger_sante", "polluant"], "credit": "Perso"}, {"product": "Produit inconnu", "image": "https://raw.githubusercontent.com/Nabo33/Images/74778c762dcc49ae29e1a6c768099f2cf3a114c4/Liquide%20inconnu.jpg", "hazard": ["inflammable", "toxique", "danger_sante"], "credit": "Perso"}, {"product": "Anti-calcaire", "image": "https://raw.githubusercontent.com/Nabo33/Images/74778c762dcc49ae29e1a6c768099f2cf3a114c4/Pictogramme%20-%20Anti-calcaire.jpg", "hazard": ["corrosif"], "credit": "Perso"}, {"product": "Javel", "image": "https://raw.githubusercontent.com/Nabo33/Images/74778c762dcc49ae29e1a6c768099f2cf3a114c4/Pictogramme%20-%20Javel.jpg", "hazard": ["corrosif", "polluant"], "credit": "Perso"}, {"product": "Liquide vaisselle", "image": "https://raw.githubusercontent.com/Nabo33/Images/74778c762dcc49ae29e1a6c768099f2cf3a114c4/Pictogramme%20-%20Liquide%20vaisselle.jpg", "hazard": ["nocif"], "credit": "Perso"}, {"product": "Produit japonais", "image": "https://raw.githubusercontent.com/Nabo33/Images/74778c762dcc49ae29e1a6c768099f2cf3a114c4/Produit%20inconnu%20japonais.jpg", "hazard": ["corrosif", "inflammable"], "credit": "Perso"}];
-
-const CATEGORY_LABELS = {
-  physique: 'Danger physique',
-  sante: 'Danger pour la santé',
-  environnement: 'Danger pour l’environnement'
-};
+</main><div id="cwFloatingClue" hidden><span id="cwFloatingText" aria-live="polite"></span><button type="button" id="cwCloseClue" aria-label="Masquer la définition" title="Masquer la définition">×</button></div><div class="image-modal" id="imageModal" aria-hidden="true"><button class="image-modal-close" aria-label="Fermer">✕</button><img id="imageModalImg" alt="Image agrandie"></div><script>const pictos = [{"id": "inflammable", "name": "Inflammable", "category": "physique", "categoryLabel": "Danger physique", "short": "Peut s'enflammer au contact d'une flamme, d'une étincelle ou sous l'effet de la chaleur.", "tip": "On éloigne ce produit des flammes et des sources de chaleur.", "img": "https://raw.githubusercontent.com/Nabo33/Images/01de3ea0e519d9550c75f0a468f9f54e40ef2583/Pictogramme-inflammable.jpg", "categories": ["physique"]}, {"id": "explosif", "name": "Explosif", "category": "physique", "categoryLabel": "Danger physique", "short": "Peut exploser sous l'effet d'une flamme, d'un choc, de frottements, d'une étincelle ou de la chaleur.", "tip": "On évite les chocs, les frottements et la chaleur.", "img": "https://raw.githubusercontent.com/Nabo33/Images/01de3ea0e519d9550c75f0a468f9f54e40ef2583/Pictogramme-chimique-explosion.jpg", "categories": ["physique"]}, {"id": "comburant", "name": "Comburant", "category": "physique", "categoryLabel": "Danger physique", "short": "Peut provoquer ou aggraver un incendie.", "tip": "Un produit comburant aide un feu à se développer.", "img": "https://raw.githubusercontent.com/Nabo33/Images/01de3ea0e519d9550c75f0a468f9f54e40ef2583/Pictogramme-chimique-comburant.jpg", "categories": ["physique"]}, {"id": "gaz", "name": "Gaz sous pression", "category": "physique", "categoryLabel": "Danger physique", "short": "Contient un gaz sous pression ; le récipient peut éclater sous l’effet de la chaleur.", "tip": "On évite les chocs et la chaleur.", "img": "https://raw.githubusercontent.com/Nabo33/Images/01de3ea0e519d9550c75f0a468f9f54e40ef2583/Pictogramme-chimique-gaz-sous-pression.jpg", "categories": ["physique"]}, {"id": "corrosif", "name": "Corrosif", "category": "sante", "categoryLabel": "Danger pour la santé", "short": "Attaque et ronge les métaux ainsi que les matières organiques : la peau, les yeux...", "tip": "Gants, lunettes et même blouses sont indispensables.", "img": "https://raw.githubusercontent.com/Nabo33/Images/01de3ea0e519d9550c75f0a468f9f54e40ef2583/Pictogramme-chimique-corrosif.jpg", "categories": ["physique", "sante"]}, {"id": "toxique", "name": "Toxique / mortel", "category": "sante", "categoryLabel": "Danger pour la santé", "short": "Empoisonne rapidement, même à faible dose. Peut entraîner la mort.", "tip": "On ne sent pas, on ne goûte pas, on ne touche absolument pas !", "img": "https://raw.githubusercontent.com/Nabo33/Images/01de3ea0e519d9550c75f0a468f9f54e40ef2583/Pictogramme-chimique-toxique.jpg", "categories": ["sante"]}, {"id": "danger_sante", "name": "Fort danger pour la santé", "category": "sante", "categoryLabel": "Danger pour la santé", "short": "Peut être cancérigène, mutagène, toxique pour la reproduction ou provoquer de graves effets sur les poumons à long terme.", "tip": "Le danger peut être grave même s'il n'est pas immédiat.", "img": "https://raw.githubusercontent.com/Nabo33/Images/01de3ea0e519d9550c75f0a468f9f54e40ef2583/Pictogramme-chimique-CMR.jpg", "categories": ["sante"]}, {"id": "nocif", "name": "Nocif / irritant", "category": "sante", "categoryLabel": "Danger pour la santé", "short": "Peut être irritant, provoquer des allergies cutanées ou être nocif à forte dose.", "tip": "On lit l'étiquette avant d'utiliser le produit.", "img": "https://raw.githubusercontent.com/Nabo33/Images/01de3ea0e519d9550c75f0a468f9f54e40ef2583/Pictogramme-chimique-point-dexclamation.jpg", "categories": ["sante"]}, {"id": "polluant", "name": "Polluant pour l'environnement", "category": "environnement", "categoryLabel": "Danger pour l'environnement", "short": "Provoque des effets néfastes sur les organismes du milieu aquatique.", "tip": "On ne jette jamais ce produit dans l'évier ou dans la nature.", "img": "https://raw.githubusercontent.com/Nabo33/Images/01de3ea0e519d9550c75f0a468f9f54e40ef2583/Pictogramme-chimique-environnement.jpg", "categories": ["environnement"]}];
+const productQuestions = [{"product": "Nettoyant déboucheur", "image": "https://raw.githubusercontent.com/Nabo33/Images/74778c762dcc49ae29e1a6c768099f2cf3a114c4/D%C3%A9boucheur%20%C3%A9vier.jpg", "hazard": ["corrosif", "polluant"], "credit": "Perso"}, {"product": "Adoucissant pour lave-vaisselle", "image": "https://raw.githubusercontent.com/Nabo33/Images/74778c762dcc49ae29e1a6c768099f2cf3a114c4/Adoucissant%20-%20Lave%20vaisselle.png", "hazard": ["nocif"], "credit": "Perso"}, {"product": "Acide formique", "image": "https://raw.githubusercontent.com/Nabo33/Images/48999dc7448cc71d93649bd396ba7c18cd46ebaa/Acide%20formique.png", "hazard": ["corrosif", "inflammable", "toxique"], "credit": "Perso"}, {"product": "Éthane gazeux", "image": "https://raw.githubusercontent.com/Nabo33/Images/74778c762dcc49ae29e1a6c768099f2cf3a114c4/Bouteille%20de%20dioxyg%C3%A8ne.jpg", "hazard": ["inflammable", "gaz"], "credit": "Perso"}, {"product": "Mélange de métaux", "image": "https://raw.githubusercontent.com/Nabo33/Images/74778c762dcc49ae29e1a6c768099f2cf3a114c4/Cobalt%2C%20Carbure%2C%20Tungstene.jpg", "hazard": ["toxique", "danger_sante", "polluant"], "credit": "Perso"}, {"product": "Produit inconnu", "image": "https://raw.githubusercontent.com/Nabo33/Images/74778c762dcc49ae29e1a6c768099f2cf3a114c4/Liquide%20inconnu.jpg", "hazard": ["inflammable", "toxique", "danger_sante"], "credit": "Perso"}, {"product": "Anti-calcaire", "image": "https://raw.githubusercontent.com/Nabo33/Images/74778c762dcc49ae29e1a6c768099f2cf3a114c4/Pictogramme%20-%20Anti-calcaire.jpg", "hazard": ["corrosif"], "credit": "Perso"}, {"product": "Javel", "image": "https://raw.githubusercontent.com/Nabo33/Images/74778c762dcc49ae29e1a6c768099f2cf3a114c4/Pictogramme%20-%20Javel.jpg", "hazard": ["corrosif", "polluant"], "credit": "Perso"}, {"product": "Liquide vaisselle", "image": "https://raw.githubusercontent.com/Nabo33/Images/74778c762dcc49ae29e1a6c768099f2cf3a114c4/Pictogramme%20-%20Liquide%20vaisselle.jpg", "hazard": ["nocif"], "credit": "Perso"}, {"product": "Produit japonais", "image": "https://raw.githubusercontent.com/Nabo33/Images/74778c762dcc49ae29e1a6c768099f2cf3a114c4/Produit%20inconnu%20japonais.jpg", "hazard": ["corrosif", "inflammable"], "credit": "Perso"}];
+const CATEGORY_LABELS={physique:'Danger physique',sante:'Danger pour la santé',environnement:'Danger pour l’environnement'}; const $=id=>document.getElementById(id); const shuffle=a=>[...a].map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]); function updateExerciseStatus(){}; const byId=id=>pictos.find(p=>p.id===id);
+const courseGrid = document.getElementById('courseGrid');
 pictos.forEach(p => {
-  if (p.id === 'corrosif') p.categories = ['physique', 'sante'];
-  else if (p.id === 'nocif') p.categories = ['sante', 'environnement'];
-  else p.categories = [p.category];
-  p.categoryLabels = p.categories.map(cat => CATEGORY_LABELS[cat]);
+  const el = document.createElement('article');
+  el.className = 'card';
+  const tagHtml = (p.categories || [p.category])
+    .map(cat => `<div class="tag ${cat}">${CATEGORY_LABELS[cat]}</div>`)
+    .join('');
+  el.innerHTML = `
+    <img class="picto-img" src="${p.img}" alt="${p.name}">
+    <h3 class="picto-title">${p.name}</h3>
+    ${tagHtml}
+    <p>${p.short}</p>
+    <div class="tip">💡 ${p.tip}</div>
+  `;
+  courseGrid.appendChild(el);
 });
 
-function shuffle(arr) {
-  const a = [...arr];
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
-}
-function makeQueue(items) {
-  let queue = [];
-  let lastItem = null;
-
-  return {
-    next() {
-      if (queue.length === 0) {
-        queue = shuffle(items);
-        if (queue.length > 1 && queue[queue.length - 1] === lastItem) {
-          const i = Math.floor(Math.random() * (queue.length - 1));
-          [queue[i], queue[queue.length - 1]] = [queue[queue.length - 1], queue[i]];
-        }
-      }
-      const item = queue.pop();
-      lastItem = item;
-      return item;
-    }
-  };
-}
-
-const scores = {qcmGood:0, qcmTotal:0, photoGood:0, photoTotal:0, matchGood:0, matchTotal:0, sortGood:0, sortTotal:0, crosswordGood:0, crosswordTotal:0};
-function setText(id, value){const el=document.getElementById(id); if(el) el.textContent=value;}
-function setProgress(id, current, total){const el=document.getElementById(id); if(el) el.style.width = (total ? Math.min(100, Math.round(current/total*100)) : 0) + '%';}
-function updateExerciseStatus(kind, current, total, good, played){
-  setText(kind+'ProgressText', current + ' / ' + total);
-  setProgress(kind+'ProgressFill', current, total);
-  setText(kind+'Score', good + ' / ' + played);
-}
-function addResult(key, ok) {
-  scores[key + 'Total']++;
-  if (ok) scores[key + 'Good']++;
-  renderScores();
-}
-
-// Mots croisés — banque demandée, avec vrais croisements et cases noires pour « gaz sous pression »
 const baseCrosswordWords = [
   {num:1, word:'COMBURANT', row:5, col:4, dir:'V', clue:'Peut provoquer ou aggraver un incendie.'},
   {num:2, word:'INFLAMMABLE', row:10, col:19, dir:'V', clue:'Peut s’enflammer facilement.'},
@@ -1814,9 +1753,61 @@ function setCrosswordDirectionChoice(input){
     setCrosswordDirection(dirs[0]);
   }
 }
+let cwLastInput = null;
+let cwDismissedWord = null;
+function syncFloatingCrosswordClue(){
+  const page=document.getElementById('page-crossword');
+  const original=document.getElementById('cwActiveClue');
+  const floating=document.getElementById('cwFloatingClue');
+  const hide=()=>{floating.hidden=true;};
+  if(!page.classList.contains('active') || !cwLastInput || !cwLastInput.isConnected || cwDismissedWord===original.textContent){hide();return;}
+  const r=cwLastInput.getBoundingClientRect();
+  const vp=window.visualViewport;
+  const left=vp?.offsetLeft||0, top=vp?.offsetTop||0;
+  const right=left+(vp?.width||window.innerWidth), bottom=top+(vp?.height||window.innerHeight);
+  const nav=document.querySelector('.main-nav').getBoundingClientRect();
+  const safeTop=Math.min(Math.max(top+8,nav.bottom+8), Math.max(top+8,bottom-110));
+  const grid=document.getElementById('crosswordGrid').getBoundingClientRect();
+  if(r.bottom<safeTop || r.top>bottom || r.right<Math.max(left,grid.left) || r.left>Math.min(right,grid.right)){hide();return;}
+  document.getElementById('cwFloatingText').textContent=original.textContent;
+  floating.classList.toggle('is-complete',original.classList.contains('is-complete'));
+  floating.hidden=false;
+  floating.style.width=Math.max(0,Math.min(340,right-left-16))+'px';
+  const availableHeight=Math.max(0,bottom-safeTop-8);
+  floating.style.maxHeight=availableHeight+'px';
+  const css=getComputedStyle(floating);
+  const verticalInsets=parseFloat(css.paddingTop)+parseFloat(css.paddingBottom)+parseFloat(css.borderTopWidth)+parseFloat(css.borderBottomWidth);
+  floating.style.setProperty('--cw-text-height',Math.max(0,availableHeight-verticalInsets)+'px');
+  const w=floating.offsetWidth,h=floating.offsetHeight,gap=10;
+  const word=getActiveCrosswordWord(cwLastInput,getCrosswordDirection());
+  const cells=word?[...document.querySelectorAll('#crosswordGrid input')].filter(i=>i.dataset.words.split(',').includes(String(word.num))).map(i=>i.getBoundingClientRect()):[r];
+  const bounds={left:Math.min(...cells.map(c=>c.left)),right:Math.max(...cells.map(c=>c.right)),top:Math.min(...cells.map(c=>c.top)),bottom:Math.max(...cells.map(c=>c.bottom))};
+  const clamp=(v,min,max)=>Math.max(min,Math.min(v,Math.max(min,max)));
+  const x=clamp(r.left+r.width/2-w/2,left+8,right-w-8);
+  const y=clamp(r.top+r.height/2-h/2,safeTop,bottom-h-8);
+  const candidates=[[x,bounds.bottom+gap],[x,bounds.top-h-gap],[bounds.right+gap,y],[bounds.left-w-gap,y],[x,r.bottom+gap],[x,r.top-h-gap],[r.right+gap,y],[r.left-w-gap,y]];
+  const fit=candidates.find(([a,b])=>a>=left+8&&a+w<=right-8&&b>=safeTop&&b+h<=bottom-8);
+  const pos=fit||[x,clamp(r.top-h-gap,safeTop,bottom-h-8)];
+  // En espace très réduit, privilégier la position qui masque le moins la case.
+  if(!fit && pos[1]+h>r.top && r.bottom+gap+h<=bottom)pos[1]=r.bottom+gap;
+  floating.style.left=clamp(pos[0],left+8,right-w-8)+'px';floating.style.top=clamp(pos[1],safeTop,bottom-h-8)+'px';
+}
+window.addEventListener('scroll',syncFloatingCrosswordClue,{passive:true,capture:true});
+window.addEventListener('resize',syncFloatingCrosswordClue);
+window.visualViewport?.addEventListener('resize',syncFloatingCrosswordClue);
+window.visualViewport?.addEventListener('scroll',syncFloatingCrosswordClue);
+document.getElementById('cwCloseClue').addEventListener('pointerdown',e=>e.preventDefault());
+document.getElementById('cwCloseClue').addEventListener('click',()=>{
+  cwDismissedWord=document.getElementById('cwActiveClue').textContent;
+  syncFloatingCrosswordClue();
+  cwLastInput?.focus({preventScroll:true});
+});
+function keepCrosswordSelectionVisible(input){requestAnimationFrame(syncFloatingCrosswordClue);}
 function handleCrosswordCellActivation(input){
+  cwLastInput = input;
   setCrosswordDirectionChoice(input);
   highlightCrosswordClue(input);
+  keepCrosswordSelectionVisible(input);
 }
 function crosswordLetters(){
   const letters = {};
@@ -1852,6 +1843,18 @@ function highlightCrosswordClue(input){
   if(matchingWord) selectedNum = String(matchingWord.num);
   const active = clueList.querySelector(`li[data-num="${selectedNum}"]`);
   if(active) active.classList.add('active-clue');
+  const word = crosswordWords.find(w => String(w.num) === selectedNum);
+  const banner = document.getElementById('cwActiveClue');
+  if(word && banner){
+    const nextClue = `${word.num}. ${word.clue}`;
+    if(banner.textContent!==nextClue)cwDismissedWord=null;
+    banner.textContent = nextClue;
+    banner.classList.toggle('is-complete', !!active?.classList.contains('word-complete'));
+  }
+  syncFloatingCrosswordClue();
+  document.querySelectorAll('#crosswordGrid input').forEach(cell => {
+    cell.closest('.cw-cell').classList.toggle('active-word', (cell.dataset.words || '').split(',').includes(selectedNum));
+  });
 }
 function getActiveCrosswordWord(input, direction){
   const r = Number(input.dataset.row);
@@ -1906,6 +1909,12 @@ function focusCrosswordFrom(input, direction, backwards=false){
 }
 function buildCrossword(){
   chooseCrosswordVariant();
+  cwLastInput = null;
+  cwDismissedWord = null;
+  syncFloatingCrosswordClue();
+  const banner = document.getElementById('cwActiveClue');
+  banner.textContent = 'Choisis une case pour afficher sa définition.';
+  banner.classList.remove('is-complete');
   const grid = document.getElementById('crosswordGrid');
   const clues = document.getElementById('crosswordClues');
   if(!grid || !clues) return;
@@ -1923,13 +1932,14 @@ function buildCrossword(){
         cell.innerHTML = `${nums[key] ? `<span class="num">${nums[key]}</span>` : ''}<input maxlength="1" data-row="${r}" data-col="${c}" data-answer="${letters[key]}" data-words="${(cellWords[key] || []).join(',')}" aria-label="case ${r+1}-${c+1}">`;
         const input = cell.querySelector('input');
         input.addEventListener('focus', () => handleCrosswordCellActivation(input));
-        input.addEventListener('click', () => handleCrosswordCellActivation(input));
+        input.addEventListener('click', () => {cwDismissedWord=null;handleCrosswordCellActivation(input);});
         input.addEventListener('input', () => {
           input.value = input.value.toUpperCase().replace(/[^A-Z]/g,'').slice(0,1);
-          updateCrosswordProgress();
+          input.parentElement.classList.remove('good','bad');updateCrosswordProgress();
           if(input.value) focusCrosswordFrom(input, getCrosswordDirection(), false);
         });
         input.addEventListener('keydown', e => {
+          const dirs={ArrowLeft:[0,-1],ArrowRight:[0,1],ArrowUp:[-1,0],ArrowDown:[1,0]};if(dirs[e.key]){e.preventDefault();const [dr,dc]=dirs[e.key];const next=grid.querySelector(`input[data-row="${+input.dataset.row+dr}"][data-col="${+input.dataset.col+dc}"]`);if(next){setCrosswordDirection(dr?'V':'H');next.focus();}return;}
           if(e.key === 'Backspace' && !input.value){focusCrosswordFrom(input, getCrosswordDirection(), true);}
         });
       }
@@ -1939,6 +1949,19 @@ function buildCrossword(){
   clues.innerHTML = crosswordWords.map(w => `<li data-num="${w.num}">${w.clue}</li>`).join('') + '<div class="crossword-keyboard-help">Choisis le sens d’écriture puis tape les lettres. Le curseur avance automatiquement vers la droite ou vers le bas. Les mots se croisent, mais ils sont espacés pour rester lisibles. Le bouton Recommencer propose une nouvelle disposition.</div>';
   document.getElementById('crosswordFeedback').className = 'feedback';
   document.getElementById('crosswordFeedback').textContent = '';
+  clues.querySelectorAll('li[data-num]').forEach(li => {
+    li.tabIndex = 0;
+    li.setAttribute('role','button');
+    const selectClue = () => {
+      const word = crosswordWords.find(w => String(w.num) === li.dataset.num);
+      if(!word) return;
+      const inputs = [...grid.querySelectorAll('input')].filter(i => i.dataset.words.split(',').includes(li.dataset.num));
+      const target = inputs.find(i => !i.value) || inputs[0];
+      if(target){cwDismissedWord=null;setCrosswordDirection(word.dir); target.focus(); handleCrosswordCellActivation(target);}
+    };
+    li.addEventListener('click', selectClue);
+    li.addEventListener('keydown', e => {if(e.key==='Enter'||e.key===' '){e.preventDefault();selectClue();}});
+  });
   updateCrosswordProgress();
 }
 function updateCrosswordProgress(){
@@ -1946,6 +1969,12 @@ function updateCrosswordProgress(){
   const filled = cells.filter(i => i.value).length;
   const good = cells.filter(i => i.value && i.value.toUpperCase() === i.dataset.answer).length;
   updateExerciseStatus('crossword', filled, cells.length, good, cells.length);
+  crosswordWords.forEach(w => {
+    const inputs = cells.filter(i => i.dataset.words.split(',').includes(String(w.num)));
+    const li = document.querySelector(`#crosswordClues li[data-num="${w.num}"]`);
+    if(li) li.classList.toggle('word-complete', inputs.length > 0 && inputs.every(i => i.value.length === 1));
+  });
+  if(cwLastInput) highlightCrosswordClue(cwLastInput);
 }
 function checkCrossword(){
   const cells = [...document.querySelectorAll('#crosswordGrid input')];
@@ -1965,10 +1994,10 @@ function checkCrossword(){
     fb.textContent = `Il reste ${cells.length - filled} case(s) à compléter.`;
     fb.className = 'feedback show ko';
   }else if(good === cells.length){
-    fb.textContent = 'Bravo ! Tous les mots croisés sont correctement complétés.';
+    fb.textContent = '✓ Bravo !';
     fb.className = 'feedback show ok';
   }else{
-    fb.textContent = `Il y a ${good} case(s) correcte(s) sur ${cells.length}. Corrige les cases rouges.`;
+    fb.textContent = 'Corrige les cases rouges.';
     fb.className = 'feedback show ko';
   }
 }
@@ -1978,519 +2007,98 @@ if(checkCrosswordBtn) checkCrosswordBtn.addEventListener('click', checkCrossword
 if(resetCrosswordBtn) resetCrosswordBtn.addEventListener('click', buildCrossword);
 document.querySelectorAll('input[name="crosswordDirection"]').forEach(radio => {
   radio.addEventListener('change', () => {
-    const active = document.activeElement;
-    if(active && active.matches && active.matches('#crosswordGrid input')){ handleCrosswordCellActivation(active); }
+    if(cwLastInput) { cwDismissedWord=null;handleCrosswordCellActivation(cwLastInput); cwLastInput.focus({preventScroll:true}); }
   });
 });
 
-// Bulles décoratives discrètes
-(function bubbles(){const c=document.getElementById('bubbles');if(!c)return;for(let i=0;i<70;i++){const s=document.createElement('div');s.className='bubble';const size=30+Math.random()*70;s.style.width=size+'px';s.style.height=size+'px';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDuration=(3+Math.random()*5)+'s';s.style.animationDelay=(Math.random()*4)+'s';c.appendChild(s)}})();
-
-function openProductImageModal(src, alt){
-  const modal = document.getElementById('imageModal');
-  const img = document.getElementById('imageModalImg');
-  if(!modal || !img) return;
-  img.src = src;
-  img.alt = alt || 'Image agrandie';
-  modal.classList.add('open');
-  modal.setAttribute('aria-hidden','false');
-}
-function closeProductImageModal(event){
-  const modal = document.getElementById('imageModal');
-  if(!modal) return;
-  if(event && event.target && event.target.id !== 'imageModal') return;
-  modal.classList.remove('open');
-  modal.setAttribute('aria-hidden','true');
-}
-document.addEventListener('keydown', e => {
-  if(e.key === 'Escape') closeProductImageModal();
-});
-
-function pct(a,b) { return b ? Math.round((a/b)*100) : 0; }
-function renderScores() {
-  setText('qcmScore', `${scores.qcmGood} / ${scores.qcmTotal}`);
-  setText('photoScore', `${scores.photoGood} / ${scores.photoTotal}`);
-  setText('matchScore', `${scores.matchGood} / ${scores.matchTotal}`);
-  setText('sortScore', `${scores.sortGood} / ${scores.sortTotal}`);
-}
-
-const mainNav = document.querySelector(".main-nav");
-const mainPanel = document.getElementById("main-panel");
-
-function applyViewVisibility(){
-  document.querySelectorAll(".view").forEach(v => {
-    v.hidden = !v.classList.contains("active");
-  });
-  document.querySelectorAll(".challenge-page").forEach(p => {
-    p.hidden = !p.classList.contains("active");
-  });
-}
-
-function showCourseView(){
-  document.querySelectorAll(".main-btn").forEach(b => b.classList.remove("active"));
-  const courseBtn = document.querySelector('.main-btn[data-view="cours"]');
-  if(courseBtn) courseBtn.classList.add("active");
-  document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
-  const cours = document.getElementById("cours");
-  if(cours) cours.classList.add("active");
-  document.querySelectorAll(".challenge-page").forEach(p => p.classList.remove("active"));
-  if (mainPanel) mainPanel.classList.remove("defis-mode");
-  applyViewVisibility();
-  window.scrollTo({top: 0, behavior: 'smooth'});
-}
-function showChallengePage(pageId, btn){
-  document.querySelectorAll(".main-btn").forEach(b => b.classList.remove("active"));
-  if(btn) btn.classList.add("active");
-  document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
-  const defis = document.getElementById("defis");
-  if(defis) defis.classList.add("active");
-  document.querySelectorAll(".challenge-page").forEach(p => p.classList.remove("active"));
-  const page=document.getElementById(pageId);
-  if(page) page.classList.add("active");
-  if (mainPanel) mainPanel.classList.add("defis-mode");
-  applyViewVisibility();
-  window.scrollTo({top: 0, behavior: 'smooth'});
-}
-
-function showNextExercise(currentPageId){
-  const order = ['page-qcm','page-match','page-photo','page-sort','page-crossword'];
-  const currentIndex = order.indexOf(currentPageId);
-  const nextPageId = order[(currentIndex + 1 + order.length) % order.length];
-  const nextBtn = document.querySelector(`.main-btn[data-page="${nextPageId}"]`);
-  showChallengePage(nextPageId, nextBtn);
-
-  if(nextPageId === 'page-qcm') startQcmSession();
-  else if(nextPageId === 'page-match') initMatchRound();
-  else if(nextPageId === 'page-photo') startPhotoSession();
-  else if(nextPageId === 'page-sort') initSortRound();
-  else if(nextPageId === 'page-crossword') buildCrossword();
-
-  window.scrollTo({top: 0, behavior: 'smooth'});
-}
-function setQcmActionButtonsVisible(visible){
-  ['qcmNext','qcmRestart'].forEach(id => {
-    const el = document.getElementById(id);
-    if(el) el.style.display = visible ? 'inline-flex' : 'none';
-  });
-}
-function setPhotoActionButtonsVisible(visible){
-  ['checkPhoto','photoNext','photoRestart'].forEach(id => {
-    const el = document.getElementById(id);
-    if(el) el.style.display = visible ? 'inline-flex' : 'none';
-  });
-}
-
-document.querySelectorAll(".main-btn").forEach(btn => btn.addEventListener("click", () => {
-  if(btn.dataset.view === "cours") showCourseView();
-  else if(btn.dataset.page) showChallengePage(btn.dataset.page, btn);
-}));
-
-document.querySelectorAll('.challenge-btn').forEach(btn => btn.addEventListener('click', () => {
-  document.querySelectorAll('.challenge-btn').forEach(b => b.classList.remove('active'));
-  document.querySelectorAll('.challenge-page').forEach(p => p.classList.remove('active'));
-  btn.classList.add('active');
-  document.getElementById(btn.dataset.page).classList.add('active');
-  applyViewVisibility();
-}));
-applyViewVisibility();
-
-const courseGrid = document.getElementById('courseGrid');
-pictos.forEach(p => {
-  const el = document.createElement('article');
-  el.className = 'card';
-  const tagHtml = (p.categories || [p.category])
-    .map(cat => `<div class="tag ${cat}">${CATEGORY_LABELS[cat]}</div>`)
-    .join('');
-  el.innerHTML = `
-    <img class="picto-img" src="${p.img}" alt="${p.name}">
-    <h3 class="picto-title">${p.name}</h3>
-    ${tagHtml}
-    <p>${p.short}</p>
-    <div class="tip">💡 ${p.tip}</div>
-  `;
-  courseGrid.appendChild(el);
-});
-
-// Défi 1 — série de 10 questions avec bilan de révision
-const QCM_LIMIT = 10;
-let qcmSession = [];
-let qcmIndex = 0;
-let currentQcm = null;
-let qcmAnswered = false;
-let qcmWrong = {};
-function makeQcmSession(){
-  const ids = shuffle(pictos.map(p => p.id));
-  while(ids.length < QCM_LIMIT){
-    ids.push(...shuffle(pictos.map(p => p.id)));
-  }
-  return ids.slice(0, QCM_LIMIT);
-}
-function startQcmSession(){
-  setQcmActionButtonsVisible(true);
-  scores.qcmGood = 0;
-  scores.qcmTotal = 0;
-  qcmIndex = 0;
-  qcmWrong = {};
-  qcmSession = makeQcmSession();
-  document.getElementById('qcmNext').textContent = 'Question suivante →';
-  document.getElementById('qcmNext').onclick = nextQcm;
-  nextQcm();
-}
-function updateQcmSessionStatus(){
-  const displayedQuestion = Math.min(qcmIndex + 1, QCM_LIMIT);
-  setText('qcmProgressText', displayedQuestion + ' / ' + QCM_LIMIT);
-  // La barre mesure les questions réellement répondues : elle reste donc vide au début de l'exercice.
-  setProgress('qcmProgressFill', scores.qcmTotal, QCM_LIMIT);
-  setText('qcmScore', scores.qcmGood + ' / ' + scores.qcmTotal);
-}
-function showQcmEnd(){
-  const question = document.getElementById('qcmQuestion');
-  const box = document.getElementById('qcmOptions');
-  const fb = document.getElementById('qcmFeedback');
-  const wrongNames = Object.keys(qcmWrong);
-  question.textContent = '';
-  box.innerHTML = `<div class="session-end"><div class="session-end-icon">🏁</div><h3>Exercice terminé !</h3><p class="course-intro">Tu as obtenu <strong>${scores.qcmGood} bonne(s) réponse(s)</strong> sur <strong>${QCM_LIMIT}</strong>.</p>${wrongNames.length ? `<p class="course-intro">Pictogrammes à réviser :</p><div class="revision-list">${wrongNames.map(n=>`<span class="revision-chip">${n}</span>`).join('')}</div>` : `<p class="course-intro">Excellent : aucun pictogramme n’est à revoir en priorité.</p>`}<div class="session-actions"><button type="button" class="btn secondary" onclick="startQcmSession()">🔄 Recommencer</button><button type="button" class="btn" onclick="showNextExercise('page-qcm')">➡️ Exercice suivant</button></div></div>`;
-  fb.className = 'feedback';
-  fb.textContent = '';
-  updateExerciseStatus('qcm', QCM_LIMIT, QCM_LIMIT, scores.qcmGood, QCM_LIMIT);
-  document.getElementById('qcmNext').disabled = true;
-  setQcmActionButtonsVisible(false);
-}
-function nextQcm() {
-  if(qcmIndex >= QCM_LIMIT){showQcmEnd();return;}
-  currentQcm = pictos.find(p => p.id === qcmSession[qcmIndex]);
-  qcmAnswered = false;
-  const nextBtn = document.getElementById('qcmNext');
-  nextBtn.disabled = true;
-  nextBtn.textContent = qcmIndex === QCM_LIMIT - 1 ? 'Voir le bilan →' : 'Question suivante →';
-  const options = shuffle([currentQcm, ...shuffle(pictos.filter(p => p.id !== currentQcm.id)).slice(0, 3)]);
-  const question = document.getElementById("qcmQuestion");
-  const box = document.getElementById("qcmOptions");
-  const fb = document.getElementById("qcmFeedback");
-  question.textContent = `Quel pictogramme correspond à : "${currentQcm.name}" ?`;
-  box.innerHTML = "";
-  fb.textContent = "";
-  fb.className = "feedback";
-  updateQcmSessionStatus();
-  options.forEach(opt => {
-    const btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = "option";
-    btn.innerHTML = `<img src="${opt.img}" alt="${opt.name}">`;
-    btn.addEventListener("click", () => {
-      if (qcmAnswered) return;
-      qcmAnswered = true;
-      const ok = opt.id === currentQcm.id;
-      [...box.children].forEach(child => {
-        const childImg = child.querySelector("img");
-        if (childImg && childImg.alt === currentQcm.name) child.classList.add("good");
-        child.disabled = true;
-      });
-      if (!ok) {
-        btn.classList.add("bad");
-        qcmWrong[currentQcm.name] = true;
-      }
-      fb.innerHTML = ok ? "Bravo ! Bonne réponse." : `<div>Ce n'est pas correct. La bonne réponse pour <strong>${currentQcm.name}</strong> est :</div><div style="margin-top:10px; text-align:center;"><img src="${currentQcm.img}" alt="${currentQcm.name}" style="width:70px; height:70px; object-fit:contain;"></div>`;
-      fb.className = "feedback show " + (ok ? "ok" : "ko");
-      addResult("qcm", ok);
-      updateQcmSessionStatus();
-      qcmIndex++;
-      nextBtn.disabled = false;
-    });
-    box.appendChild(btn);
-  });
-}
-const qcmNextBtn = document.getElementById("qcmNext");
-if(qcmNextBtn) qcmNextBtn.onclick = nextQcm;
-const qcmRestartBtn = document.getElementById("qcmRestart");
-if(qcmRestartBtn) qcmRestartBtn.addEventListener("click", startQcmSession);
-
-// Défi 3 — série de 10 produits, impossible de passer sans répondre
-const PHOTO_LIMIT = 10;
-let photoSession = [];
-let photoIndex = 0;
-let currentPhoto = null;
-let photoAnswered = false;
-let selectedPhotoAnswers = [];
-let currentPhotoCorrectNames = [];
-function makePhotoSession(){
-  const indexes = shuffle(productQuestions.map((_, i) => i));
-  while(indexes.length < PHOTO_LIMIT){indexes.push(...shuffle(productQuestions.map((_, i) => i)));}
-  return indexes.slice(0, PHOTO_LIMIT);
-}
-function startPhotoSession(){
-  setPhotoActionButtonsVisible(true);
-  scores.photoGood = 0;
-  scores.photoTotal = 0;
-  photoIndex = 0;
-  photoSession = makePhotoSession();
-  document.getElementById('photoNext').textContent = 'Question suivante →';
-  document.getElementById('photoNext').onclick = nextPhoto;
-  nextPhoto();
-}
-function updatePhotoSessionStatus(){
-  const displayedQuestion = Math.min(photoIndex + 1, PHOTO_LIMIT);
-  setText('photoProgressText', displayedQuestion + ' / ' + PHOTO_LIMIT);
-  // La barre mesure les questions réellement corrigées : elle reste vide au début de l'exercice.
-  setProgress('photoProgressFill', scores.photoTotal, PHOTO_LIMIT);
-  setText('photoScore', scores.photoGood + ' / ' + scores.photoTotal);
-}
-function showPhotoEnd(){
-  const wrap = document.getElementById("photoWrap");
-  const question = document.getElementById("photoQuestion");
-  const box = document.getElementById("photoOptions");
-  const fb = document.getElementById("photoFeedback");
-  wrap.innerHTML = '';
-  question.innerHTML = `<div class="session-end"><div class="session-end-icon">🏁</div><h3>Exercice terminé !</h3><p class="course-intro">Tu as obtenu <strong>${scores.photoGood} bonne(s) réponse(s)</strong> sur <strong>${PHOTO_LIMIT}</strong>.</p><div class="session-actions"><button type="button" class="btn secondary" onclick="startPhotoSession()">🔄 Recommencer</button><button type="button" class="btn" onclick="showNextExercise('page-photo')">➡️ Exercice suivant</button></div></div>`;
-  box.innerHTML = '';
-  fb.className = 'feedback';
-  fb.textContent = '';
-  updateExerciseStatus('photo', PHOTO_LIMIT, PHOTO_LIMIT, scores.photoGood, PHOTO_LIMIT);
-  document.getElementById('photoNext').disabled = true;
-  document.getElementById('checkPhoto').disabled = true;
-  setPhotoActionButtonsVisible(false);
-}
-function nextPhoto() {
-  if(photoIndex >= PHOTO_LIMIT){showPhotoEnd();return;}
-  currentPhoto = productQuestions[photoSession[photoIndex]];
-  photoAnswered = false;
-  selectedPhotoAnswers = [];
-  document.getElementById('photoNext').disabled = true;
-  document.getElementById('checkPhoto').disabled = false;
-  document.getElementById('photoNext').textContent = photoIndex === PHOTO_LIMIT - 1 ? 'Voir le résultat →' : 'Question suivante →';
-  const correctPictos = pictos.filter(p => currentPhoto.hazard.includes(p.id));
-  if (!correctPictos.length) {console.error("Aucun pictogramme trouvé pour hazard =", currentPhoto.hazard);return;}
-  currentPhotoCorrectNames = correctPictos.map(p => p.name);
-  const wrongAnswers = shuffle(pictos.filter(p => !currentPhoto.hazard.includes(p.id)).map(p => p.name)).slice(0, Math.max(3, 5 - currentPhotoCorrectNames.length));
-  const options = shuffle([...currentPhotoCorrectNames, ...wrongAnswers]);
-  const wrap = document.getElementById("photoWrap");
-  const question = document.getElementById("photoQuestion");
-  const box = document.getElementById("photoOptions");
-  const fb = document.getElementById("photoFeedback");
-  wrap.innerHTML = `<img class="real-photo" src="${currentPhoto.image}" alt="${currentPhoto.product}" title="Clique pour agrandir l’image" onclick="openProductImageModal(this.src, this.alt)" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"><div class="photo-fallback" style="display:none;">L'image internet n'a pas pu être chargée sur cet appareil.</div>`;
-  question.textContent = currentPhotoCorrectNames.length === 1 ? `Quel est le nom du pictogramme visible sur ce produit : "${currentPhoto.product}" ?` : `Quels sont les noms des pictogrammes visibles sur ce produit : "${currentPhoto.product}" ?`;
-  box.innerHTML = "";
-  fb.textContent = "";
-  fb.className = "feedback";
-  updatePhotoSessionStatus();
-  options.forEach(name => {
-    const btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = "option";
-    btn.textContent = name;
-    btn.addEventListener("click", () => {
-      if (photoAnswered) return;
-      btn.classList.toggle("selected");
-      if (selectedPhotoAnswers.includes(name)) selectedPhotoAnswers = selectedPhotoAnswers.filter(n => n !== name);
-      else selectedPhotoAnswers.push(name);
-      fb.className = selectedPhotoAnswers.length ? "feedback show" : "feedback";
-      fb.textContent = selectedPhotoAnswers.length ? `${selectedPhotoAnswers.length} réponse(s) sélectionnée(s). Clique sur Vérifier quand tu as terminé.` : "";
-    });
-    box.appendChild(btn);
-  });
-}
-function checkPhotoAnswer() {
-  if (photoAnswered || !currentPhoto) return;
-  const fb = document.getElementById("photoFeedback");
-  const box = document.getElementById("photoOptions");
-  const optionButtons = [...box.children];
-  const expectedCount = currentPhotoCorrectNames.length;
-  if (selectedPhotoAnswers.length !== expectedCount) {
-    const selectedCount = selectedPhotoAnswers.length;
-    if (selectedCount < expectedCount) {
-      fb.textContent = selectedCount === 0
-        ? `Observe bien l'image : il y a ${expectedCount} pictogramme(s) à sélectionner avant de vérifier.`
-        : `Tu n'as sélectionné que ${selectedCount} pictogramme(s), mais il y en a ${expectedCount} sur l'image. Ajoute ${expectedCount - selectedCount} réponse(s).`;
-    } else {
-      fb.textContent = `Tu as sélectionné ${selectedCount} pictogramme(s), mais il n'y en a que ${expectedCount} sur l'image. Enlève ${selectedCount - expectedCount} réponse(s).`;
+const cwNav = document.querySelector('.main-nav');
+function updateCwNavHeight(){document.documentElement.style.setProperty('--cw-nav-height', `${Math.ceil(cwNav.getBoundingClientRect().height)}px`);}
+updateCwNavHeight();
+window.addEventListener('resize', updateCwNavHeight);
+if(typeof ResizeObserver !== 'undefined') new ResizeObserver(updateCwNavHeight).observe(cwNav);
+const modes={memo:'Mémoriser',understand:'Comprendre',classify:'Classer',reason:'Raisonner',test:'Se tester'};
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]/g,'');
+const aliases={toxique:['toxique','mortel','toxique mortel'],nocif:['nocif','irritant','nocif irritant'],danger_sante:['fort danger pour la santé','danger pour la santé','danger grave pour la santé'],polluant:["polluant pour l’environnement",'polluant','dangereux pour l’environnement']};
+// Tolérance orthographique : une insertion, suppression, substitution ou inversion voisine.
+function oneTypo(a,b){if(a===b)return false;if(Math.abs(a.length-b.length)>1)return false;if(a.length===b.length){const d=[];for(let i=0;i<a.length;i++)if(a[i]!==b[i])d.push(i);return d.length===1||(d.length===2&&d[1]===d[0]+1&&a[d[0]]===b[d[1]]&&a[d[1]]===b[d[0]]);}if(a.length>b.length)[a,b]=[b,a];let i=0;while(i<a.length&&a[i]===b[i])i++;return a.slice(i)===b.slice(i+1);}
+function typedMatch(p,value){const a=norm(value), names=x=>[x.name,...(aliases[x.id]||[])].map(norm);if(names(p).includes(a))return 'exact';if(pictos.some(x=>x.id!==p.id&&names(x).some(b=>a===b||oneTypo(a,b))))return 'wrong';return names(p).some(b=>b.length>=5&&oneTypo(a,b))?'near':'wrong';}
+const option=(id,label,img)=>({id,label,img}); const picOpt=p=>option(p.id,p.name,p.img);
+const confusions={inflammable:['comburant','explosif'],comburant:['inflammable','explosif'],explosif:['inflammable','gaz'],gaz:['explosif','inflammable'],corrosif:['nocif','toxique'],toxique:['nocif','danger_sante'],nocif:['toxique','corrosif'],danger_sante:['toxique','nocif'],polluant:['danger_sante','nocif']};
+const distract=p=>{const close=confusions[p.id].map(byId);return shuffle([p,...close,shuffle(pictos.filter(x=>x!==p&&!close.includes(x)))[0]]);};
+const precautions={inflammable:'Éloigner le produit des flammes, des étincelles et des sources de chaleur.',explosif:'Éviter les chocs, les frottements et la chaleur.',comburant:'Tenir le produit à l’écart des matières combustibles.',gaz:'Protéger la bouteille de la chaleur et des chocs.',corrosif:'Éviter les projections et porter les gants et lunettes adaptés.',toxique:'Ne pas toucher, respirer ni avaler le produit ; prévenir un adulte.',danger_sante:'Limiter l’exposition au produit, même si aucun effet immédiat n’est visible.',nocif:'Éviter le contact du produit avec la peau et les yeux.',polluant:'Ne pas rejeter le produit dans l’évier ou dans la nature.'};
+const precautionDistractors={inflammable:['corrosif','polluant','toxique'],explosif:['polluant','corrosif','nocif'],comburant:['polluant','corrosif','gaz'],gaz:['polluant','corrosif','nocif'],corrosif:['inflammable','polluant','gaz'],toxique:['inflammable','gaz','polluant'],danger_sante:['gaz','inflammable','polluant'],nocif:['gaz','inflammable','polluant'],polluant:['inflammable','gaz','corrosif']};
+function precautionOptions(p,ids=[p.id]){const pool=[...new Set([...precautionDistractors[p.id],...Object.keys(precautions)])].filter(id=>id!==p.id&&!ids.includes(id));return shuffle([option('safe',precautions[p.id]),...pool.slice(0,3).map(id=>option(id,precautions[id]))]);}
+const scenarios=[['inflammable','Un produit porte ce pictogramme. Il doit être stocké dans un local.'],['comburant','Un produit portant ce pictogramme est rangé à proximité de matières combustibles.'],['explosif','Un produit porte ce pictogramme. Il faut le déplacer sans danger.'],['gaz','Une bouteille de gaz porte ce pictogramme. Elle doit être stockée.'],['corrosif','En salle de chimie, le professeur présente un produit portant ce pictogramme.'],['toxique','Un produit portant ce pictogramme est découvert dans un placard.'],['danger_sante','Un produit porte ce pictogramme. Il faut éviter une exposition dangereuse.'],['nocif','Un produit de nettoyage porte ce pictogramme.'],['polluant','Il reste un produit chimique portant ce pictogramme après une expérience.']];
+function makeQuestion(kind,p,variant=0){let q={kind,p,ids:[p.id],multi:false}; if(kind==='memo'){
+ if(variant%3===0) Object.assign(q,{prompt:`Quel pictogramme signifie « ${p.name} » ?`,opts:distract(p).map(picOpt),correct:[p.id],explain:p.name+' : '+p.short});
+ else if(variant%3===1) Object.assign(q,{prompt:'Quel est le nom de ce pictogramme ?',visual:p.img,opts:distract(p).map(x=>option(x.id,x.name)),correct:[p.id],explain:p.name+' : '+p.short});
+ else Object.assign(q,{prompt:'Écris le nom de ce pictogramme.',visual:p.img,typed:true,correct:[p.id],explain:'Réponse attendue : '+p.name+'. '+p.short});
+ }else if(kind==='understand'){
+ if(variant%2===0) Object.assign(q,{prompt:'Quel danger indique ce pictogramme ?',visual:p.img,opts:distract(p).map(x=>option(x.id,x.short)),correct:[p.id],long:true,explain:p.name+' : '+p.short});
+ else Object.assign(q,{prompt:`Quel pictogramme correspond au danger « ${p.short} » ?`,opts:distract(p).map(picOpt),correct:[p.id],explain:p.name+' : '+p.short});
+ }else if(kind==='classify') Object.assign(q,{prompt:'À quelle(s) famille(s) appartient ce pictogramme ?',visual:p.img,label:p.name,multi:true,opts:Object.entries(CATEGORY_LABELS).map(([id,label])=>option(id,label)),correct:p.categories,explain:p.name+' : '+p.categories.map(x=>CATEGORY_LABELS[x]).join(' et ')+'. '+p.short});
+ return q; }
+function reasonQuestion(prod,stage,p){const ids=prod.hazard; const all=ids.map(byId); const base={kind:'reason',ids,visual:prod.image,photo:true,label:prod.product,multi:false,p:all[0]}; if(stage===0)return {...base,prompt:'Quels pictogrammes sont présents sur cette étiquette ?',multi:true,opts:shuffle([...all,...shuffle(pictos.filter(x=>!ids.includes(x.id))).slice(0,Math.min(3,9-ids.length))]).map(x=>option(x.id,x.name)),correct:ids,explain:'Pictogrammes : '+all.map(x=>x.name).join(', ')+'.'}; if(stage===1)return {...base,prompt:'Quels dangers sont signalés par ces pictogrammes ?',multi:true,long:true,opts:shuffle([...all,...shuffle(pictos.filter(x=>!ids.includes(x.id))).slice(0,2)]).map(x=>option(x.id,x.short)),correct:ids,explain:all.map(x=>x.name+' : '+x.short).join(' ')};
+ // alternatives are explicitly unsuitable, not other potentially applicable protections
+ const excluded=new Set(ids); // avoid closely overlapping safety measures as distractors
+ if(ids.includes('corrosif')||ids.includes('nocif')||ids.includes('toxique')||ids.includes('danger_sante')) for(const id of ['corrosif','nocif','toxique','danger_sante']) excluded.add(id);
+ if(ids.some(id=>['gaz','inflammable','explosif'].includes(id))) for(const id of ['gaz','inflammable','explosif']) excluded.add(id);
+ const other=shuffle(Object.keys(precautions).filter(id=>!excluded.has(id))).slice(0,Math.max(1,4-ids.length));
+ return {...base,prompt:ids.length>1?'Quelles précautions sont directement liées aux dangers de ce produit ?':`Quelle précaution est la plus directement adaptée au danger « ${p.name} » ?`,multi:ids.length>1,long:true,opts:shuffle([...ids,...other].map(id=>option(id,precautions[id]))),correct:ids,explain:ids.map(id=>precautions[id]).join(' ')};}
+function scenarioQuestion(p){return {kind:'reason',p,ids:[p.id],prompt:'Quelle précaution est la plus directement adaptée à ce danger ?',instruction:scenarios.find(x=>x[0]===p.id)[1],visual:p.img,long:true,opts:precautionOptions(p),correct:['safe'],explain:precautions[p.id]};}
+let mode='memo',queue=[],index=0,selected=[],checked=false,records=[],errors={},current=null,limit=0,reasonProducts=[],reasonStage=0,reasonIndex=0,reasonOK=true,reasonMiss=[],typedValue='';
+const sessions={};let retryCount=0;
+function start(m,review=null){mode=m;index=0;records=[];errors={};reasonStage=0;reasonIndex=0;reasonOK=true;reasonMiss=[];queue=[];retryCount=0;
+ if(m==='test'){const ps=shuffle(pictos);ps.push(shuffle(pictos.filter(p=>p!==ps[8]))[0]);const kinds=shuffle(['memo','memo','memo','understand','understand','understand','classify','classify','reason','reason']);queue=ps.map((p,i)=>kinds[i]==='reason'?scenarioQuestion(p):makeQuestion(kinds[i],p,i));queue=shuffle(queue);limit=10;}
+ else if(m==='reason'){reasonProducts=review?shuffle(productQuestions.filter(p=>p.hazard.some(id=>review.includes(id)))).slice(0,5):shuffle(productQuestions).slice(0,5);limit=reasonProducts.length;}
+ else {queue=shuffle(review?pictos.filter(p=>review.includes(p.id)):pictos).map((p,i)=>makeQuestion(m,p,i));limit=queue.length;}
+ $('work').classList.remove('hidden');$('result').classList.add('hidden');showQuestion();}
+function showQuestion(){checked=false;selected=[];typedValue='';if(mode==='reason'){if(reasonIndex>=limit)return finish();const prod=reasonProducts[reasonIndex];current=reasonQuestion(prod,reasonStage,byId(prod.hazard[0]));}else {if(index>=limit)return finish();current=queue[index];}render();}
+function saveSession(){sessions[mode]={queue,index,selected,checked,records,errors,current,limit,reasonProducts,reasonStage,reasonIndex,reasonOK,reasonMiss,typedValue,retryCount,work:$('work').classList.contains('hidden'),result:[...$('result').childNodes]};}
+function restoreSession(m){const t=sessions[m];mode=m;({queue,index,selected,checked,records,errors,current,limit,reasonProducts,reasonStage,reasonIndex,reasonOK,reasonMiss,typedValue,retryCount}=t);if(t.work){$('work').classList.add('hidden');$('result').classList.remove('hidden');$('result').replaceChildren(...t.result);return;}const saved={selected:[...selected],checked,typedValue};$('work').classList.remove('hidden');$('result').classList.add('hidden');render();selected=saved.selected;checked=saved.checked;typedValue=saved.typedValue;const q=current;for(const b of $('answers').children){if(q.typed)b.value=typedValue;else{b.classList.toggle('chosen',selected.includes(b.dataset.id));b.setAttribute('aria-pressed',String(selected.includes(b.dataset.id)));}if(checked){b.disabled=true;if(!q.typed){b.classList.remove('chosen');if(q.correct.includes(b.dataset.id))b.classList.add('right');else if(selected.includes(b.dataset.id))b.classList.add('incorrect');}}}if(checked){const match=q.typed?typedMatch(q.p,typedValue):null;const ok=q.typed?match!=='wrong':selected.length===q.correct.length&&q.correct.every(x=>selected.includes(x));$('feedback').className='practice-feedback '+(match==='near'?'near':ok?'ok':'ko');$('feedback').textContent=match==='near'?'Presque juste ! Attention à l’orthographe : '+q.p.name+'.':ok?'✓ Bonne réponse !':q.typed?'✗ Réponse attendue : '+q.p.name+'.':'✗ Réponse incorrecte.';$('advance').textContent=mode==='reason'&&reasonStage<2?'Étape suivante →':(mode==='reason'?reasonIndex:index)===limit-1?'Voir le bilan →':'Question suivante →';$('work').classList.add('answered');} $('advance').disabled=!(checked||(q.typed?typedValue.trim():selected.length));}
+function render(){$('work').querySelector('.image-warning')?.remove();$('work').classList.remove('answered');++scrollRequest;const q=current;const n=mode==='reason'?reasonIndex:index; $('progressText').textContent=(mode==='reason'?'Situation ':'Question ')+(n+1)+' / '+limit;$('progressFill').style.width=(n/limit*100)+'%';$('score').textContent=mode==='test'?'Test final':'⭐ '+records.filter(r=>r.ok).length+' / '+records.length;$('stepLine').textContent=mode==='reason'?['1 / 3 · Observer','2 / 3 · Comprendre','3 / 3 · Se protéger'][reasonStage]:'';$('prompt').textContent=q.prompt;$('instruction').textContent=q.instruction||'';$('instruction').hidden=!q.instruction;const stim=$('stimulus');stim.replaceChildren();if(q.visual){const im=document.createElement('img');im.src=q.visual;im.alt=q.photo?'Photographie du produit':'Pictogramme à identifier';if(q.photo){im.className='product';im.tabIndex=0;im.setAttribute('role','button');im.onclick=()=>openZoom(q.visual);im.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openZoom(q.visual)}};}if(q.photo){const zoom=document.createElement('button');zoom.type='button';zoom.className='photo-zoom';zoom.setAttribute('aria-label','Agrandir la photographie');zoom.title='Agrandir la photographie';im.removeAttribute('role');im.removeAttribute('tabindex');im.onclick=null;im.onkeydown=null;zoom.append(im);const lens=document.createElement('span');lens.className='zoom-lens';lens.setAttribute('aria-hidden','true');lens.innerHTML='<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="10" r="6"/><path d="m14.5 14.5 5 5M7 10h6M10 7v6"/></svg>';zoom.append(lens);zoom.onclick=()=>openZoom(q.visual);stim.append(zoom);}else stim.append(im);if(q.label){const lab=document.createElement('div');lab.className='label';lab.textContent=q.label;stim.append(lab);}}$('stage').classList.toggle('visual',!!q.visual);const answers=$('answers');answers.className='answers'+(q.long||q.typed?' long':'');answers.replaceChildren();if(q.typed){const input=document.createElement('input');input.className='typed';input.placeholder='Nom du pictogramme';input.setAttribute('aria-label','Nom du pictogramme');input.autocomplete='off';input.oninput=()=>{typedValue=input.value;$('advance').disabled=!typedValue.trim()};input.onkeydown=e=>{if(e.key==='Enter'&&!$('advance').disabled)$('advance').click()};answers.append(input);if(matchMedia('(pointer:fine)').matches)requestAnimationFrame(()=>input.focus({preventScroll:true}));}else q.opts.forEach(o=>{const b=document.createElement('button');b.className='answer';b.dataset.id=o.id;b.setAttribute('aria-pressed','false');if(o.img){const im=document.createElement('img');im.src=o.img;im.alt='Pictogramme proposé';b.append(im);b.setAttribute('aria-label','Pictogramme '+(answers.children.length+1));}else b.textContent=o.label;b.onclick=()=>{if(checked)return;if(q.multi)selected=selected.includes(o.id)?selected.filter(x=>x!==o.id):[...selected,o.id];else selected=[o.id];[...answers.children].forEach(el=>{el.classList.toggle('chosen',selected.includes(el.dataset.id));el.setAttribute('aria-pressed',String(selected.includes(el.dataset.id)))});$('advance').disabled=!selected.length;if(!q.multi&&mode!=='test')validate();};answers.append(b);});$('feedback').className='practice-feedback';$('feedback').textContent='';$('feedback').hidden=mode==='test';$('advance').textContent=mode==='test'?(index===limit-1?'Voir le bilan →':'Question suivante →'):q.multi||q.typed?'Vérifier':'Question suivante →';$('advance').disabled=true;}
+// Défilement contextuel : préserver la correction et laisser respirer le bouton.
+let scrollRequest=0;
+function scrollPractice(afterAnswer){
+  const request=++scrollRequest;
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{
+    if(request!==scrollRequest || !$('practice').classList.contains('active'))return;
+    const viewport=window.innerHeight;
+    const nav=document.querySelector('.main-nav');
+    const navRect=nav.getBoundingClientRect();
+    const topLimit=Math.max(0,navRect.bottom)+12;
+    let delta=0;
+    if(afterAnswer){
+      const button=$('advance').getBoundingClientRect();
+      const margin=window.innerWidth<=700?24:36;
+      if(button.bottom+margin>viewport)delta=button.bottom+margin-viewport;
+    }else{
+      const target=($('work').classList.contains('hidden')?$('result'):$('work')).getBoundingClientRect();
+      if(target.top<topLimit)delta=target.top-topLimit;
     }
-    fb.className = "feedback show ko";
-    return;
-  }
-  photoAnswered = true;
-  const selectedSorted = [...selectedPhotoAnswers].sort();
-  const correctSorted = [...currentPhotoCorrectNames].sort();
-  const ok = selectedSorted.length === correctSorted.length && selectedSorted.every((val, i) => val === correctSorted[i]);
-  optionButtons.forEach(btn => {
-    const name = btn.textContent;
-    if (currentPhotoCorrectNames.includes(name)) btn.classList.add("good");
-    else if (selectedPhotoAnswers.includes(name)) btn.classList.add("bad");
-    btn.disabled = true;
-  });
-  fb.textContent = ok ? "Bravo ! Tu as trouvé tous les bons noms de pictogrammes." : `Ce n'est pas correct. Les bonnes réponses étaient : ${currentPhotoCorrectNames.join(", ")}.`;
-  fb.className = "feedback show " + (ok ? "ok" : "ko");
-  addResult("photo", ok);
-  updatePhotoSessionStatus();
-  photoIndex++;
-  document.getElementById('photoNext').disabled = false;
-  document.getElementById('checkPhoto').disabled = true;
+    if(Math.abs(delta)>3)window.scrollBy({top:delta,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+  }));
 }
-document.getElementById("checkPhoto").onclick = checkPhotoAnswer;
-document.getElementById("photoNext").onclick = nextPhoto;
-const photoRestartBtn = document.getElementById("photoRestart");
-if(photoRestartBtn) photoRestartBtn.addEventListener("click", startPhotoSession);
-
-// Défi 2
-// Défi 2 — association au clic, utilisable sur téléphone
-const matchQueue = makeQueue(pictos.map(p => p.id));
-let matchSubset = [];
-let selectedMatchLabel = null;
-function initMatchRound() {
-  matchSubset = [];
-  while (matchSubset.length < pictos.length) {
-    const id = matchQueue.next();
-    const p = pictos.find(x => x.id === id);
-    if (!matchSubset.find(x => x.id === p.id)) matchSubset.push(p);
-  }
-
-  const bank = document.getElementById('labelBank');
-  const grid = document.getElementById('matchGrid');
-  bank.innerHTML = '';
-  grid.innerHTML = '';
-  selectedMatchLabel = null;
-  document.getElementById('matchFeedback').className = 'feedback';
-  document.getElementById('matchFeedback').textContent = '';
-
-  shuffle(matchSubset).forEach(p => {
-    const chip = document.createElement('button');
-    chip.type = 'button';
-    chip.className = 'chip';
-    chip.dataset.value = p.name;
-    chip.textContent = p.name;
-    chip.addEventListener('click', () => selectMatchLabel(chip));
-    bank.appendChild(chip);
-  });
-
-  matchSubset.forEach(p => {
-    const card = document.createElement('div');
-    card.className = 'dropcard';
-    card.innerHTML = `<img class="picto-img" src="${p.img}" alt="${p.name}" style="width:90px;height:90px;"><button type="button" class="dropzone" data-answer="${p.name}"><span class="drop-placeholder">Choisir ce nom</span></button>`;
-    const zone = card.querySelector('.dropzone');
-    zone.addEventListener('click', () => placeMatchLabel(zone));
-    grid.appendChild(card);
-  });
-  updateMatchProgress();
+function validate(){if(checked)return;const q=current;if(q.typed?!typedValue.trim():!selected.length)return;checked=true;const match=q.typed?typedMatch(q.p,typedValue):null;const near=match==='near';const ok=q.typed?match!=='wrong':selected.length===q.correct.length&&q.correct.every(x=>selected.includes(x));if(!ok)q.ids.forEach(id=>errors[id]=(errors[id]||0)+1);const record={kind:q.kind,ok,near,ids:q.ids,explain:q.explain};if(mode==='test'){record.number=index+1;record.expected=q.typed?q.p.name:q.opts.filter(o=>q.correct.includes(o.id)).map(o=>o.label).join(' • ');}if(mode==='reason'){reasonOK=reasonOK&&ok;if(!ok)reasonMiss.push(q.explain);if(reasonStage===2){records.push({kind:'reason',ok:reasonOK,ids:q.ids,explain:reasonMiss.join(' ')});}}else records.push(record);if(!ok&&(mode==='memo'||mode==='understand')&&retryCount<3){const variant=mode==='memo'?(q.typed?0:q.visual?2:1):(q.visual?1:0);const pos=Math.min(index+3,queue.length);queue.splice(pos,0,makeQuestion(mode,q.p,variant));retryCount++;limit=queue.length;} $('progressFill').style.width=(mode==='reason'?(reasonIndex+(reasonStage+1)/3)/limit:(index+1)/limit)*100+'%';const fb=$('feedback');fb.className='practice-feedback'+(mode==='test'?'':near?' near':ok?' ok':' ko');fb.textContent=mode==='test'?'Réponse enregistrée.':near?'Presque juste ! Attention à l’orthographe : '+q.p.name+'.':ok?'✓ Bonne réponse !':q.typed?'✗ Réponse attendue : '+q.p.name+'.':'✗ Réponse incorrecte.' ;[...$('answers').children].forEach(b=>{b.disabled=true;if(mode!=='test'&&!q.typed){b.classList.remove('chosen');if(q.correct.includes(b.dataset.id))b.classList.add('right');else if(selected.includes(b.dataset.id))b.classList.add('incorrect');}});$('score').textContent=mode==='test'?'Test final':'⭐ '+records.filter(r=>r.ok).length+' / '+records.length;$('advance').textContent=mode==='reason'&&reasonStage<2?'Étape suivante →':(mode==='reason'?reasonIndex:index)===limit-1?'Voir le bilan →':'Question suivante →';$('work').classList.add('answered');if(mode!=='test')scrollPractice(true);}
+$('advance').onclick=()=>{if(!checked){if(mode!=='test')return validate();validate();if(!checked)return;}if(mode==='reason'){if(reasonStage<2)reasonStage++;else{reasonStage=0;reasonIndex++;reasonOK=true;reasonMiss=[];}}else index++;showQuestion();scrollPractice(false);};
+function finishTest(){
+ const res=$('result');$('work').classList.add('hidden');res.classList.remove('hidden');res.replaceChildren();
+ const good=records.filter(r=>r.ok).length, wrong=records.filter(r=>!r.ok), missed=[...new Set(wrong.flatMap(r=>r.ids))].map(byId).filter(Boolean);
+ const make=(tag,cls,parent,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;parent.append(e);return e;};
+ const root=make('div','test-summary',res), head=make('div','test-head',root);
+ make('h2','',head,good===limit?'Bravo !':'Bilan du test');make('div','result-score',head,good+' / '+limit);
+ make('p','',head,good===limit?'Toutes les réponses sont correctes !':good+' bonnes réponses · '+wrong.length+' à revoir');
+ const perf=make('section','test-panel',root);make('h3','',perf,'Résultats par compétence');
+ for(const [k,name] of Object.entries(modes).filter(([k])=>k!=='test')){const a=records.filter(r=>r.kind===k),g=a.filter(r=>r.ok).length;const row=make('div','result-row',perf);make('span','',row,name);const track=make('div','track',row),fill=make('div','',track);fill.style.width=(a.length?100*g/a.length:0)+'%';fill.style.background=g===a.length?'#0f9d58':'#1a73e8';track.setAttribute('aria-hidden','true');make('strong','',row,g+'/'+a.length);}
+ if(missed.length){const panel=make('section','test-panel',root);make('h3','',panel,'Pictogrammes à revoir');const grid=make('div','review-grid',panel);for(const p of missed){const card=make('div','review-picto',grid);const im=make('img','',card);im.src=p.img;im.alt='';make('span','',card,p.name);}}
+ const near=[...new Set(records.filter(r=>r.near).flatMap(r=>r.ids).map(byId).filter(Boolean).map(p=>p.name))];if(near.length){const panel=make('section','test-panel',root);make('h3','',panel,'Orthographe à revoir');make('p','spelling-line',panel,near.join(' · '));}
+ if(wrong.length){const details=make('details','test-panel test-corrections',root);make('summary','',details,'Voir les corrections ('+wrong.length+')');for(const r of wrong){const item=make('div','correction-item',details),p=byId(r.ids[0]);const im=make('img','',item);if(p)im.src=p.img;im.alt=p?p.name:'';const text=make('div','',item);make('small','',text,'Question '+r.number+' · '+modes[r.kind]);make('p','',text,'✓ '+r.expected);}}
+ const actions=make('div','test-restart',root),b=make('button','btn primary',actions,'Recommencer');b.onclick=()=>start('test');
+ requestAnimationFrame(()=>{const nav=document.querySelector('.main-nav');const top=res.getBoundingClientRect().top+window.scrollY-(nav?nav.offsetHeight:0)-12;window.scrollTo({top:Math.max(0,top),behavior:'smooth'});});
 }
-function selectMatchLabel(chip){
-  document.querySelectorAll('#labelBank .chip').forEach(c => c.classList.remove('selected'));
-  selectedMatchLabel = chip.dataset.value;
-  chip.classList.add('selected');
-  document.getElementById('matchFeedback').className = 'feedback';
-  document.getElementById('matchFeedback').textContent = '';
-}
-function placeMatchLabel(zone){
-  if(!selectedMatchLabel){
-    const fb=document.getElementById('matchFeedback');
-    fb.textContent = 'Choisis d’abord un nom de pictogramme, puis clique sous l’image correspondante.';
-    fb.className = 'feedback show ko';
-    return;
-  }
-  document.querySelectorAll('#matchGrid .dropzone').forEach(z => {
-    if(z !== zone && z.dataset.value === selectedMatchLabel){
-      delete z.dataset.value;
-      z.classList.remove('filled','good','bad','selected');
-      z.innerHTML = '<span class="drop-placeholder">Choisir ce nom</span>';
-    }
-  });
-  zone.dataset.value = selectedMatchLabel;
-  zone.innerHTML = `<span class="chip-in-drop">${selectedMatchLabel}</span>`;
-  zone.classList.add('filled');
-  zone.classList.remove('good','bad');
-  document.querySelectorAll('#labelBank .chip').forEach(c => c.classList.toggle('assigned', isLabelUsed(c.dataset.value)));
-  document.querySelectorAll('#labelBank .chip').forEach(c => c.classList.remove('selected'));
-  selectedMatchLabel = null;
-  updateMatchProgress();
-}
-function isLabelUsed(value){
-  return [...document.querySelectorAll('#matchGrid .dropzone')].some(z => z.dataset.value === value);
-}
-function updateMatchProgress(){
-  const zones = [...document.querySelectorAll('#matchGrid .dropzone')];
-  const filled = zones.filter(z => z.dataset.value).length;
-  updateExerciseStatus('match', filled, zones.length || pictos.length, scores.matchGood, scores.matchTotal);
-}
-document.getElementById('newMatchRound').addEventListener('click', initMatchRound);
-document.getElementById('checkMatch').addEventListener('click', () => {
-  const zones = [...document.querySelectorAll('#matchGrid .dropzone')];
-  let good = 0;
-  let filled = 0;
-  zones.forEach(z => {
-    z.classList.remove('good','bad');
-    if(z.dataset.value) filled++;
-    if (z.dataset.value === z.dataset.answer) {
-      z.classList.add('good');
-      good++;
-    } else {
-      z.classList.add('bad');
-    }
-  });
-  const ok = good === zones.length;
-  const fb = document.getElementById('matchFeedback');
-  if(filled < zones.length){
-    fb.textContent = `Il reste ${zones.length - filled} association(s) à compléter.`;
-    fb.className = 'feedback show ko';
-    return;
-  }
-  fb.textContent = ok ? "Parfait ! Toute la série est correcte." : `Tu as trouvé ${good} bonne(s) réponse(s) sur ${zones.length}.`;
-  fb.className = 'feedback show ' + (ok ? 'ok' : 'ko');
-  addResult('match', ok);
-  updateMatchProgress();
-});
-
-// Défi 4 — classer les 9 pictogrammes
-function initSortRound() {
-  const subset = pictos.slice();
-  const grid = document.getElementById('sortGrid');
-  grid.innerHTML = '';
-  document.getElementById('sortFeedback').className = 'feedback';
-  document.getElementById('sortFeedback').textContent = '';
-  shuffle(subset).forEach(p => {
-    const card = document.createElement('div');
-    card.className = 'sort-card';
-    card.innerHTML = `<img src="${p.img}" alt="${p.name}"><div class="sort-card-name">${p.name}</div><select data-answer="${(p.categories || [p.category]).join('|')}"><option value="">Choisir une catégorie</option><option value="physique">Danger physique</option><option value="sante">Danger pour la santé</option><option value="environnement">Danger pour l'environnement</option></select>`;
-    const select = card.querySelector('select');
-    select.addEventListener('change', updateSortProgress);
-    grid.appendChild(card);
-  });
-  updateSortProgress();
-}
-function updateSortProgress(){
-  const selects = [...document.querySelectorAll('#sortGrid select')];
-  const chosen = selects.filter(sel => sel.value).length;
-  updateExerciseStatus('sort', chosen, selects.length || pictos.length, scores.sortGood, scores.sortTotal);
-}
-document.getElementById('newSortRound').addEventListener('click', initSortRound);
-document.getElementById('checkSort').addEventListener('click', () => {
-  const selects = [...document.querySelectorAll('#sortGrid select')];
-  let good = 0;
-  let chosen = 0;
-  selects.forEach(sel => {
-    sel.style.borderColor = '#d7e1ed';
-    if(sel.value) chosen++;
-    const accepted = (sel.dataset.answer || '').split('|');
-    if (accepted.includes(sel.value)) {sel.style.borderColor = '#22c55e';good++;}
-    else {sel.style.borderColor = '#ef4444';}
-  });
-  const fb = document.getElementById('sortFeedback');
-  if(chosen < selects.length){
-    fb.textContent = `Il reste ${selects.length - chosen} pictogramme(s) à classer.`;
-    fb.className = 'feedback show ko';
-    return;
-  }
-  const ok = good === selects.length;
-  fb.textContent = ok ? "Excellent ! Toute la série est bien classée." : `Tu as correctement classé ${good} pictogramme(s) sur ${selects.length}.`;
-  fb.className = 'feedback show ' + (ok ? 'ok' : 'ko');
-  addResult('sort', ok);
-  updateSortProgress();
-});
-
-
-renderScores();
-startQcmSession();
-startPhotoSession();
-initMatchRound();
-initSortRound();
-buildCrossword();
-</script>
-</body>
-</html>
+function finish(){if(mode==='test')return finishTest();$('work').classList.add('hidden');const res=$('result');res.classList.remove('hidden');const good=records.filter(r=>r.ok).length;const missed=Object.keys(errors).map(byId).filter(Boolean);const near=[...new Set(records.filter(r=>r.near).flatMap(r=>r.ids))].map(byId).filter(Boolean);res.innerHTML=`<div class="test-summary"><div class="test-head"><h2>${good===limit?'Bravo !':'Bilan de la série'}</h2><div class="result-score">${good} / ${limit}</div><p>${mode==='reason'?'Situations entièrement réussies':'Bonnes réponses'}</p></div>${missed.length?'<section class="test-panel"><h3>Pictogrammes à retravailler</h3><div class="review-grid">'+missed.map(p=>`<div class="review-picto"><img src="${p.img}" alt=""><span>${p.name}</span></div>`).join('')+'</div></section>':''}${near.length?'<section class="test-panel"><h3>Orthographe à revoir</h3><p>'+near.map(p=>p.name).join(' · ')+'</p></section>':''}<div class="test-restart" id="seriesActions"></div></div>`;const actions=$('seriesActions');if(missed.length){const b=document.createElement('button');b.className='btn primary';b.textContent='Retravailler mes erreurs';b.onclick=()=>start(mode,missed.map(p=>p.id));actions.append(b);}const b=document.createElement('button');b.className='btn '+(missed.length?'secondary':'primary');b.textContent='Recommencer toute la série';b.onclick=()=>start(mode);actions.append(b);}
+$('restart').onclick=()=>start(mode);
+function openZoom(src){$('imageModalImg').src=src;$('imageModal').classList.add('open');$('imageModal').setAttribute('aria-hidden','false');}function closeZoom(){$('imageModal').classList.remove('open');$('imageModal').setAttribute('aria-hidden','true');}$('imageModal').onclick=closeZoom;document.addEventListener('keydown',e=>{if(e.key==='Escape')closeZoom()});
+let crosswordBuilt=false;document.querySelectorAll('.main-btn[data-mode]').forEach(btn=>btn.onclick=()=>{const m=btn.dataset.mode;if($('practice').classList.contains('active'))saveSession();document.querySelectorAll('.main-btn').forEach(b=>b.classList.toggle('active',b===btn));document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));document.body.classList.toggle('practice-mode',m!=='cours');if(m==='cours'||m==='page-crossword'){$(m).classList.add('active');if(m==='page-crossword'&&!crosswordBuilt){buildCrossword();crosswordBuilt=true;}}else{$('practice').classList.add('active');if(sessions[m])restoreSession(m);else start(m);}window.scrollTo(0,0);syncFloatingCrosswordClue();});
+document.addEventListener('error',e=>{const im=e.target;if(im.tagName!=='IMG'||!im.closest('#work'))return;im.alt='Image indisponible';const box=im.closest('#work');if(box.querySelector('.image-warning'))return;const note=document.createElement('p');note.className='image-warning';note.textContent='Image indisponible. Vérifie ta connexion puis recommence la série.';box.querySelector('#stage').after(note);},true);
+</script><style>.image-warning{color:#8a5300;text-align:center;padding:8px}.test-restart{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}.test-restart .btn{margin:0}</style></body></html>
