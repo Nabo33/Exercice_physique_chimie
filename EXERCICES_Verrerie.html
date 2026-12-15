@@ -1,1 +1,547 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Le matériel de laboratoire</title><link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet"><style>
+:root{--bleu:#1a73e8;--violet:#7c4dff;--cyan:#06b6d4;--bg:#f0f4ff;--texte:#1a1a2e;--gris:#657085;--vert:#16834d;--rouge:#bd3434}*{box-sizing:border-box}body{margin:0;font-family:Nunito,Arial,sans-serif;background:var(--bg);color:var(--texte)}header{text-align:center;background:linear-gradient(135deg,#1a73e8,#7c4dff);color:white;padding:30px 18px 24px}header h1{font-family:'Fredoka One',sans-serif;font-size:clamp(1.65rem,5vw,3rem);margin:5px 0}header p{margin:6px 0 0;font-weight:800}.logo{font-size:2.8rem;line-height:1}nav{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;padding:12px;background:var(--bg);position:sticky;top:0;z-index:5}button{font:inherit;font-weight:800;cursor:pointer}button:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}button:disabled{cursor:default;opacity:.65}.tab{border:2px solid white;border-radius:30px;color:white;background:linear-gradient(135deg,#0891b2,#6d28d9);padding:9px 16px;box-shadow:0 3px 10px #6655aa22}.tab.active{background:white;border-color:var(--cyan);color:var(--bleu)}main{max-width:1180px;margin:auto;padding:8px 16px 35px}h2{font-family:'Fredoka One',sans-serif;color:var(--bleu);font-size:1.55rem;margin:5px 0 10px}p{line-height:1.45}.instruction{background:white;border-left:5px solid var(--cyan);padding:10px 14px;border-radius:12px;margin:0 0 12px;font-weight:700}.course-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}.course-card,.panel{background:white;border:1px solid #dfe4ef;border-radius:18px;box-shadow:0 3px 14px #25345a12}.course-card{padding:10px;color:var(--bleu);min-width:0}.course-card:hover,.option:hover:not(:disabled){border-color:var(--bleu);background:#f5f9ff}.duo{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:center}.visual{display:flex;align-items:center;justify-content:center;min-width:0}.visual img{width:100%;height:100%;object-fit:contain;display:block}.course-card .visual{height:115px}.course-card strong{display:block;margin:6px 0}.caption{font-size:.77rem;color:var(--gris);text-align:center}.progress{display:flex;align-items:center;gap:12px;font-weight:800;font-size:.9rem;margin:8px 0}.track{height:9px;background:#dce2f0;flex:1;border-radius:20px;overflow:hidden}.track span{display:block;height:100%;background:linear-gradient(90deg,var(--bleu),var(--violet))}.panel{padding:14px 18px}.question{text-align:center;font-size:1.16rem;font-weight:800;color:#164e9d;margin:0 0 10px}.prompt-visual{max-width:170px;margin:0 auto 10px;cursor:zoom-in}.prompt-visual .visual{height:150px}.options{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}.options.text-options{grid-template-columns:repeat(2,minmax(0,1fr))}.option{min-width:0;border:2px solid #dfe4ef;background:white;border-radius:13px;padding:8px;color:var(--texte);overflow-wrap:anywhere;position:relative}.option .visual{height:108px}.option .label{display:block;font-size:.9rem;margin-top:3px}.option.selected{border-color:var(--bleu);background:#e8f0fe}.option.good{border-color:#16834d;background:#e6f4ea}.option.bad{border-color:#bd3434;background:#fce8e6}.option.selected:after{content:'✓';position:absolute;top:4px;right:7px;color:var(--bleu)}.feedback{margin-top:10px;padding:10px 12px;border-radius:10px;font-weight:700;background:#fff2da;color:#875300}.feedback.good{background:#e6f4ea;color:#12643b}.feedback.bad{background:#fce8e6;color:#9e2929}.actions{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin-top:10px;align-items:center}.primary,.secondary,.skip{border:0;border-radius:24px;padding:10px 20px}.primary{background:var(--bleu);color:white}.secondary{background:var(--violet);color:white}.skip{background:transparent;color:var(--gris);border:1px solid #cbd4e4;font-size:.85rem}.skip-wrap{text-align:right;margin-top:12px}.solution{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.solution-item{width:120px;text-align:center;font-size:.85rem;font-weight:800}.solution-item .visual{height:90px}.result{text-align:center}.big-score{font-size:2.7rem;color:var(--bleu);font-weight:900}.review{text-align:left;margin:12px auto;max-width:800px}.review details{padding:8px;border-bottom:1px solid #dfe4ef}.review summary{cursor:pointer;font-weight:800}.modal{position:fixed;inset:0;background:#17233ca8;display:none;align-items:center;justify-content:center;z-index:20;padding:14px}.modal.open{display:flex}.modal-box{background:white;border-radius:20px;padding:22px;max-width:650px;width:100%;max-height:90dvh;overflow:auto;position:relative}.close{position:absolute;right:10px;top:8px;border:0;background:white;font-size:1.6rem}.modal .duo .visual{height:180px}.zoom-image{width:100%;height:min(65vh,480px);object-fit:contain;cursor:zoom-out}.limit{background:#fff4df;padding:10px;border-radius:10px}.level{font-size:.8rem;color:var(--gris);font-weight:800;text-align:center;margin-bottom:5px}.protocol{max-width:750px;margin:0 auto 10px;text-align:center;font-weight:700}.hidden{display:none!important}.image-error{font-size:.8rem;color:#a33;text-align:center}.course-end{text-align:center;margin:15px}.zoom-btn{font-size:.8rem;color:var(--bleu);background:none;border:0;padding:2px 6px}.zoom-controls{text-align:center;margin:4px 0}.status{font-size:.85rem;color:var(--gris);text-align:center;margin:5px}.course-card .caption{margin-bottom:4px}
+@media(max-width:700px){header{padding:15px 10px}header h1{font-size:1.5rem}.logo{font-size:2rem}nav{position:relative;gap:5px;padding:8px}.tab{flex:1 1 28%;padding:7px 5px;font-size:.85rem}main{padding:5px 9px 20px}h2{font-size:1.25rem}.panel{padding:10px}.question{font-size:1rem}.options{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.option{padding:5px}.option .visual{height:76px}.prompt-visual .visual{height:105px}.course-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.course-card{padding:6px}.course-card .visual{height:75px}.course-card strong{font-size:.85rem}.instruction{font-size:.88rem;margin-bottom:7px}.modal .duo .visual{height:125px}.progress{font-size:.8rem}.options.multi{grid-template-columns:repeat(4,minmax(0,1fr))}.multi .option .visual{height:55px}.multi .option .label{font-size:.7rem}.solution-item{width:85px}.solution-item .visual{height:65px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+/* Identifier : visuels côte à côte et navigation compacte */
+#exercise .identifier-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:350px;margin:0 auto 8px;align-items:center;text-align:center}
+#exercise .identifier-pair .visual{height:135px;cursor:zoom-in}
+#exercise .identifier-pair .caption{margin:2px 0;font-weight:700}
+#exercise .identifier-answer{text-align:center;font-weight:900;color:var(--bleu);margin:4px 0}
+#exercise .actions.answer-actions{margin:6px 0;position:relative}
+#exercise .actions.answer-actions .primary{min-height:44px}
+#exercise .feedback{margin-top:7px}
+#exercise .feedback{white-space:pre-line}
+@media(max-width:700px){#exercise .identifier-pair .visual{height:100px}#exercise .identifier-pair{max-width:280px;gap:8px}}
+
+#exercise .correction-compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:380px;margin:0 auto;text-align:center;align-items:start}
+#exercise .correction-compare .visual{height:130px;cursor:zoom-in}
+#exercise .correction-compare .caption{margin:2px 0;font-weight:800}
+#exercise .correction-compare strong{display:block;font-size:.9rem}
+#exercise .correction-compare .before .caption{color:var(--rouge)}
+#exercise .correction-compare .after .caption{color:var(--vert)}
+#exercise .solution-item .visual{cursor:zoom-in}
+#exercise .solution{gap:8px}
+#exercise .answer-actions:has(#next:not(.hidden)){position:sticky;bottom:0;z-index:4;background:white;padding:5px 0;box-shadow:0 -4px 10px #ffffffcc}
+@media(max-width:700px){#exercise .correction-compare{max-width:290px;gap:8px}#exercise .correction-compare .visual{height:95px}#exercise .solution{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}#exercise .solution-item{width:auto;min-width:0;font-size:.72rem;overflow-wrap:anywhere}#exercise .solution-item .visual{height:62px}}
+
+#courseGrid.memory .course-card strong{visibility:hidden}#courseGrid.memory .course-card strong:after{content:'?';visibility:visible;display:block;margin-top:-1.4em}  .stage-note{text-align:center;font-size:.85rem;color:var(--gris);font-weight:800}.mastery{margin:12px auto;text-align:left;max-width:650px}.mastery p{margin:5px 0}.feedback{white-space:pre-line}
+.options[data-bank]{grid-template-columns:repeat(var(--bank-cols),minmax(0,1fr))}.options[data-bank] .visual{height:135px}@media(max-width:700px){.options[data-bank]{grid-template-columns:repeat(2,minmax(0,1fr))}.options[data-bank] .visual{height:95px}}.reset-exercise{flex:none;padding:5px 10px;font-size:.78rem}.reset-all-wrap{text-align:center;margin:26px 0 4px}.reset-all{color:var(--rouge);border-color:#e4b7b7}@media(max-width:480px){.progress{flex-wrap:wrap;gap:6px}.progress .track{min-width:45px}.reset-exercise{margin-left:auto}}.reset-confirm{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;padding:8px 10px;margin:6px 0 10px;background:#fff4df;border-radius:10px;font-size:.85rem;font-weight:700}.reset-confirm[hidden]{display:none}.reset-confirm button{padding:5px 12px;font-size:.82rem}.reset-confirm .danger{background:var(--rouge);color:white;border:0;border-radius:20px}
+.cw-layout{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px;align-items:start}.cw-board{display:grid;gap:2px;margin:12px auto;width:100%;max-width:560px}.cw-cell{position:relative;aspect-ratio:1;min-width:0;background:white;border:1px solid #aebbd0;border-radius:3px;overflow:hidden}.cw-cell input{width:100%;height:100%;border:0;background:transparent;text-align:center;padding:0;font:900 clamp(12px,2.4vw,22px) Nunito,Arial;color:#173b74;text-transform:uppercase;outline:none}.cw-cell small{position:absolute;top:0;left:2px;font-size:clamp(7px,1vw,10px);pointer-events:none;color:#657085}.cw-cell.active{background:#e5efff;border-color:#1a73e8}.cw-cell:focus-within{outline:2px solid #1a73e8;z-index:1}.cw-cell.right{background:#e6f4ea}.cw-cell.wrong{background:#fce8e6}.cw-clue{display:block;width:100%;text-align:left;background:white;border:1px solid #dfe4ef;border-radius:9px;padding:7px 9px;margin:5px 0;font-size:.88rem;color:var(--texte)}.cw-clue.active{border-color:var(--bleu);background:#e8f0fe}.cw-clue.done{border-color:var(--vert)}.cw-clues h3{font-size:1rem;margin:10px 0 5px;color:#164e9d}.cw-toolbar{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;align-items:center}.cw-status{text-align:center;font-weight:800;color:#164e9d;margin:8px 0}.cw-empty{aspect-ratio:1}.cw-visual{max-width:180px;margin:auto}.cw-visual .visual{height:150px}@media(max-width:750px){.cw-layout{grid-template-columns:1fr;gap:8px}.cw-board{max-width:480px}.cw-cell input{font-size:clamp(11px,3.8vw,20px)}}
+</style></head><body><header><div class="logo">🔬</div><h1>Le matériel de laboratoire</h1><p>Sciences · Classe de 6ème</p></header><nav id="nav" aria-label="Navigation"></nav><main><section id="course"><h2>📖 Le matériel de chimie</h2><p class="instruction">Observe le matériel réel et son schéma. Clique sur une capsule pour découvrir son rôle et ses limites.</p><div class="actions" style="margin-bottom:12px"><button class="secondary" id="memoryToggle" onclick="toggleMemory()">Mémoriser : masquer les noms</button></div><div id="courseGrid" class="course-grid"></div><div class="course-end"><button class="primary" onclick="openTab(1)">Accéder au premier exercice →</button></div><div class="reset-all-wrap"><button class="skip reset-all" type="button" onclick="askReset('all')" id="ask-all" aria-expanded="false">↻ Tout réinitialiser</button><div class="reset-confirm" id="confirm-all" hidden><span>Effacer tous tes résultats et ta progression ?</span><button class="skip" onclick="cancelResets()">Annuler</button><button class="danger" onclick="resetAllExercises()">Tout effacer</button></div></div></section><section id="exercise" hidden><h2 id="exerciseTitle"></h2><p class="instruction" id="instruction"></p><div class="progress" style="gap:8px"><div id="progress" class="progress" style="flex:1;min-width:0;margin:0"></div><button class="skip reset-exercise" type="button" onclick="restartExercise()" id="ask-exercise">↻ Réinitialiser</button></div><div class="panel" id="panel"></div></section><section id="crossword" hidden><h2>🧩 Le défi des mots croisés</h2><p class="instruction">Retrouve les noms des instruments. Écris une lettre par case, sans accent, espace ni apostrophe. Clique sur une définition pour sélectionner le mot.</p><div class="panel"><div class="cw-toolbar"><button class="secondary" id="cw-level-0" onclick="cwChoose(0)">Grille 1 · Découverte</button><button class="secondary" id="cw-level-1" onclick="cwChoose(1)">Grille 2 · Expert</button></div><div class="cw-status" id="cw-status" aria-live="polite"></div><div class="cw-layout"><div><div id="cw-board" class="cw-board"></div><div class="cw-toolbar"><button class="primary" onclick="cwCheck()">Vérifier</button><button class="skip" onclick="cwHint()">🔍 Indice visuel</button><button class="skip" onclick="cwReset()">↻ Réinitialiser</button></div><div id="cw-feedback" class="feedback hidden" role="status"></div></div><div id="cw-clues" class="cw-clues"></div></div></div></section></main><div id="modal" class="modal" role="dialog" aria-modal="true" aria-label="Informations ou image agrandie"><div class="modal-box" id="modalBox"></div></div><script>const instruments = [
+  {
+    id: "becher",
+    nom: "Le bécher",
+    emoji: "🥛",
+    img: "https://raw.githubusercontent.com/Nabo33/Images/ba14ddbb8b62e467d112f1b02370468892a90d01/Verrerie/Becher2.png",
+    desc: "Le bécher est un récipient cylindrique à bords droits, avec un bec verseur. Il sert à contenir, chauffer ou mélanger des substances chimiques.",
+    utilisations: ["Contenir un liquide", "Chauffer un liquide sur une plaque chauffante", "Effectuer des mélanges", "Stocker temporairement un liquide"],
+    tags: ["Contenir", "Chauffer", "Mélanger"]
+  },
+  {
+    id: "erlenmeyer",
+    nom: "L'erlenmeyer",
+    emoji: "🔺",
+    img: "https://raw.githubusercontent.com/Nabo33/Images/ba14ddbb8b62e467d112f1b02370468892a90d01/Verrerie/Erlenmeyer%202.png",
+    desc: "L'erlenmeyer a une forme conique élargie vers le bas et un col étroit. Il limite les projections lorsqu'on agite la substance présente à l'intérieur.",
+    utilisations: ["Agiter un liquide en évitant les projections", "Chauffer un liquide sur une plaque chauffante", "Effectuer des mélanges", "Stocker un liquide en évitant l'évaporation"],
+    tags: ["Mélanger", "Chauffer"]
+  },
+  {
+    id: "eprouvette",
+    nom: "L'éprouvette graduée",
+    emoji: "📏",
+    img: "https://raw.githubusercontent.com/Nabo33/Images/ba14ddbb8b62e467d112f1b02370468892a90d01/Verrerie/Eprouvette%20gradu%C3%A9e%202.png",
+    desc: "L'éprouvette graduée permet de mesurer avec précision le volume d'un liquide. Elle est graduée en mL.",
+    utilisations: ["Mesurer avec précision un volume"],
+    tags: ["Mesurer"]
+  },
+  {
+    id: "tube_a_essai",
+    nom: "Le tube à essai",
+    emoji: "🧪",
+    img: "https://raw.githubusercontent.com/Nabo33/Images/ba14ddbb8b62e467d112f1b02370468892a90d01/Verrerie/Tube%20%C3%A0%20essai%202.png",
+    desc: "Le tube à essai est un petit tube en verre fermé sur l'une de ses extrémités. Il sert à réaliser de petites expériences ou à observer de petites réactions chimiques.",
+    utilisations: ["Réaliser de petites réactions chimiques", "Observer ou présenter un échantillon"],
+    tags: ["Réaction", "Observer"]
+  },
+  {
+    id: "entonnoir",
+    nom: "L'entonnoir",
+    emoji: "🔽",
+    img: "https://raw.githubusercontent.com/Nabo33/Images/ba14ddbb8b62e467d112f1b02370468892a90d01/Verrerie/Entonnoir%202.png",
+    desc: "L'entonnoir a une forme de cône évasé se terminant par un tube. Il facilite le versement d'un liquide dans un autre récipient à col étroit.",
+    utilisations: ["Guider un liquide vers une petite ouverture afin de le transvaser proprement, sans perte.", "Transvaser un liquide dans un autre récipient"],
+    tags: ["Filtrer", "Transvaser"]
+  },
+  {
+    id: "fiole_jaugee",
+    nom: "La fiole jaugée",
+    emoji: "⚗️",
+    img: "https://raw.githubusercontent.com/Nabo33/Images/3467b8aba40903343133cc503b86fea8d948155c/Fiole%20jaug%C3%A9e.png",
+    desc: "La fiole jaugée contient un volume précis lorsque le liquide atteint le trait de jauge. Elle sert à préparer des solutions de concentration exacte.",
+    utilisations: ["Préparer une solution à concentration précise", "Contenir un volume précis jusqu'au trait de jauge"],
+    tags: ["Précision", "Mesurer"]
+  },
+  {
+    id: "agitateur",
+    nom: "L'agitateur",
+    emoji: "🪭",
+    img: "https://raw.githubusercontent.com/Nabo33/Images/22745850c1d41842ca863d6d04666a8d75bd63b8/Verrerie/Agitateur.png",
+    desc: "L'agitateur en verre sert à mélanger ou homogénéiser une solution.",
+    utilisations: ["Mélanger des substances", "Permet d'agiter pour homogénéiser un mélange"],
+    tags: ["Mélanger", "Agiter"]
+  },
+  {
+    id: "pipette",
+    nom: "La pipette",
+    emoji: "💉",
+    img: "https://raw.githubusercontent.com/Nabo33/Images/3467b8aba40903343133cc503b86fea8d948155c/Pipette.png",
+    desc: "La pipette permet de prélever et de transférer de petits volumes de liquide avec précision.",
+    utilisations: ["Prélever un petit volume de liquide", "Transférer une petite quantité de liquide d'un récipient à un autre"],
+    tags: ["Transférer", "Prélever"]
+  },
+  {
+    id: "ampoule_a_decanter",
+    nom: "L'ampoule à décanter",
+    emoji: "🕚",
+    img: "https://raw.githubusercontent.com/Nabo33/Images/ba14ddbb8b62e467d112f1b02370468892a90d01/Verrerie/Ampoule%20%C3%A0%20d%C3%A9canter%202.png",
+    desc: "L'ampoule à décanter permet de séparer, par décantation, deux liquides non miscibles. Sa partie inférieure est munie d'un robinet.",
+    utilisations: ["Séparer des liquides non miscibles", "Réaliser une décantation"],
+    tags: ["Séparer", "Décanter", "Non miscibles"]
+  },
+  {
+    id: "ballon_a_fond_plat",
+    nom: "Le ballon à fond plat",
+    emoji: "🎈",
+    img: "https://raw.githubusercontent.com/Nabo33/Images/22745850c1d41842ca863d6d04666a8d75bd63b8/Verrerie/Ballon%20%C3%A0%20fond%20plat.png",
+    desc: "Le ballon à fond plat est un récipient à col étroit. Son fond plat lui permet d'être stable sur une surface. Son col étroit limite les échanges avec l'air.",
+    utilisations: ["Chauffer un liquide", "Stocker temporairement un liquide"],
+    tags: ["Chauffer", "Stocker"]
+  },
+  {
+    id: "ballon_a_fond_rond",
+    nom: "Le ballon à fond rond",
+    emoji: "🎈",
+    img: "https://raw.githubusercontent.com/Nabo33/Images/22745850c1d41842ca863d6d04666a8d75bd63b8/Verrerie/Ballon%20%C3%A0%20fond%20rond.png",
+    desc: "Le ballon à fond rond est utilisé surtout pour chauffer un liquide de manière uniforme. Il doit généralement être maintenu par un support.",
+    utilisations: ["Chauffer de manière uniforme un liquide (avec un chauffe ballon)"],
+    tags: ["Chauffer", "Montage"]
+  },
+  {
+    id: "boite_de_petri",
+    nom: "La boîte de Pétri",
+    emoji: "🧫",
+    img: "https://raw.githubusercontent.com/Nabo33/Images/22745850c1d41842ca863d6d04666a8d75bd63b8/Verrerie/Boite%20de%20p%C3%A9tri.png",
+    desc: "La boîte de Pétri est une petite boîte ronde peu profonde, souvent utilisée pour déposer, observer ou cultiver de petits échantillons.",
+    utilisations: ["Déposer un échantillon", "Observer un solide ou un liquide", "Réaliser des cultures en SVT"],
+    tags: ["Observer", "Déposer", "Culture"]
+  },
+  {
+    id: "cristallisoir",
+    nom: "Le cristallisoir",
+    emoji: "🥣",
+    img: "https://raw.githubusercontent.com/Nabo33/Images/22745850c1d41842ca863d6d04666a8d75bd63b8/Verrerie/Cristallisoir.png",
+    desc: "Le cristallisoir est un récipient large et peu profond. Il sert notamment à favoriser l'évaporation d'un liquide et l'apparition de cristaux.",
+    utilisations: ["Utilisé pour laisser un liquide s'évaporer", "Obtenir des cristaux","Recueillir un gaz par déplacement d'eau"],
+    tags: ["Évaporer", "Cristalliser", "Contenir"]
+  },
+  {
+    id: "filtre",
+    nom: "Le filtre",
+    emoji: "⚪",
+    img: "https://raw.githubusercontent.com/Nabo33/Images/22745850c1d41842ca863d6d04666a8d75bd63b8/Verrerie/Filtre.png",
+    desc: "Le filtre en papier retient les particules solides lorsqu'on le place dans un entonnoir pour filtrer un mélange.",
+    utilisations: ["Séparer un solide d'un liquide"],
+    tags: ["Filtrer", "Séparer"]
+  },
+  {
+    id: "potence",
+    nom: "La potence",
+    emoji: "🗜️",
+    img: "https://raw.githubusercontent.com/Nabo33/Images/f8891737f407718d9e5a68d7101d840dc38bbdeb/Verrerie/Potence%202.png",
+    desc: "La potence est un support de laboratoire servant à maintenir du matériel à l'aide de pinces ou d'anneaux.",
+    utilisations: ["Maintenir un instrument"],
+    tags: ["Support", "Maintenir", "Montage"]
+  },
+  {
+    id: "spatule",
+    nom: "La spatule",
+    emoji: "🥄",
+    img: "https://raw.githubusercontent.com/Nabo33/Images/22745850c1d41842ca863d6d04666a8d75bd63b8/Verrerie/Spatule.png",
+    desc: "La spatule sert à prélever de petites quantités de solides en poudre ou en grains.",
+    utilisations: ["Prélever un solide", "Transférer un solide", "Mélanger des substances"],
+    tags: ["Prélever", "Solide"]
+  },
+  {
+    id: "tube_refrigerant",
+    nom: "Le tube réfrigérant",
+    emoji: "❄️",
+    img: "https://raw.githubusercontent.com/Nabo33/Images/22745850c1d41842ca863d6d04666a8d75bd63b8/Verrerie/Tube%20r%C3%A9frig%C3%A9rant.png",
+    desc: "Le tube réfrigérant permet de refroidir des vapeurs pour les retransformer en liquide lors de certains montages.",
+    utilisations: ["Refroidir une vapeur", "Liquéfier un gaz", "Participer à un montage de distillation"],
+    tags: ["Refroidir", "Condensation", "Montage"]
+  },
+  {
+    id: "verre_a_pied",
+    nom: "Le verre à pied",
+    emoji: "🍷",
+    img: "https://raw.githubusercontent.com/Nabo33/Images/22745850c1d41842ca863d6d04666a8d75bd63b8/Verrerie/verre%20%C3%A0%20pied.jpg",
+    desc: "Le verre à pied est un récipient muni d'un pied. Au laboratoire, il peut servir à contenir ou présenter certaines substances.",
+    utilisations: ["Contenir un liquide", "Observer ou présenter un échantillon"],
+    tags: ["Contenir", "Observer"]
+  }
+];
+
+
+const symbolMap = {
+  agitateur: "https://raw.githubusercontent.com/Nabo33/Images/a3b18061979aa46d9420a2183289f2adeb8eb53f/Schema_agitateur.png",
+  ampoule_a_decanter: "https://raw.githubusercontent.com/Nabo33/Images/756680889954ac2c19d187dd534995c51646bd67/Schema_ampoule_a_decanter.png",
+  ballon_a_fond_plat: "https://raw.githubusercontent.com/Nabo33/Images/756680889954ac2c19d187dd534995c51646bd67/Schema_ballon_a_fond_plat.png",
+  ballon_a_fond_rond: "https://raw.githubusercontent.com/Nabo33/Images/756680889954ac2c19d187dd534995c51646bd67/Schema_ballon_a_fond_rond.png",
+  becher: "https://raw.githubusercontent.com/Nabo33/Images/756680889954ac2c19d187dd534995c51646bd67/Schema_becher.png",
+  boite_de_petri: "https://raw.githubusercontent.com/Nabo33/Images/756680889954ac2c19d187dd534995c51646bd67/Schema_boite_de_petri.png",
+  cristallisoir: "https://raw.githubusercontent.com/Nabo33/Images/756680889954ac2c19d187dd534995c51646bd67/Schema_cristallisoir.png",
+  entonnoir: "https://raw.githubusercontent.com/Nabo33/Images/756680889954ac2c19d187dd534995c51646bd67/Schema_entonnoir.png",
+  eprouvette: "https://raw.githubusercontent.com/Nabo33/Images/756680889954ac2c19d187dd534995c51646bd67/Schema_eprouvette_graduee.png",
+  erlenmeyer: "https://raw.githubusercontent.com/Nabo33/Images/756680889954ac2c19d187dd534995c51646bd67/Schema_erlenmeyer.png",
+  filtre: "https://raw.githubusercontent.com/Nabo33/Images/756680889954ac2c19d187dd534995c51646bd67/Schema_filtre.png",
+  fiole_jaugee: "https://raw.githubusercontent.com/Nabo33/Images/756680889954ac2c19d187dd534995c51646bd67/Schema_fiole_jaugee.png",
+  pipette: "https://raw.githubusercontent.com/Nabo33/Images/756680889954ac2c19d187dd534995c51646bd67/Schema_pipette.png",
+  potence: "https://raw.githubusercontent.com/Nabo33/Images/756680889954ac2c19d187dd534995c51646bd67/Schema_potence.png",
+  spatule: "https://raw.githubusercontent.com/Nabo33/Images/756680889954ac2c19d187dd534995c51646bd67/Schema_spatule.png",
+  tube_a_essai: "https://raw.githubusercontent.com/Nabo33/Images/756680889954ac2c19d187dd534995c51646bd67/Schema_tube_e_essai.png",
+  tube_refrigerant: "https://raw.githubusercontent.com/Nabo33/Images/756680889954ac2c19d187dd534995c51646bd67/Schema_tube_refrigerant.png",
+  verre_a_pied: "https://raw.githubusercontent.com/Nabo33/Images/756680889954ac2c19d187dd534995c51646bd67/Schema_verre_a_pied.png"
+};
+
+instruments.forEach(inst => {
+  inst.schema = symbolMap[inst.id] || "";
+});
+
+const $=id=>document.getElementById(id), byId=id=>instruments.find(x=>x.id===id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const limits={becher:'Les graduations donnent seulement une estimation du volume.',erlenmeyer:'Ne permet pas de mesurer précisément un volume.',eprouvette:'Ne pas utiliser comme récipient de chauffage.',tube_a_essai:'Ne permet pas de mesurer précisément un volume.',entonnoir:'Pour filtrer, il faut ajouter un filtre adapté.',fiole_jaugee:'Conçue pour un volume fixé, pas pour mesurer des volumes quelconques. Ne pas chauffer.',agitateur:'Ne sert pas à mesurer un volume.',pipette:'Ne jamais aspirer avec la bouche ; utiliser un dispositif adapté.',ampoule_a_decanter:'Ne permet pas de séparer deux liquides miscibles.',ballon_a_fond_plat:'Ne permet pas de mesurer précisément un volume.',ballon_a_fond_rond:'Ne tient pas debout seul : prévoir un support adapté.',boite_de_petri:'Ne permet pas de mesurer précisément un volume.',cristallisoir:'Ne permet pas de mesurer précisément un volume.',filtre:'Ne retient pas le sel dissous dans l’eau.',potence:'Utiliser les pinces ou anneaux adaptés au matériel.',spatule:'Ne permet pas de mesurer précisément une masse.',tube_refrigerant:'N’est pas un récipient de collecte du liquide.',verre_a_pied:'Ne permet pas de mesurer précisément un volume.'};
+const features={becher:'Observe le récipient cylindrique et son bec verseur.',erlenmeyer:'Observe la forme conique et le col étroit.',eprouvette:'Observe le tube gradué, haut et étroit, muni d’un pied.',tube_a_essai:'Observe le tube étroit fermé à une extrémité.',entonnoir:'Observe le cône prolongé par un tube.',fiole_jaugee:'Observe le long col et le trait de jauge.',agitateur:'Observe la forme de baguette en verre.',pipette:'Observe le tube fin servant à prélever un liquide.',ampoule_a_decanter:'Observe le réservoir et son robinet inférieur.',ballon_a_fond_plat:'Observe la base du récipient.',ballon_a_fond_rond:'Observe le fond arrondi du récipient.',boite_de_petri:'Observe la petite boîte ronde et son couvercle.',cristallisoir:'Observe le récipient large et peu profond.',filtre:'Observe la feuille de papier filtrant.',potence:'Observe le socle et la tige verticale.',spatule:'Observe l’extrémité qui permet de prélever des solides.',tube_refrigerant:'Observe le tube entouré d’une enveloppe.',verre_a_pied:'Observe le récipient muni d’un pied.'};
+const groups=[['becher','erlenmeyer','eprouvette','verre_a_pied','cristallisoir'],['fiole_jaugee','ballon_a_fond_plat','ballon_a_fond_rond','erlenmeyer','ampoule_a_decanter'],['pipette','agitateur','spatule','tube_a_essai','tube_refrigerant'],['entonnoir','filtre','ampoule_a_decanter','potence'],['boite_de_petri','cristallisoir','becher','verre_a_pied']];
+function distract(id){let near=shuffle([...new Set(groups.filter(g=>g.includes(id)).flat())].filter(x=>x!==id));return [...near,...shuffle(instruments.map(x=>x.id).filter(x=>x!==id&&!near.includes(x)))].slice(0,3)}
+function visual(id,kind='img',label=false){let a=byId(id);return `<div class="visual"><img src="${esc(a[kind])}" alt="${label?esc(a.nom):kind==='schema'?'Schéma du matériel':'Image du matériel'}" decoding="async" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'image-error',textContent:'Image indisponible'}))"></div>`}
+function showModal(content){$('modalBox').innerHTML='<button class="close" aria-label="Fermer" onclick="closeModal()">×</button>'+content;$('modal').classList.add('open');$('modalBox').querySelector('button').focus()}
+function closeModal(){$('modal').classList.remove('open')}
+$('modal').onclick=e=>{if(e.target===$('modal'))closeModal()};document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+function zoom(id,kind){showModal(`<img class="zoom-image" src="${esc(byId(id)[kind])}" alt="Image agrandie du matériel" onclick="closeModal()">`)}
+function detail(id){let a=byId(id);showModal(`<h2>${esc(a.nom)}</h2><div class="duo">${visual(id,'img',true)}${visual(id,'schema',true)}</div><strong>À quoi sert-il ?</strong><p>${esc(identifierFeedback[id])}</p><p class="limit"><strong>À retenir :</strong> ${esc(limits[id])}</p>`)}
+$('courseGrid').innerHTML=instruments.map(a=>`<button class="course-card" onclick="detail('${a.id}')"><div class="duo">${visual(a.id,'img',true)}${visual(a.id,'schema',true)}</div><strong>${esc(a.nom)}</strong></button>`).join('');
+// Situation, réponse, trois distracteurs, indice, explication.
+const chooseData=[
+  [
+    "Mesurer le volume d’une quantité d’eau.",
+    "eprouvette",
+    "becher erlenmeyer tube_a_essai",
+    "Contenir et mesurer sont deux actions différentes.",
+    "Elle mesure le volume d’un liquide."
+  ],
+  [
+    "Prélever un peu de sel.",
+    "spatule",
+    "pipette agitateur entonnoir",
+    "Le sel est solide.",
+    "Elle permet de prélever un peu de solide."
+  ],
+  [
+    "Ajouter quelques gouttes d’eau.",
+    "pipette",
+    "spatule agitateur potence",
+    "Il faut transférer très peu de liquide.",
+    "Elle permet de verser quelques gouttes."
+  ],
+  [
+    "Mélanger deux liquides en évitant les projections.",
+    "erlenmeyer",
+    "becher cristallisoir boite_de_petri",
+    "Compare les ouvertures des récipients.",
+    "Son col étroit limite les projections."
+  ],
+  [
+    "Verser de l’eau dans une bouteille sans en renverser.",
+    "entonnoir",
+    "filtre spatule potence",
+    "Il faut guider le liquide.",
+    "Il facilite le transvasement."
+  ],
+  [
+    "Récupérer séparément l’eau et l’huile d’un mélange.",
+    "ampoule_a_decanter",
+    "entonnoir eprouvette agitateur",
+    "Ces deux liquides ne sont pas miscibles.",
+    "Elle sépare deux liquides non miscibles."
+  ],
+  [
+    "Favoriser l’évaporation de l’eau.",
+    "cristallisoir",
+    "ballon_a_fond_rond erlenmeyer fiole_jaugee",
+    "Le contact avec l’air est important.",
+    "Sa grande ouverture favorise l’évaporation."
+  ],
+  [
+    "Maintenir un instrument pendant une expérience.",
+    "potence",
+    "agitateur entonnoir eprouvette",
+    "Il faut un support.",
+    "Elle maintient le matériel."
+  ],
+  [
+    "Retenir le sable lors d’une filtration.",
+    "filtre",
+    "entonnoir agitateur pipette",
+    "Il faut laisser passer l’eau mais retenir le sable.",
+    "Il retient les grains de sable."
+  ],
+  [
+    "Réaliser une expérience avec très peu de liquide.",
+    "tube_a_essai",
+    "entonnoir potence agitateur",
+    "Il faut un petit récipient.",
+    "Il sert aux expériences sur de petites quantités."
+  ],
+  [
+    "Remuer un mélange.",
+    "agitateur",
+    "pipette filtre tube_a_essai",
+    "Il faut mettre le liquide en mouvement.",
+    "Il sert à remuer un mélange."
+  ],
+  [
+    "Observer un peu de sable à l’abri des poussières.",
+    "boite_de_petri",
+    "becher cristallisoir erlenmeyer",
+    "Il faut pouvoir couvrir l’échantillon.",
+    "Son couvercle protège l’échantillon."
+  ],
+  [
+    "Préparer un mélange d’eau et de sable.",
+    "becher",
+    "spatule entonnoir potence",
+    "Il faut un récipient.",
+    "Il permet de contenir et de mélanger des substances."
+  ],
+  [
+    "Mesurer le volume d’une quantité d’huile.",
+    "eprouvette",
+    "cristallisoir ballon_a_fond_plat becher",
+    "Il faut mesurer et non simplement contenir.",
+    "Elle mesure le volume d’un liquide."
+  ],
+  [
+    "Prélever un peu de bicarbonate de sodium en poudre.",
+    "spatule",
+    "pipette entonnoir agitateur",
+    "Le produit est solide.",
+    "Elle permet de prélever un peu de poudre."
+  ],
+  [
+    "Récupérer le sel de l’eau salée par évaporation.",
+    "cristallisoir",
+    "fiole_jaugee tube_a_essai ballon_a_fond_plat",
+    "Il faut favoriser le contact avec l’air.",
+    "Il favorise l’évaporation de l’eau."
+  ],
+  [
+    "Ajouter une goutte de colorant.",
+    "pipette",
+    "agitateur spatule filtre",
+    "Il faut transférer très peu de liquide.",
+    "Elle permet de verser le liquide goutte à goutte."
+  ],
+  [
+    "Maintenir un entonnoir sans le tenir à la main.",
+    "potence",
+    "becher agitateur spatule",
+    "Il faut un support.",
+    "Elle maintient l’entonnoir avec une fixation adaptée."
+  ],
+  [
+    "Séparer du sable et de l’eau : quel matériel retient le sable ?",
+    "filtre",
+    "spatule pipette agitateur",
+    "L’eau doit pouvoir traverser le matériel.",
+    "Il retient les grains de sable."
+  ],
+  [
+    "Remuer un mélange d’eau et de sirop.",
+    "agitateur",
+    "filtre entonnoir potence",
+    "Il faut mettre le liquide en mouvement.",
+    "Il sert à remuer le mélange."
+  ],
+  [
+    "Séparer deux liquides non miscibles.",
+    "ampoule_a_decanter",
+    "erlenmeyer becher agitateur",
+    "Les liquides forment deux couches.",
+    "Elle sépare les liquides non miscibles."
+  ],
+  [
+    "Transvaser un liquide dans un flacon à petite ouverture.",
+    "entonnoir",
+    "spatule filtre agitateur",
+    "Il faut guider le liquide.",
+    "Il facilite le transvasement."
+  ]
+];
+// Protocoles : les actions imposent les fonctions et, si nécessaire, les formes de matériel.
+const reasoning=[
+['Mesurer 60 mL d’eau, puis les verser dans un récipient cylindrique à bec verseur.','eprouvette becher','erlenmeyer spatule pipette filtre','Mesurer puis contenir : deux fonctions distinctes.','Éprouvette : mesurer ; bécher : contenir.','Facile'],
+['Prélever quelques grains de sel puis les déposer dans une petite boîte ronde munie d’un couvercle.','spatule boite_de_petri','pipette cristallisoir agitateur tube_a_essai','Il faut prélever un solide puis le déposer dans une boîte.','Spatule : prélever ; boîte de Pétri : déposer.','Facile'],
+['Prélever quelques gouttes de colorant et les ajouter à un liquide déjà placé dans un bécher. Remuer avec une baguette en verre. (Le bécher est déjà disponible.)','pipette agitateur','spatule filtre entonnoir eprouvette','Il faut transférer quelques gouttes puis remuer.','Pipette : ajouter les gouttes ; agitateur : remuer.','Facile'],
+['Mesurer 65 mL d’eau, les verser dans un récipient cylindrique à bec verseur, prélever du sel puis remuer avec une baguette en verre.','eprouvette becher spatule agitateur','erlenmeyer entonnoir pipette cristallisoir','Identifie le matériel correspondant à chacune des quatre actions.','Éprouvette : mesurer ; bécher : contenir ; spatule : prélever ; agitateur : remuer.','Intermédiaire'],
+['Mesurer 40 mL d’eau, verser l’eau dans un récipient conique à col étroit, puis ajouter quelques gouttes de sirop.','eprouvette erlenmeyer pipette','becher spatule filtre potence','Il faut mesurer, contenir dans un récipient conique et prélever des gouttes.','Éprouvette : mesurer ; erlenmeyer : contenir ; pipette : ajouter les gouttes.','Intermédiaire'],
+['Prélever du sucre en poudre, le déposer dans un bécher, puis remuer avec une baguette. Le bécher et l’eau sont déjà disponibles.','spatule agitateur','pipette filtre entonnoir eprouvette','Ne sélectionne que les objets qui ne sont pas déjà disponibles.','Spatule : prélever le sucre ; agitateur : remuer.','Intermédiaire'],
+['Réaliser une filtration d’eau et de sable. Placer un papier filtrant dans un cône prolongé d’un tube, puis recueillir le liquide dans un récipient cylindrique à bec verseur. Le support est déjà installé.','filtre entonnoir becher','ampoule_a_decanter pipette cristallisoir eprouvette','Il faut retenir le solide, guider le liquide et recueillir le filtrat.','Filtre : retenir le sable ; entonnoir : guider le liquide ; bécher : recueillir.','Difficile'],
+['Séparer de l’eau et de l’huile à l’aide d’un récipient à robinet, le maintenir sur un support équipé et recueillir la phase inférieure dans un récipient cylindrique à bec verseur.','ampoule_a_decanter potence becher','filtre entonnoir agitateur fiole_jaugee','Pense à la séparation, au maintien et à la collecte.','Ampoule à décanter : séparer ; potence : maintenir ; bécher : recueillir.','Difficile'],
+['Mesurer 50 mL d’eau, les verser dans un récipient large et peu profond, ajouter quelques grains de sel et remuer avec une baguette avant de laisser l’eau s’évaporer.','eprouvette cristallisoir spatule agitateur','becher fiole_jaugee pipette tube_refrigerant','Chaque action correspond à un instrument précis.','Éprouvette : mesurer ; cristallisoir : évaporer ; spatule : prélever ; agitateur : remuer.','Difficile'],
+['Mesurer 30 mL de mélange eau-sable, puis le filtrer à l’aide d’un entonnoir et d’un papier filtrant. Recueillir le filtrat dans un bécher. Le support est installé.','eprouvette entonnoir filtre becher','pipette ampoule_a_decanter cristallisoir spatule','Le protocole comporte la mesure puis la filtration et la collecte.','Éprouvette : mesurer ; entonnoir et filtre : filtrer ; bécher : recueillir.','Difficile']];
+// Analyse : objet mal choisi, correctif, distracteurs, indice, explication.
+const analysisData=[
+['Emma utilise cet instrument pour mesurer précisément 75 mL d’eau. Quel instrument serait plus adapté ?','becher','eprouvette','erlenmeyer tube_a_essai cristallisoir','Les graduations d’un bécher ne sont pas destinées à une mesure précise.','L’éprouvette graduée mesure précisément le volume.'],
+['Paul place de l’eau salée dans cet instrument pour favoriser son évaporation naturelle. Quel récipient serait plus adapté ?','ballon_a_fond_plat','cristallisoir','fiole_jaugee tube_a_essai erlenmeyer','Compare la surface du liquide en contact avec l’air.','Le cristallisoir favorise l’évaporation.'],
+['Lina utilise uniquement cet instrument pour retenir les grains de sable d’un mélange eau-sable. Que doit-elle ajouter à l’intérieur ?','entonnoir','filtre','spatule agitateur pipette','Le sable doit être retenu et l’eau doit pouvoir passer.','Le filtre retient les grains de sable.'],
+['Noé veut séparer deux liquides non miscibles, eau et huile, en utilisant cet objet. Quel matériel à robinet serait plus adapté ?','filtre','ampoule_a_decanter','becher eprouvette fiole_jaugee','La filtration sépare les particules solides non dissoutes, pas ces deux liquides.','L’ampoule à décanter sépare les liquides non miscibles.'],
+['Alice pose ce ballon directement sur la table sans le tenir. Quel objet équipé d’une pince adaptée permet de le maintenir ?','ballon_a_fond_rond','potence','entonnoir spatule agitateur','Observe la forme du fond du ballon.','La potence équipée maintient le ballon.'],
+['Tom utilise cette spatule pour transférer une goutte de colorant. Quel instrument serait plus adapté ?','spatule','pipette','filtre agitateur potence','Le colorant est liquide et le volume très petit.','La pipette permet de transférer une goutte.'],
+['Zoé veut mesurer 43 mL d’eau avec cette fiole à trait de jauge unique. Quel instrument choisir ?','fiole_jaugee','eprouvette','ballon_a_fond_plat erlenmeyer cristallisoir','Un trait de jauge unique correspond à un volume fixé.','L’éprouvette mesure différents volumes.'],
+['Un élève utilise cet instrument pour refroidir de la vapeur lors d’une distillation. Quel instrument est conçu pour cette fonction ?','tube_a_essai','tube_refrigerant','pipette agitateur spatule','Il faut un instrument permettant le refroidissement de la vapeur.','Le tube réfrigérant transforme la vapeur en liquide.'],
+['Mia veut prélever du bicarbonate en poudre avec cet instrument. Quel matériel serait plus adapté ?','pipette','spatule','entonnoir filtre potence','Le bicarbonate est ici sous forme de poudre.','La spatule permet de prélever de la poudre.'],
+['Un élève agite vigoureusement un liquide dans ce récipient très ouvert et provoque des projections. Quel récipient conique limite mieux les projections ?','cristallisoir','erlenmeyer','becher boite_de_petri verre_a_pied','Observe la forme du col des récipients.','Le col étroit de l’erlenmeyer limite les projections.'],
+['Un élève souhaite verser de l’eau dans une bouteille à col étroit. Il choisit cet instrument pour guider l’eau. Quel objet doit-il utiliser à la place ?','agitateur','entonnoir','filtre spatule potence','Il faut canaliser le liquide vers une ouverture étroite.','L’entonnoir facilite le transvasement.'],
+['Un élève veut récupérer du sel dissous dans l’eau en versant le mélange dans un filtre. Quel récipient utiliser pour laisser l’eau s’évaporer ?','filtre','cristallisoir','fiole_jaugee tube_a_essai ballon_a_fond_rond','Le sel dissous traverse le filtre avec l’eau.','Le cristallisoir permet de récupérer le sel après évaporation.']];
+const tabs=['Cours','Identifier','Schématiser','Choisir','Raisonner','Analyser'], icons=['📚','🔎','📐','🧪','🧠','🔍'];
+const instructions=['','Retrouve le nom, l’image ou le schéma du matériel.','Associe le matériel réel à son schéma, ou inversement.','Sélectionne le matériel le plus adapté à la situation proposée.','Sélectionne tous les instruments nécessaires pour respecter le protocole, puis valide.','Observe le matériel utilisé, repère l’erreur et choisis le correctif adapté.'];
+$('nav').innerHTML=tabs.map((x,i)=>`<button class="tab${i===0?' active':''}" onclick="openTab(${i})">${icons[i]} ${x}</button>`).join('')+'<button class="tab" onclick="openTab(6)">🧩 Mots croisés</button>';
+let tab=0,questions=[],index=0,attempt=0,selected=new Set(),locked=false,first=0,recovered=0,mistakes=[],skipped=0;
+const identifierFeedback = {
+  "becher": "Ce bécher sert à contenir, chauffer ou mélanger des substances.",
+  "erlenmeyer": "Cet erlenmeyer permet d’agiter un liquide en limitant les projections.",
+  "eprouvette": "Cette éprouvette graduée permet de mesurer le volume d’un liquide avec précision.",
+  "tube_a_essai": "Ce tube à essai sert à réaliser des expériences sur de petites quantités de substances.",
+  "entonnoir": "Cet entonnoir facilite le versement d’un liquide dans un récipient à col étroit.",
+  "fiole_jaugee": "Cette fiole jaugée permet de préparer une solution de volume précis.",
+  "agitateur": "Cet agitateur sert à remuer et à homogénéiser un mélange.",
+  "pipette": "Cette pipette permet de prélever et de transférer de petits volumes de liquide.",
+  "ampoule_a_decanter": "Cette ampoule à décanter permet de séparer deux liquides non miscibles.",
+  "ballon_a_fond_plat": "Ce ballon à fond plat sert à contenir ou à chauffer un liquide.",
+  "ballon_a_fond_rond": "Ce ballon à fond rond permet de chauffer un liquide de manière uniforme.",
+  "boite_de_petri": "Cette boîte de Pétri permet de déposer ou d’observer de petits échantillons.",
+  "cristallisoir": "Ce cristallisoir favorise l’évaporation d’un liquide et permet d’obtenir des cristaux.",
+  "filtre": "Ce filtre permet de retenir les particules solides lors d’une filtration.",
+  "potence": "Cette potence sert à maintenir du matériel à l’aide de pinces ou d’anneaux.",
+  "spatule": "Cette spatule permet de prélever de petites quantités de solide.",
+  "tube_refrigerant": "Ce tube réfrigérant permet de refroidir une vapeur pour la transformer en liquide.",
+  "verre_a_pied": "Ce verre à pied peut servir à contenir ou présenter certaines substances."
+};
+function recognition(mode){return shuffle(instruments).slice(0,10).map((a,i)=>{let kind=mode===1?i%4:i%2;let promptKind=mode===1?(kind===0?'img':kind===1?'schema':null):(kind===0?'img':'schema');let choiceKind=mode===1?(kind<2?'name':kind===2?'img':'schema'):(kind===0?'schema':'img');return {prompt:mode===1?(kind<2?'Quel est le nom de cet instrument ?':`Retrouve ${a.nom.toLowerCase()}.`):kind===0?'Quel schéma correspond à cet instrument ?':'Quel matériel réel correspond à ce schéma ?',promptId:promptKind?a.id:null,promptKind,choiceKind,options:shuffle([a.id,...distract(a.id)]),answer:[a.id],hint:features[a.id],explain:identifierFeedback[a.id]}})}
+function buildQuestions(t){if(t<=2)return recognition(t);if(t===3)return shuffle(chooseData).slice(0,10).map(([prompt,id,d,hint,explain])=>({prompt,choiceKind:'both',options:shuffle([id,...d.split(' ')]),answer:[id],hint,explain}));if(t===4)return ['Facile','Intermédiaire','Difficile'].flatMap(level=>shuffle(reasoning.filter(r=>r[5]===level)).slice(0,level==='Difficile'?3:2)).map(([prompt,ids,d,hint,explain,level])=>({prompt,choiceKind:'both',options:shuffle([...ids.split(' '),...d.split(' ')]),answer:ids.split(' '),hint,explain,level,multi:true}));return shuffle(analysisData).slice(0,10).map(([prompt,promptId,id,d,hint,explain])=>({prompt,promptId,promptKind:'img',choiceKind:'both',options:shuffle([id,...d.split(' ')]),answer:[id],hint,explain}))}
+function openTab(t){tab=t;$('exercise').dataset.tab=t;document.querySelectorAll('.tab').forEach((b,i)=>{b.classList.toggle('active',i===t);b.setAttribute('aria-current',i===t?'page':'false')});$('course').hidden=t!==0;$('exercise').hidden=t===0;if(t){$('exerciseTitle').textContent=icons[t]+' '+tabs[t];$('instruction').textContent=instructions[t];start()}window.scrollTo(0,0)}
+function start(retry=null){questions=retry?shuffle(retry):buildQuestions(tab);index=first=recovered=skipped=0;mistakes=[];render()}
+function progress(){let n=questions.length;$('progress').innerHTML=`<span>Question ${Math.min(index+1,n)} / ${n}</span><div class="track" role="progressbar" aria-valuenow="${index}" aria-valuemax="${n}"><span style="width:${100*index/n}%"></span></div><span>⭐ ${first} / ${index+(locked?1:0)}</span>`}
+function render(){attempt=0;selected=new Set();locked=false;if(index>=questions.length){finish();return}progress();let q=questions[index];$('panel').innerHTML=`${q.level?`<div class="level">${esc(q.level)}</div>`:''}<p class="question">${esc(q.prompt)}</p>${q.promptId?`<div class="prompt-visual" role="button" tabindex="0" aria-label="Agrandir l’image" onclick="zoom('${q.promptId}','${q.promptKind}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}">${visual(q.promptId,q.promptKind)}</div>`:''}<div id="options" class="options ${q.choiceKind==='name'?'text-options':''} ${q.multi?'multi':''}">${q.options.map(id=>`<button class="option" id="opt-${id}" aria-pressed="false" onclick="pick('${id}')">${q.choiceKind==='name'?'':visual(id,q.choiceKind==='both'?'img':q.choiceKind)}${['name','both'].includes(q.choiceKind)?`<span class="label">${esc(byId(id).nom)}</span>`:''}</button>`).join('')}</div>${q.choiceKind!=='name'?`<div class="zoom-controls"><button class="zoom-btn" onclick="showOptionsZoom()">🔍 Agrandir les propositions</button></div>`:''}<div class="actions answer-actions"><button class="primary ${q.multi?'':'hidden'}" id="validate" onclick="validate()" disabled>Valider ma sélection</button><button class="primary hidden" id="next" onclick="advance()">${index===questions.length-1?'Voir mon bilan':'Question suivante →'}</button></div><div id="feedback" class="feedback hidden" role="status" aria-live="polite"></div><div class="skip-wrap"><button class="skip" id="skip" onclick="skipQuestion()">Passer à une autre situation</button></div>`}
+function showOptionsZoom(){let q=questions[index];showModal(`<h2>Propositions</h2><div class="duo">${q.options.map(id=>`<div>${visual(id,q.choiceKind==='both'?'img':q.choiceKind)}${q.choiceKind==='both'?`<p class="caption">${esc(byId(id).nom)}</p>`:`<p class="caption">Proposition ${q.options.indexOf(id)+1}</p>`}</div>`).join('')}</div>`)}
+function pick(id){if(locked)return;let q=questions[index];if(q.multi){if(selected.has(id))selected.delete(id);else selected.add(id);$('opt-'+id).classList.toggle('selected',selected.has(id));$('opt-'+id).setAttribute('aria-pressed',selected.has(id));$('validate').disabled=!selected.size}else{selected=new Set([id]);validate()}}
+function setFeedback(msg,cls=''){let f=$('feedback');f.className='feedback '+cls;f.textContent=msg}
+function validate(){if(locked||!selected.size)return;let q=questions[index];attempt++;let missing=q.answer.filter(x=>!selected.has(x)),extra=[...selected].filter(x=>!q.answer.includes(x));if(!missing.length&&!extra.length){if(attempt===1)first++;else recovered++;endQuestion(true);return}if(attempt===1){if(!mistakes.includes(q))mistakes.push(q);if(q.multi){setFeedback((missing.length?'Il manque du matériel. ':'')+(extra.length?'Certains instruments ne sont pas nécessaires. ':'')+q.hint+' Réessaie.')}else{let id=[...selected][0];$('opt-'+id).classList.add('bad');$('opt-'+id).disabled=true;setFeedback(q.hint+' Réessaie.')}return}endQuestion(false)}
+function zoomable(id,kind){return `<div role="button" tabindex="0" aria-label="Agrandir ${kind==='img'?'le matériel':'le schéma'}" onclick="zoom('${id}','${kind}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}">${visual(id,kind,true)}</div>`}
+function solution(q){let id=q.answer[0];if(q.choiceKind!=='both'){return `<div class="identifier-pair">${['img','schema'].map(kind=>`<div>${zoomable(id,kind)}</div>`).join('')}</div><div class="identifier-answer">${esc(byId(id).nom)}</div>`}if(q.promptId){return `<div class="correction-compare"><div class="before"><p class="caption">Matériel utilisé</p>${zoomable(q.promptId,q.promptKind)}<strong>${esc(byId(q.promptId).nom)}</strong></div><div class="after"><p class="caption">Matériel attendu</p>${zoomable(id,'img')}<strong>${esc(byId(id).nom)}</strong></div></div>`}return `<div class="solution">${q.answer.map(id=>`<div class="solution-item">${zoomable(id,'img')}${esc(byId(id).nom)}</div>`).join('')}</div>`}
+function endQuestion(correct){locked=true;let q=questions[index];document.querySelector('#panel .prompt-visual')?.remove();$('options').innerHTML=solution(q);$('options').className='';document.querySelector('.zoom-controls')?.classList.add('hidden');$('validate').classList.add('hidden');$('skip').classList.add('hidden');$('next').classList.remove('hidden');setFeedback((correct?(attempt===1?'Exact !':'Bien corrigé !'):'Correction :')+'\n'+q.explain,correct?'good':'bad');progress();$('next').focus({preventScroll:true});if($('next').getBoundingClientRect().bottom>window.innerHeight)$('next').scrollIntoView({block:'nearest',behavior:'auto'})}
+function skipQuestion(){if(locked)return;let q=questions[index];if(!mistakes.includes(q))mistakes.push(q);skipped++;advance()}
+function advance(){index++;render();if(index<questions.length&&$('panel').getBoundingClientRect().top<0)$('panel').scrollIntoView({block:'start'})}
+function finish(){locked=false;progress();$('progress').innerHTML=`<span>Série terminée</span><div class="track"><span style="width:100%"></span></div>`;let n=questions.length;$('panel').innerHTML=`<div class="result"><h2>Bilan de l’exercice</h2><div class="big-score">${first} / ${n}</div><p>Réussites du premier coup : <strong>${first}</strong> · Après correction personnelle : <strong>${recovered}</strong> · Situations passées : <strong>${skipped}</strong></p><p>${first===n?'Excellent ! Toutes les situations ont été réussies du premier coup.': 'Retravaille les situations qui t’ont posé problème pour consolider tes connaissances.'}</p><div class="review">${mistakes.map((q,i)=>`<details><summary>${i+1}. ${esc(q.prompt)}</summary>${solution(q)}<p>${esc(q.explain)}</p></details>`).join('')}</div><div class="actions">${mistakes.length?'<button class="primary" onclick="start([...mistakes])">Retravailler mes erreurs</button>':''}<button class="secondary" onclick="start()">Recommencer</button>${tab<5?'<button class="primary" onclick="openTab(tab+1)">Exercice suivant →</button>':'<button class="primary" onclick="openTab(6)">Défi mots croisés →</button>'}</div></div>`}
+
+function toggleMemory(){let on=$('courseGrid').classList.toggle('memory');$('memoryToggle').textContent=on?'Afficher les noms':'Mémoriser : masquer les noms';}
+const oldBuild=buildQuestions,oldRender=render,oldPick=pick,oldSolution=solution,oldZoom=showOptionsZoom,oldEnd=endQuestion,oldOpen=openTab,oldStart=start,oldFinish=finish,oldDistract=distract;
+
+const falseSchemas = {"ballon_a_fond_plat": ["ballon_a_fond_plat_faux"], "ballon_a_fond_rond": ["ballon_a_fond_rond_faux"], "becher": ["becher_faux", "becher_faux2", "becher_faux3", "becher_faux4"], "cristallisoir": ["cristallisoir_faux", "cristallisoir_faux2", "cristallisoir_faux3"], "entonnoir": ["entonnoir_faux", "entonnoir_faux2", "entonnoir_faux3", "entonnoir_faux4"], "eprouvette": ["eprouvette_graduee_faux", "eprouvette_graduee_faux2"], "erlenmeyer": ["erlenmeyer_faux.2", "erlenmeyer_faux.3", "erlenmeyer_faux"], "filtre": ["filtre_faux", "filtre_faux2"], "fiole_jaugee": ["fiole_jaugee_faux", "fiole_jaugee_faux2", "fiole_jaugee_faux3", "fiole_jaugee_faux5"]};
+const falseRoot='https://raw.githubusercontent.com/Nabo33/Images/ad270f2149577dc42e0eb2dd827be31fd7f6dcea/';
+function schemaSource(key){if(key.startsWith('f:'))return falseRoot+'Schema_'+key.slice(2)+'.png';return byId(key).schema}
+function schemaVisual(key){return `<div class="visual"><img src="${esc(schemaSource(key))}" alt="Proposition de schéma" decoding="async" onerror="this.closest('button.option')?.setAttribute('disabled','');this.replaceWith(Object.assign(document.createElement('span'),{className:'image-error',textContent:'Image indisponible'}))"></div>`}
+function schemaOptions(id){let variants=shuffle((falseSchemas[id]||[]).map(x=>'f:'+x));let chosen=variants.slice(0,3);let others=[...new Set([...distract(id),...shuffle(instruments.map(a=>a.id).filter(x=>x!==id))])];return shuffle([id,...chosen,...others.slice(0,3-chosen.length)])}
+function schemaQuestion(a){return {special:'schemaBank',prompt:'Quel schéma respecte le modèle étudié ?',promptId:a.id,promptKind:'img',choiceKind:'schemaBank',options:schemaOptions(a.id),answer:[a.id],hint:'Observe la forme et les détails du schéma.',explain:'Observe le schéma correct.'}}
+function bankPanel(q){$('panel').innerHTML=`<p class="question">${esc(q.prompt)}</p>${q.promptId?`<div class="prompt-visual" onclick="zoom('${q.promptId}','img')">${visual(q.promptId,'img')}</div>`:''}<div id="options" class="options" style="--bank-cols:${Math.min(q.options.length,4)}" data-bank="true">${q.options.map((key,i)=>`<button class="option" id="opt-${key}" onclick="pick('${key}')" aria-label="Proposition ${i+1}">${schemaVisual(key)}</button>`).join('')}</div><div class="zoom-controls"><button class="zoom-btn" onclick="showOptionsZoom()">🔍 Agrandir les propositions</button></div>${controls()}`}
+function zoomSchema(key){showModal(`<img class="zoom-image" src="${esc(schemaSource(key))}" alt="Schéma agrandi" onclick="closeModal()">`)}
+function bankCorrection(q){let id=q.answer[0];return `<div class="correction-compare">${q.lastWrong?`<div class="before"><p class="caption">Ta proposition</p><div onclick="zoomSchema('${q.lastWrong}')">${schemaVisual(q.lastWrong)}</div></div>`:`<div>${zoomable(id,'img')}</div>`}<div class="after"><p class="caption">Schéma correct</p><div onclick="zoomSchema('${id}')">${schemaVisual(id)}</div></div></div><div class="identifier-answer">${esc(byId(id).nom)}</div>`}
+
+const nearGroups={becher:['erlenmeyer','cristallisoir','verre_a_pied','eprouvette'],erlenmeyer:['ballon_a_fond_plat','fiole_jaugee','becher','ballon_a_fond_rond'],eprouvette:['tube_a_essai','pipette','verre_a_pied','fiole_jaugee'],entonnoir:['ampoule_a_decanter','filtre','verre_a_pied','pipette'],fiole_jaugee:['ballon_a_fond_plat','ballon_a_fond_rond','erlenmeyer','ampoule_a_decanter'],potence:['agitateur','spatule','tube_refrigerant'],filtre:['boite_de_petri','entonnoir','cristallisoir']};
+distract=function(id){return nearGroups[id]?shuffle(nearGroups[id]).slice(0,3):oldDistract(id)};
+const history={};function fresh(t,arr,n,key){let previous=new Set(history[t]||[]), ordered=[...shuffle(arr.filter(x=>!previous.has(key(x)))),...shuffle(arr.filter(x=>previous.has(key(x))))].slice(0,n);history[t]=ordered.map(key);return ordered}
+const chooseChanges={0:['Tu dois obtenir 35 mL d’eau pour une expérience.','becher erlenmeyer verre_a_pied'],3:['Tu veux agiter un mélange sans provoquer de projections.','becher cristallisoir verre_a_pied'],6:['Tu veux récupérer du sel en laissant de l’eau salée plusieurs jours à l’air libre.','becher erlenmeyer tube_a_essai'],12:['Tu veux mélanger de l’eau et du sable puis verser facilement le mélange dans un autre récipient.','cristallisoir boite_de_petri verre_a_pied']};
+Object.entries(chooseChanges).forEach(([i,[p,d]])=>{chooseData[i][0]=p;chooseData[i][2]=d});
+// Add an explicit reason stage without changing the existing Raisonner bank.
+const reasonChoices=[
+['Les graduations ne sont pas assez précises.','Le récipient ne peut pas contenir d’eau.','Le récipient est trop étroit.'],
+['La surface de contact avec l’air est trop petite.','L’eau ne peut pas s’évaporer dans du verre.','Le récipient ne peut pas contenir de sel.'],
+['Le sable traverse l’entonnoir sans filtre.','L’eau ne peut pas passer dans un entonnoir.','Le sable se dissout dans l’entonnoir.'],
+['Le filtre ne sépare pas ces deux liquides.','L’huile est un solide.','L’eau ne traverse jamais un filtre.'],
+['Le fond arrondi rend le ballon instable.','Le verre ne peut pas être posé sur une table.','Le col du ballon est trop étroit.'],
+['La spatule est conçue pour prélever des solides.','Le colorant ne peut pas être déplacé.','Une goutte est trop volumineuse.'],
+['La fiole est conçue pour un volume fixé.','La fiole ne peut pas contenir de liquide.','La fiole est destinée à filtrer.'],
+['Le tube à essai n’est pas conçu pour refroidir une vapeur en circulation.','La vapeur est toujours solide.','Le verre empêche tout refroidissement.'],
+['La pipette est destinée aux liquides.','Le bicarbonate est un liquide.','Une poudre ne peut pas être prélevée.'],
+['Son ouverture large favorise les projections.','Le récipient ne contient pas de liquide.','Le liquide ne peut pas être agité.'],
+['L’agitateur ne canalise pas le liquide.','Une bouteille ne peut pas contenir d’eau.','L’eau ne peut pas couler.'],
+['Le sel dissous traverse le filtre avec l’eau.','Le sel dissous est retenu par le filtre.','L’eau salée ne peut pas s’évaporer.']];
+const analysisPrompts=['Emma veut mesurer précisément 75 mL d’eau avec ce matériel.','Paul veut favoriser l’évaporation naturelle d’eau salée avec ce matériel.','Lina utilise uniquement ce matériel pour retenir le sable d’un mélange eau-sable.','Noé utilise ce matériel pour séparer l’eau et l’huile.','Alice pose ce ballon directement sur la table sans le tenir.','Tom utilise ce matériel pour transférer une goutte de colorant.','Zoé veut mesurer 43 mL d’eau avec cette fiole.','Un élève utilise ce matériel pour refroidir une vapeur lors d’une distillation.','Mia veut prélever du bicarbonate en poudre avec ce matériel.','Un élève agite vigoureusement un liquide dans ce récipient et provoque des projections.','Un élève utilise ce matériel pour guider l’eau vers une bouteille à col étroit.','Un élève utilise ce matériel pour récupérer le sel dissous dans l’eau.'];
+instructions[2]='Observe les détails et retrouve le schéma correct parmi des propositions très proches.';instructions[5]='Identifie d’abord l’erreur, puis choisis le matériel adapté.';
+buildQuestions=function(t){if(t===1){let all=recognition(1); // build a complete bank using the same four modes
+return fresh(t,instruments,10,a=>a.id).map((a,i)=>{let k=i%4;if(k===3&&falseSchemas[a.id])return {...schemaQuestion(a),prompt:`Retrouve le schéma correct : ${a.nom.toLowerCase()}.`,promptId:null};return {prompt:k<2?'Quel est le nom de cet instrument ?':`Retrouve ${a.nom.toLowerCase()}.`,promptId:k<2?a.id:null,promptKind:k===0?'img':k===1?'schema':null,choiceKind:k<2?'name':k===2?'img':'schema',options:shuffle([a.id,...distract(a.id)]),answer:[a.id],hint:features[a.id],explain:identifierFeedback[a.id]}})}
+if(t===2)return shuffle(instruments.filter(a=>falseSchemas[a.id])).map(schemaQuestion);
+if(t===3)return fresh(t,chooseData,10,r=>r[1]).map(([prompt,id,d,hint,explain])=>({prompt,choiceKind:'both',options:shuffle([id,...d.split(' ')]),answer:[id],hint,explain}));
+if(t===5)return fresh(t,analysisData.map((r,i)=>({r,i})),10,x=>x.i).map(({r:[p,promptId,id,d,hint,explain],i})=>({special:'analysis',prompt:analysisPrompts[i],promptId,promptKind:'img',choiceKind:'both',options:shuffle([id,...d.split(' ')]),answer:[id],hint,explain,reason:reasonChoices[i],reasonOrder:shuffle([0,1,2]),phase:0,reasonErrors:0}));return oldBuild(t)};
+function controls(){return `<div class="actions answer-actions"><button class="primary hidden" id="validate" onclick="validate()">Valider</button><button class="primary hidden" id="next" onclick="advance()">${index===questions.length-1?'Voir mon bilan':'Question suivante →'}</button></div><div id="feedback" class="feedback hidden" role="status" aria-live="polite"></div><div class="skip-wrap"><button class="skip" id="skip" onclick="skipQuestion()">Passer à une autre situation</button></div>`}
+function reasonPanel(q){$('panel').innerHTML=`<div class="stage-note">Étape 1 / 2 · Comprendre l’erreur</div><p class="question">${esc(q.prompt)}</p><div class="prompt-visual" onclick="zoom('${q.promptId}','img')">${visual(q.promptId,'img')}</div><div id="options" class="options text-options">${q.reasonOrder.map(v=>`<button class="option" id="reason-${v}" onclick="pickReason(${v})">${esc(q.reason[v])}</button>`).join('')}</div>${controls()}`}
+function pickReason(v){let q=questions[index];if(q.phase!==0)return;if(v!==0){q.reasonErrors++;if(!mistakes.includes(q))mistakes.push(q);$('reason-'+v).classList.add('bad');$('reason-'+v).disabled=true;setFeedback('Réfléchis à la fonction de ce matériel.','bad');saveState();return}q.phase=1;oldRender();let p=$('panel').querySelector('.question');p.textContent='Quel matériel serait plus adapté ?';p.insertAdjacentHTML('beforebegin','<div class="stage-note">Étape 2 / 2 · Choisir le matériel</div>');setFeedback('Exact !\n'+q.reason[0],'good');saveState()}
+render=function(){let q=questions[index];if(q?.special==='schemaBank'){attempt=0;selected=new Set();locked=false;progress();bankPanel(q);return}if(q?.special==='analysis'&&q.phase===0){attempt=0;selected=new Set();locked=false;progress();reasonPanel(q);return}oldRender();if(q?.special==='analysis'){$('panel').querySelector('.question').textContent='Quel matériel serait plus adapté ?';$('panel').querySelector('.question').insertAdjacentHTML('beforebegin','<div class="stage-note">Étape 2 / 2 · Choisir le matériel</div>')}};
+pick=function(id){let q=questions[index];if(q?.special==='schemaBank'){if(locked||!q.options.includes(id)||$('opt-'+id)?.disabled)return;attempt++;if(id===q.answer[0]){if(attempt===1)first++;else recovered++;endQuestion(true)}else{q.lastWrong=id;if(!mistakes.includes(q))mistakes.push(q);if(attempt===1){$('opt-'+id).classList.add('bad');$('opt-'+id).disabled=true;setFeedback(q.hint+' Réessaie.','bad')}else endQuestion(false)}saveState();return}oldPick(id);saveState()};
+solution=function(q){return q.special==='schemaBank'?bankCorrection(q):oldSolution(q)};
+showOptionsZoom=function(){let q=questions[index];if(q?.special!=='schemaBank')return oldZoom();showModal(`<h2>Propositions</h2><div class="duo">${q.options.map((key,i)=>`<div>${schemaVisual(key)}<p class="caption">Proposition ${i+1}</p></div>`).join('')}</div>`)};
+
+endQuestion=function(correct){let q=questions[index];if(q.special==='analysis'&&correct&&q.reasonErrors&&attempt===1){first--;recovered++;attempt=2;}oldEnd(correct);if(q.special==='schemaBank'&&correct)setFeedback(attempt===1?'Exact !':'Bien corrigé !','good');saveState()};
+// Persist each tab separately, including the displayed correction and current selections.
+const storeKey='verrerie2027-v14';let states={};try{let data=JSON.parse(localStorage.getItem(storeKey)||'{}');states=data.states||{};Object.assign(history,data.history||{})}catch(e){}
+function saveState(){if(tab && questions.length){states[tab]={questions,index,attempt,selected:[...selected],locked,first,recovered,mistakes,skipped,html:$('panel').innerHTML,progress:$('progress').innerHTML}; // preserve actual dynamic button state as HTML attributes
+states[tab].html=$('panel').innerHTML;}try{localStorage.setItem(storeKey,JSON.stringify({states,history}))}catch(e){}}
+function restoreState(t){let x=states[t];({questions,index,attempt,locked,first,recovered,mistakes,skipped}=x);selected=new Set(x.selected);mistakes=mistakes.map(m=>questions.find(q=>q.prompt===m.prompt&&JSON.stringify(q.answer)===JSON.stringify(m.answer))||m);$('panel').innerHTML=x.html;$('progress').innerHTML=x.progress;}
+openTab=function(t){cancelResets();saveState();tab=t;$('exercise').dataset.tab=t;document.querySelectorAll('.tab').forEach((b,i)=>{b.classList.toggle('active',i===t);b.setAttribute('aria-current',i===t?'page':'false')});$('course').hidden=t!==0;$('exercise').hidden=t===0;if(t){$('exerciseTitle').textContent=icons[t]+' '+tabs[t];$('instruction').textContent=instructions[t];if(states[t])restoreState(t);else start()}window.scrollTo(0,0)};
+start=function(retry=null){if(retry)retry=retry.map(q=>({...q,phase:0,reasonErrors:0,lastWrong:undefined}));oldStart(retry);saveState()};
+const oldAdvance=advance,oldSkip=skipQuestion,oldValidate=validate;advance=function(){cancelResets();oldAdvance();saveState()};skipQuestion=function(){cancelResets();oldSkip();saveState()};validate=function(){oldValidate();saveState()};
+finish=function(){oldFinish();let ids=[...new Set(mistakes.flatMap(q=>q.answer))].filter(id=>byId(id));if(ids.length)$('panel').querySelector('.review').insertAdjacentHTML('beforebegin',`<div class="mastery"><strong>Matériel à revoir</strong><p>${ids.map(id=>esc(byId(id).nom)).join(' · ')}</p></div>`)};
+function cancelResets(){$('confirm-all').hidden=true;$('ask-all').setAttribute('aria-expanded','false')}
+function askReset(k){let wasOpen=!$('confirm-'+k).hidden;cancelResets();if(!wasOpen){$('confirm-'+k).hidden=false;$('ask-'+k).setAttribute('aria-expanded','true')}}
+function restartExercise(){
+ if(!tab)return;cancelResets();
+ closeModal();delete states[tab];start();window.scrollTo(0,0);
+}
+function resetAllExercises(){
+ if($('confirm-all').hidden)return;cancelResets();
+ closeModal();tab=0;questions=[];index=attempt=first=recovered=skipped=0;selected=new Set();locked=false;mistakes=[];states={};Object.keys(history).forEach(k=>delete history[k]);
+ try{localStorage.removeItem(storeKey)}catch(e){}
+ $('panel').innerHTML='';$('progress').innerHTML='';openTab(0);
+}
+window.addEventListener('pagehide',saveState);
+
+const cwGrids=[[["BECHER", 9, 5, 0], ["AGITATEUR", 1, 10, 1], ["EPROUVETTE", 0, 6, 1], ["SPATULE", 4, 2, 0], ["PIPETTE", 7, 2, 0], ["FILTRE", 2, 2, 0], ["ERLENMEYER", 0, 0, 0], ["ENTONNOIR", 0, 0, 1]], [["CRISTALLISOIR", 15, 0, 0], ["AMPOULEADECANTER", 0, 12, 1], ["BALLONAFONDPLAT", 1, 4, 1], ["BOITEDEPETRI", 4, 8, 1], ["POTENCE", 6, 0, 0], ["VERREAPIED", 0, 0, 1], ["TUBEAESSAI", 6, 2, 1], ["FIOLEJAUGEE", 2, 6, 1]]];const cwClues={"BECHER": ["becher", "Récipient à bec verseur utilisé pour contenir et mélanger des substances."], "ERLENMEYER": ["erlenmeyer", "Son col étroit limite les projections lorsqu’on agite un mélange."], "EPROUVETTE": ["eprouvette", "Instrument gradué en mL permettant de mesurer un volume. (Nom sans « graduée ».)"], "PIPETTE": ["pipette", "Permet de prélever quelques gouttes de liquide."], "SPATULE": ["spatule", "Permet de prélever un peu de solide en poudre."], "ENTONNOIR": ["entonnoir", "Facilite le transvasement vers une ouverture étroite."], "FILTRE": ["filtre", "Retient les grains de sable lors d’une filtration."], "AGITATEUR": ["agitateur", "Baguette en verre qui sert à remuer un mélange."], "CRISTALLISOIR": ["cristallisoir", "Récipient large et peu profond qui favorise l’évaporation."], "POTENCE": ["potence", "Support muni d’une tige verticale qui permet de maintenir du matériel."], "FIOLEJAUGEE": ["fiole_jaugee", "Récipient qui contient un volume précis jusqu’à son trait de jauge."], "TUBEAESSAI": ["tube_a_essai", "Petit récipient allongé adapté aux expériences sur de petites quantités."], "VERREAPIED": ["verre_a_pied", "Récipient muni d’un pied, utilisé pour contenir ou présenter des substances."], "BOITEDEPETRI": ["boite_de_petri", "Petite boîte ronde peu profonde utilisée pour observer des échantillons."], "BALLONAFONDPLAT": ["ballon_a_fond_plat", "Récipient à col étroit dont la base lui permet de tenir debout."], "AMPOULEADECANTER": ["ampoule_a_decanter", "Instrument muni d’un robinet qui permet de séparer deux liquides non miscibles."]};
+
+const cwKey='verrerie2027-crossword-v18';let cwData={level:0,values:[{},{}]},cwActive=0,cwWords=[],cwCells={};try{let v=JSON.parse(localStorage.getItem(cwKey));if(v&&Array.isArray(v.values)&&v.values.length===2)cwData=v}catch(e){}
+function cwSave(){try{localStorage.setItem(cwKey,JSON.stringify(cwData))}catch(e){}}
+function cwLetter(v){return v.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase().replace(/[^A-Z]/g,'').slice(-1)}
+function cwChoose(n){cwData.level=n;cwActive=0;cwRender();cwSave()}
+function cwRender(){let level=cwData.level===1?1:0;cwData.level=level;cwCells={};cwWords=cwGrids[level].map(([word,r,c,d])=>({word,r,c,d,keys:[...word].map((l,i)=>`${r+i*d},${c+i*(1-d)}`)})).sort((a,b)=>a.r-b.r||a.c-b.c||a.d-b.d);let num=0,prev='';cwWords.forEach((w,i)=>{let p=w.keys[0];if(p!==prev){num++;prev=p}w.num=num;w.keys.forEach((k,j)=>{if(!cwCells[k])cwCells[k]={letter:w.word[j],words:[]};cwCells[k].words.push(i)});cwCells[p].num=num});let h=Math.max(...Object.keys(cwCells).map(k=>+k.split(',')[0]))+1,w=Math.max(...Object.keys(cwCells).map(k=>+k.split(',')[1]))+1;let board=$('cw-board');board.style.gridTemplateColumns=`repeat(${w},minmax(0,1fr))`;board.innerHTML=Array.from({length:h*w},(_,i)=>{let k=`${Math.floor(i/w)},${i%w}`,cell=cwCells[k];return cell?`<div class="cw-cell" id="cw-cell-${k}">${cell.num?`<small>${cell.num}</small>`:''}<input id="cw-input-${k}" aria-label="Ligne ${Math.floor(i/w)+1}, colonne ${i%w+1}" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" value="${esc(cwLetter(cwData.values[level][k]||''))}" onfocus="cwFocus('${k}')" oninput="cwInput('${k}',this)" onkeydown="cwKeydown(event,'${k}')"></div>`:'<div class="cw-empty" aria-hidden="true"></div>'}).join('');$('cw-clues').innerHTML=[0,1].map(d=>`<h3>${d?'↓ Verticalement':'→ Horizontalement'}</h3>`+cwWords.map((word,i)=>word.d===d?`<button class="cw-clue" id="cw-clue-${i}" onclick="cwSelect(${i},true)">${word.num}. ${esc(cwClues[word.word][1])} (${word.word.length})</button>`:'').join('')).join('');[0,1].forEach(i=>{$('cw-level-'+i).className=i===level?'primary':'secondary'});$('cw-feedback').className='feedback hidden';cwSelect(Math.min(cwActive,cwWords.length-1),false);cwStatus()}
+function cwSelect(i,focus){cwActive=i;document.querySelectorAll('.cw-cell,.cw-clue').forEach(e=>e.classList.remove('active'));let w=cwWords[i];w.keys.forEach(k=>$('cw-cell-'+k).classList.add('active'));$('cw-clue-'+i).classList.add('active');if(focus){let k=w.keys.find(k=>!$('cw-input-'+k).value)||w.keys[0];$('cw-input-'+k).focus({preventScroll:true});$('cw-input-'+k).select()}}
+function cwFocus(k){if(!cwWords[cwActive].keys.includes(k))cwSelect(cwCells[k].words[0],false)}
+function cwInput(k,e){e.value=cwLetter(e.value);cwData.values[cwData.level][k]=e.value;$('cw-cell-'+k).classList.remove('right','wrong');$('cw-feedback').className='feedback hidden';cwStatus();cwSave();if(e.value){let keys=cwWords[cwActive].keys,n=keys.indexOf(k);if(n>=0&&n<keys.length-1){let next=$('cw-input-'+keys[n+1]);next.focus({preventScroll:true});next.select()}}}
+function cwKeydown(e,k){let keys=cwWords[cwActive].keys,i=keys.indexOf(k);if(e.key==='Backspace'&&!e.target.value&&i>0){e.preventDefault();let p=$('cw-input-'+keys[i-1]);p.focus({preventScroll:true});p.value='';cwInput(keys[i-1],p)}else if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key)){let [r,c]=k.split(',').map(Number),d={ArrowLeft:[0,-1],ArrowRight:[0,1],ArrowUp:[-1,0],ArrowDown:[1,0]}[e.key],next=`${r+d[0]},${c+d[1]}`;if(cwCells[next]){e.preventDefault();let match=cwCells[next].words.find(j=>cwWords[j].d===Math.abs(d[0]));if(match!==undefined)cwSelect(match,false);$('cw-input-'+next).focus({preventScroll:true})}}}
+function cwStatus(){let v=cwData.values[cwData.level],filled=Object.keys(cwCells).filter(k=>v[k]).length;$('cw-status').textContent=`${filled} / ${Object.keys(cwCells).length} cases remplies`;cwWords.forEach((w,i)=>{let complete=w.keys.every(k=>v[k]===cwCells[k].letter);$('cw-clue-'+i).classList.toggle('done',complete&&$('cw-feedback').classList.contains('good'))})}
+function cwCheck(){let v=cwData.values[cwData.level],bad=0,empty=0;Object.entries(cwCells).forEach(([k,cell])=>{let e=$('cw-cell-'+k);e.classList.remove('right','wrong');if(!v[k])empty++;else if(v[k]===cell.letter)e.classList.add('right');else{bad++;e.classList.add('wrong')}});let f=$('cw-feedback');f.className='feedback '+(bad||empty?'bad':'good');f.textContent=bad?`${bad} lettre${bad>1?'s':''} à corriger.`:empty?`Continue ! Il reste ${empty} case${empty>1?'s':''} à remplir.`:'🏆 Bravo ! Grille entièrement réussie !';cwStatus()}
+function cwHint(){let w=cwWords[cwActive],id=cwClues[w.word][0];showModal(`<h2>Indice visuel · ${w.num} ${w.d?'↓':'→'}</h2><div class="cw-visual">${visual(id,'img')}</div><p class="caption">${esc(cwClues[w.word][1])}</p>`)}
+function cwReset(){cwData.values[cwData.level]={};cwRender();cwSave()}
+const cwOldOpen=openTab;openTab=function(t){if(t===6){cancelResets();saveState();closeModal();tab=0; $('course').hidden=true;$('exercise').hidden=true;$('crossword').hidden=false;document.querySelectorAll('.tab').forEach((b,i)=>{b.classList.toggle('active',i===6);b.setAttribute('aria-current',i===6?'page':'false')});cwRender();window.scrollTo(0,0)}else{$('crossword').hidden=true;cwOldOpen(t)}};
+const cwOldResetAll=resetAllExercises;resetAllExercises=function(){if($('confirm-all').hidden)return;cwData={level:0,values:[{},{}]};try{localStorage.removeItem(cwKey)}catch(e){}cwOldResetAll()};
+</script></body></html>
 
